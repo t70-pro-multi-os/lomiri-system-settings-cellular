@@ -26,10 +26,11 @@ import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import MeeGo.QOfono 0.2
 import "carriers.js" as CHelper
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
-    title: i18n.tr("Carrier")
+    title: I18nd.tr("Carrier")
     objectName: "chooseCarrierPage"
     flickable: scrollWidget
 
@@ -126,7 +127,7 @@ ItemPage {
             spacing: 0
 
             SettingsItemTitle {
-                text: i18n.tr("Carrier")
+                text: I18nd.tr("Carrier")
 
                 ActivityIndicator {
                     anchors {
@@ -150,7 +151,7 @@ ItemPage {
                 expanded: true
                 enabled: !scanning && !working
                 opacity: enabled ? 1 : 0.5
-                model: [i18n.tr("Automatically")]
+                model: [I18nd.tr("Automatically")]
                 delegate: OptionSelectorDelegate {
                     text: {
                         // modelData is "Automatically"

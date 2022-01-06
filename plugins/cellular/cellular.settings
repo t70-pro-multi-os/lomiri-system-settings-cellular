@@ -2,7 +2,7 @@
     "plugin": "cellular-plugin",
     "icon": "gsm-3g-high",
     "name": "Cellular",
-    "translations": "lomiri-system-settings",
+    "translations": "lomiri-system-settings-cellular",
     "category": "network",
     "priority": 1,
     "form-factors": [

@@ -22,6 +22,7 @@ import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import Lomiri.Connectivity 1.0
+import "i18nd.js" as I18nd
 
 Column {
 
@@ -33,7 +34,7 @@ Column {
     }
 
     ListItem.Standard {
-        text: i18n.tr("Cellular data")
+        text: I18nd.tr("Cellular data")
         control: Switch {
             id: dataSwitch
             objectName: "data"
@@ -70,7 +71,7 @@ Column {
                                 model.Sim.PrimaryPhoneNumber : model.Sim.Imsi) + ")"
                 }
                 else {
-                    return i18n.tr("No SIM detected")
+                    return I18nd.tr("No SIM detected")
                 }
             }
             subText: {
@@ -78,7 +79,7 @@ Column {
                     return ""
                 }
                 else {
-                    return i18n.tr("Insert a SIM, then restart the device.")
+                    return I18nd.tr("Insert a SIM, then restart the device.")
                 }
             }
             enabled: model.Sim !== null
@@ -144,7 +145,7 @@ Column {
     }
 
     ListItem.Standard {
-        text: i18n.tr("Data roaming")
+        text: I18nd.tr("Data roaming")
         control: Switch {
             id: roaming
             objectName: "roaming"

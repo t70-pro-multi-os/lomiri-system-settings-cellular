@@ -19,6 +19,7 @@
 */
 import QtQuick 2.4
 import MeeGo.QOfono 0.2
+import "i18nd.js" as I18nd
 
 Item {
     id: root
@@ -43,9 +44,9 @@ Item {
 
     function techToString (tech) {
         var strings = {
-            'gsm': i18n.tr("2G only (saves battery)"),
-            'umts': i18n.tr("2G/3G"),
-            'lte': i18n.tr("2G/3G/4G")
+            'gsm': I18nd.tr("2G only (saves battery)"),
+            'umts': I18nd.tr("2G/3G"),
+            'lte': I18nd.tr("2G/3G/4G")
         };
         strings['umts_enable'] = strings['umts'];
         return strings[tech] || "";

@@ -14,6 +14,7 @@ set(QML_SOURCES
     PageCarriersAndApns.qml
     PageComponent.qml
     sims.js
+    i18nd.js
 )
 
 add_library(LomiriCellularPanel MODULE
