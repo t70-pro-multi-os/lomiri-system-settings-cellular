@@ -21,6 +21,7 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
+import "i18nd.js" as I18nd
 
 Column {
     id: simList
@@ -85,7 +86,7 @@ Column {
         nameField.forceActiveFocus();
     }
 
-    SettingsItemTitle { text: i18n.tr("Edit SIM Name") }
+    SettingsItemTitle { text: I18nd.tr("Edit SIM Name") }
 
     ListItem.ExpandablesColumn {
         anchors {
@@ -200,7 +201,7 @@ Column {
             Button {
                 id: cancel
                 objectName: "cancelRename"
-                text: i18n.tr("Cancel")
+                text: I18nd.tr("Cancel")
                 width: (editor.width / 2) - units.gu(1)
                 onClicked: {
                     simList.state = "";
@@ -211,7 +212,7 @@ Column {
                 id: rename
                 objectName: "doRename"
                 enabled: nameField.text
-                text: i18n.tr("OK")
+                text: I18nd.tr("OK")
                 width: (editor.width / 2) - units.gu(1)
                 action: renameAction
             }

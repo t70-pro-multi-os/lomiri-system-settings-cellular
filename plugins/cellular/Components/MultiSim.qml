@@ -24,6 +24,7 @@ import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.Cellular 1.0
 import Lomiri.Components.ListItems 1.3 as ListItems
+import "i18nd.js" as I18nd
 
 Column {
     id: multiSim
@@ -52,12 +53,12 @@ Column {
 
     SettingsListItems.StandardProgression {
         id: dataUsage
-        text: i18n.tr("Data usage statistics")
+        text: I18nd.tr("Data usage statistics")
         visible: showAllUI
     }
 
     SettingsListItems.SingleValueProgression {
-        text: i18n.tr("Carriers")
+        text: I18nd.tr("Carriers")
         id: chooseCarrier
         objectName: "carrierApnEntry"
         progressionVisible: enabled
@@ -80,7 +81,7 @@ Column {
 
     ListItems.Divider {}
 
-    SettingsItemTitle { text: i18n.tr("Connection type:") }
+    SettingsItemTitle { text: I18nd.tr("Connection type:") }
 
     Repeater {
         model: sims

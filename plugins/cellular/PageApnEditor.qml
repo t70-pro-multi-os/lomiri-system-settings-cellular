@@ -27,6 +27,7 @@ import Lomiri.Components.ListItems 1.3 as ListItem
 import MeeGo.QOfono 0.2
 import "Components" as LocalComponents
 import "apn_editor.js" as Editor
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
@@ -68,7 +69,7 @@ ItemPage {
 
     header: PageHeader {
         id: chooseApnHeader
-        title: contextQML ? i18n.tr("Edit") : i18n.tr("New APN")
+        title: contextQML ? I18nd.tr("Edit") : I18nd.tr("New APN")
         flickable: scrollArea
         trailingActionBar {
             actions: [
@@ -129,14 +130,14 @@ ItemPage {
                 anchors { left: parent.left; right: parent.right; }
 
                 SettingsItemTitle {
-                    text: i18n.tr("Used for:")
+                    text: I18nd.tr("Used for:")
                 }
 
                 ListItem.ItemSelector {
-                    model: [i18n.tr("Internet and MMS"),
-                            i18n.tr("Internet"),
-                            i18n.tr("MMS"),
-                            i18n.tr("LTE"), ]
+                    model: [I18nd.tr("Internet and MMS"),
+                            I18nd.tr("Internet"),
+                            I18nd.tr("MMS"),
+                            I18nd.tr("LTE"), ]
                     id: typeSel
                     objectName: "typeSelector"
                     delegate: OptionSelectorDelegate {
@@ -154,7 +155,7 @@ ItemPage {
 
                 SettingsItemTitle {
                     anchors { left: parent.left; right: parent.right }
-                    text: i18n.tr("Name")
+                    text: I18nd.tr("Name")
                 }
 
                 LocalComponents.LabelTextField {
@@ -163,7 +164,7 @@ ItemPage {
                     objectName: "name"
                     inputMethodHints: Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText
-                    placeholderText: i18n.tr("Enter a name describing the APN")
+                    placeholderText: I18nd.tr("Enter a name describing the APN")
                     next: accessPointName
                     Component.onCompleted: forceActiveFocus()
                     onActiveFocusChanged: if (activeFocus) Editor.makeMeVisible(
@@ -179,7 +180,7 @@ ItemPage {
                     anchors { left: parent.left; right: parent.right }
                     /* TRANSLATORS: This string is a description of a text
                     field and should thus be concise. */
-                    text: i18n.tr("APN")
+                    text: I18nd.tr("APN")
                 }
 
                 LocalComponents.LabelTextField {
@@ -189,7 +190,7 @@ ItemPage {
                     inputMethodHints: Qt.ImhUrlCharactersOnly |
                                       Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText
-                    placeholderText: i18n.tr("Enter the name of the access point")
+                    placeholderText: I18nd.tr("Enter the name of the access point")
                     next: isMms || isCombo ? messageCenter : username
                     onActiveFocusChanged: if (activeFocus) Editor.makeMeVisible(
                         accessPointName)
@@ -203,7 +204,7 @@ ItemPage {
 
                 SettingsItemTitle {
                     anchors { left: parent.left; right: parent.right }
-                    text: i18n.tr("MMSC")
+                    text: I18nd.tr("MMSC")
                 }
 
                 LocalComponents.LabelTextField {
@@ -213,7 +214,7 @@ ItemPage {
                     inputMethodHints: Qt.ImhUrlCharactersOnly |
                                       Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText
-                    placeholderText: i18n.tr("Enter message center")
+                    placeholderText: I18nd.tr("Enter message center")
                     next: messageProxy
                     onFocusChanged: {
                         if (!focus && text.length > 0) {
@@ -231,7 +232,7 @@ ItemPage {
 
                 SettingsItemTitle {
                     anchors { left: parent.left; right: parent.right }
-                    text: i18n.tr("Proxy")
+                    text: I18nd.tr("Proxy")
                 }
 
                 LocalComponents.LabelTextField {
@@ -241,7 +242,7 @@ ItemPage {
                     inputMethodHints: Qt.ImhUrlCharactersOnly |
                                       Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText
-                    placeholderText: i18n.tr("Enter message proxy")
+                    placeholderText: I18nd.tr("Enter message proxy")
                     next: port
                     onTextChanged: {
                         movePortDelay.running = false;
@@ -286,7 +287,7 @@ ItemPage {
 
                 SettingsItemTitle {
                     id: portLabel
-                    text: i18n.tr("Proxy port")
+                    text: I18nd.tr("Proxy port")
                 }
 
                 LocalComponents.LabelTextField {
@@ -297,7 +298,7 @@ ItemPage {
                     inputMethodHints: Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText
                     validator: portValidator
-                    placeholderText: i18n.tr("Enter message proxy port")
+                    placeholderText: I18nd.tr("Enter message proxy port")
                     next: username
                     onActiveFocusChanged: if (activeFocus) Editor.makeMeVisible(
                         port)
@@ -315,7 +316,7 @@ ItemPage {
 
                 SettingsItemTitle {
                     width: parent.width
-                    text: i18n.tr("User name")
+                    text: I18nd.tr("User name")
                 }
 
                 LocalComponents.LabelTextField {
@@ -325,7 +326,7 @@ ItemPage {
                     inputMethodHints: Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText |
                                       Qt.ImhSensitiveData
-                    placeholderText: i18n.tr("Enter username")
+                    placeholderText: I18nd.tr("Enter username")
                     next: password
                     onActiveFocusChanged: if (activeFocus) Editor.makeMeVisible(
                         username)
@@ -338,7 +339,7 @@ ItemPage {
 
                 SettingsItemTitle {
                     width: parent.width
-                    text: i18n.tr("Password")
+                    text: I18nd.tr("Password")
                 }
 
                 LocalComponents.LabelTextField {
@@ -350,7 +351,7 @@ ItemPage {
                     inputMethodHints: Qt.ImhNoAutoUppercase |
                                       Qt.ImhNoPredictiveText |
                                       Qt.ImhSensitiveData
-                    placeholderText: i18n.tr("Enter password")
+                    placeholderText: I18nd.tr("Enter password")
                     next: name
                     onActiveFocusChanged: if (activeFocus) Editor.makeMeVisible(
                         password)
@@ -364,14 +365,14 @@ ItemPage {
 
                 SettingsItemTitle {
                     width: parent.width
-                    text: i18n.tr("Authentication")
+                    text: I18nd.tr("Authentication")
                 }
 
                 ListItem.ItemSelector {
-                    model: [i18n.tr("None"),
-                            i18n.tr("PAP or CHAP"),
-                            i18n.tr("PAP only"),
-                            i18n.tr("CHAP only")]
+                    model: [I18nd.tr("None"),
+                            I18nd.tr("PAP or CHAP"),
+                            I18nd.tr("PAP only"),
+                            I18nd.tr("CHAP only")]
                 }
             }
 
@@ -382,13 +383,13 @@ ItemPage {
 
                 SettingsItemTitle {
                     width: parent.width
-                    text: i18n.tr("Protocol")
+                    text: I18nd.tr("Protocol")
                 }
 
                 ListItem.ItemSelector {
-                    model: [i18n.tr("IPv4"),
-                            i18n.tr("IPv6"),
-                            i18n.tr("IPv4v6")]
+                    model: [I18nd.tr("IPv4"),
+                            I18nd.tr("IPv6"),
+                            I18nd.tr("IPv4v6")]
                 }
             }
         }

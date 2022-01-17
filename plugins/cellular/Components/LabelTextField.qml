@@ -21,6 +21,7 @@ import Lomiri.Components 1.3
 import Lomiri.Components.Themes.Ambiance 1.3
 import Ubuntu.Keyboard 0.1
 import SystemSettings 1.0
+import "i18nd.js" as I18nd
 
 TextField {
     id: field
@@ -48,7 +49,7 @@ TextField {
     // Ubuntu.Keyboard
     // TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
     // this word must be less than 5 characters
-    InputMethod.extensions: { "enterKeyText": i18n.tr("Next") }
+    InputMethod.extensions: { "enterKeyText": I18nd.tr("Next") }
     KeyNavigation.tab: next
     Keys.onReturnPressed: next.forceActiveFocus()
 }

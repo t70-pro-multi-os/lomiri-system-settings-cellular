@@ -22,6 +22,7 @@ import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import Lomiri.SystemSettings.Cellular 1.0
+import "i18nd.js" as I18nd
 
 Column {
 
@@ -30,14 +31,14 @@ Column {
     property var m: ["ask", sims[0].path, sims[1].path]
 
     function getNameFromIndex (index) {
-        return [i18n.tr("Ask me each time"), sims[0].title, sims[1].title][index];
+        return [I18nd.tr("Ask me each time"), sims[0].title, sims[1].title][index];
     }
 
     LomiriCellularPanel {
         id: phoneSettings
     }
 
-    SettingsItemTitle { text: i18n.tr("For outgoing calls, use:") }
+    SettingsItemTitle { text: I18nd.tr("For outgoing calls, use:") }
 
     ListItem.ItemSelector {
         id: callsDefaultSim
@@ -54,12 +55,12 @@ Column {
     }
 
     ListItem.Caption {
-        text: i18n.tr("You can change the SIM for individual calls, or for contacts in the address book.")
+        text: I18nd.tr("You can change the SIM for individual calls, or for contacts in the address book.")
     }
 
     ListItem.Divider {}
 
-    SettingsItemTitle { text: i18n.tr("For messages, use:") }
+    SettingsItemTitle { text: I18nd.tr("For messages, use:") }
 
     ListItem.ItemSelector {
         id: messagesDefaultSim

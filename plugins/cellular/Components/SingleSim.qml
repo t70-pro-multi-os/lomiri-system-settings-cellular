@@ -22,6 +22,7 @@ import SystemSettings 1.0
 import Lomiri.Connectivity 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
+import "i18nd.js" as I18nd
 
 Column {
 
@@ -66,7 +67,7 @@ Column {
     }
     SettingsListItems.Standard {
         id: selector
-        text: i18n.tr("Cellular data:")
+        text: I18nd.tr("Cellular data:")
         Switch {
             id: dataSwitch
             objectName: "data"
@@ -89,7 +90,7 @@ Column {
 
     SettingsListItems.Standard {
         id: dataRoamingItem
-        text: i18n.tr("Data roaming")
+        text: I18nd.tr("Data roaming")
         Switch {
             id: roaming
             objectName: "roaming"
@@ -102,12 +103,12 @@ Column {
     }
 
     SettingsListItems.StandardProgression{
-        text: i18n.tr("Data usage statistics")
+        text: I18nd.tr("Data usage statistics")
         visible: showAllUI
     }
 
     SettingsListItems.SingleValueProgression {
-        text: i18n.tr("Carrier & APN");
+        text: I18nd.tr("Carrier & APN");
         id: chooseCarrier
         objectName: "carrierApnEntry"
         value: sim.netReg.name || ""

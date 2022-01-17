@@ -21,10 +21,11 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
-    title: i18n.tr("Carrier & APN")
+    title: I18nd.tr("Carrier & APN")
     objectName: "carrierApnPage"
     flickable: scrollWidget
 
@@ -42,21 +43,21 @@ ItemPage {
             anchors.right: parent.right
 
             SettingsListItems.SingleValueProgression {
-                text: i18n.tr("Carrier")
+                text: I18nd.tr("Carrier")
                 objectName: "carrier"
-                value: sim.netReg.name ? sim.netReg.name : i18n.tr("None")
+                value: sim.netReg.name ? sim.netReg.name : I18nd.tr("None")
                 enabled: (sim.netReg.status !== "") &&
                     (sim.netReg.mode !== "auto-only")
                 progressionVisible: enabled
                 onClicked: pageStack.addPageToNextColumn(root,
                     Qt.resolvedUrl("PageChooseCarrier.qml"), {
                     sim: sim,
-                    title: i18n.tr("Carrier")
+                    title: I18nd.tr("Carrier")
                 })
             }
 
             SettingsListItems.SingleValueProgression {
-                text: i18n.tr("APN")
+                text: I18nd.tr("APN")
                 objectName: "apn"
                 progressionVisible: enabled
                 onClicked: pageStack.addPageToNextColumn(root,

@@ -26,10 +26,11 @@ import MeeGo.QOfono 0.2
 import QMenuModel 1.0
 import "Components" as LocalComponents
 import "sims.js" as Sims
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
-    title: i18n.tr("Cellular")
+    title: I18nd.tr("Cellular")
     flickable: flick
     objectName: "cellularPage"
 

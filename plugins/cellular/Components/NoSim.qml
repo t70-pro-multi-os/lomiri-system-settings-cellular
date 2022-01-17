@@ -19,6 +19,7 @@
 */
 import QtQuick 2.4
 import Lomiri.Components 1.3
+import "i18nd.js" as I18nd
 
 Column {
 
@@ -33,7 +34,7 @@ Column {
 
     Label {
         anchors { left: parent.left; right: parent.right; }
-        text: i18n.tr("No SIM detected")
+        text: I18nd.tr("No SIM detected")
         fontSize: "large"
         horizontalAlignment: Text.AlignHCenter
         color: theme.palette.normal.negative
@@ -42,7 +43,7 @@ Column {
 
     Label {
         anchors { left: parent.left; right: parent.right; }
-        text: i18n.tr("Insert a SIM, then restart the device.")
+        text: I18nd.tr("Insert a SIM, then restart the device.")
         horizontalAlignment: Text.AlignHCenter
         color: theme.palette.normal.backgroundSecondaryText
         wrapMode: Text.WordWrap

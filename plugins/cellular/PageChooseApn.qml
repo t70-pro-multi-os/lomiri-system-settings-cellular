@@ -31,6 +31,7 @@ import Lomiri.Components.Popups 1.3
 import MeeGo.QOfono 0.2
 import Lomiri.SystemSettings.Cellular 1.0
 import "apn_manager.js" as Manager
+import "i18nd.js" as I18nd
 
 ItemPage {
     id: root
@@ -38,7 +39,7 @@ ItemPage {
 
     header: PageHeader {
         id: chooseApnHeader
-        title: i18n.tr("APN")
+        title: I18nd.tr("APN")
         flickable: scrollWidget
         trailingActionBar {
             actions: [
@@ -82,19 +83,19 @@ ItemPage {
 
     ListModel {
         id: mmsContexts
-        property string title: i18n.tr("MMS APN")
+        property string title: I18nd.tr("MMS APN")
         property string type: 'mms'
     }
 
     ListModel {
         id: internetContexts
-        property string title: i18n.tr("Internet APN")
+        property string title: I18nd.tr("Internet APN")
         property string type: 'internet'
     }
 
     ListModel {
         id: iaContexts
-        property string title: i18n.tr("LTE APN")
+        property string title: I18nd.tr("LTE APN")
         property string type: 'ia'
     }
 
@@ -104,13 +105,13 @@ ItemPage {
             property bool isCombined: type === 'internet' && messageCenter
             property string typeString: {
                 if (isCombined) {
-                    return i18n.tr("Internet and MMS");
+                    return I18nd.tr("Internet and MMS");
                 } else if (type === 'internet' && !messageCenter) {
-                    return i18n.tr("Internet");
+                    return I18nd.tr("Internet");
                 } else if (type === 'ia') {
-                    return i18n.tr("LTE");
+                    return I18nd.tr("LTE");
                 } else if (type === 'mms') {
-                    return i18n.tr("MMS");
+                    return I18nd.tr("MMS");
                 } else {
                     return type;
                 }
@@ -153,7 +154,7 @@ ItemPage {
                 left: parent.left
                 margins: units.gu(2)
             }
-            text: i18n.tr("Reset All APN Settings…")
+            text: I18nd.tr("Reset All APN Settings…")
             onClicked: PopupUtils.open(resetDialog)
         }
     }
@@ -162,11 +163,11 @@ ItemPage {
         id: resetDialog
         Dialog {
             id: dialogue
-            title: i18n.tr("Reset APN Settings")
-            text: i18n.tr("Are you sure that you want to Reset APN Settings?")
+            title: I18nd.tr("Reset APN Settings")
+            text: I18nd.tr("Are you sure that you want to Reset APN Settings?")
 
             Button {
-                text: i18n.tr("Reset")
+                text: I18nd.tr("Reset")
                 color: theme.palette.normal.negative
                 onClicked: {
                     Manager.reset();
@@ -175,7 +176,7 @@ ItemPage {
             }
 
             Button {
-                text: i18n.tr("Cancel")
+                text: I18nd.tr("Cancel")
                 onClicked: PopupUtils.close(dialogue)
             }
         }
@@ -189,16 +190,16 @@ ItemPage {
             property OfonoContextConnection combined
             /* TRANSLATORS: %1 is the MMS APN that the user has chosen to be
             “preferred”. */
-            title: i18n.tr("Prefer %1").arg(mms.name)
+            title: I18nd.tr("Prefer %1").arg(mms.name)
             /* TRANSLATORS: %1 is the MMS APN that the user has chosen to be
             “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
             APN that will be “de-preferred” as a result of this action. */
-            text: i18n.tr("You have chosen %1 as your preferred MMS APN. " +
+            text: I18nd.tr("You have chosen %1 as your preferred MMS APN. " +
                           "This disconnects an Internet connection provided " +
                           "by %2.").arg(mms.name).arg(combined.name)
 
             Button {
-                text: i18n.tr("Disconnect")
+                text: I18nd.tr("Disconnect")
                 onClicked: {
                     Manager.setPreferred(mms, true, true);
                     PopupUtils.close(dialogue);
@@ -206,7 +207,7 @@ ItemPage {
             }
 
             Button {
-                text: i18n.tr("Cancel")
+                text: I18nd.tr("Cancel")
                 onClicked: PopupUtils.close(dialogue)
             }
         }
@@ -220,16 +221,16 @@ ItemPage {
             property OfonoContextConnection combined
             /* TRANSLATORS: %1 is the Internet APN that the user has chosen to
             be “preferred”. */
-            title: i18n.tr("Prefer %1").arg(internet.name)
+            title: I18nd.tr("Prefer %1").arg(internet.name)
             /* TRANSLATORS: %1 is the Internet APN that the user has chosen to
             be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
             APN that will be “de-preferred” as a result of this action. */
-            text: i18n.tr("You have chosen %1 as your preferred Internet APN. " +
+            text: I18nd.tr("You have chosen %1 as your preferred Internet APN. " +
                           "This disables the MMS configuration provided " +
                           "by %2.").arg(internet.name).arg(combined.name)
 
             Button {
-                text: i18n.tr("Disable")
+                text: I18nd.tr("Disable")
                 onClicked: {
                     Manager.setPreferred(internet, true, true);
                     PopupUtils.close(dialogue);
@@ -237,7 +238,7 @@ ItemPage {
             }
 
             Button {
-                text: i18n.tr("Cancel")
+                text: I18nd.tr("Cancel")
                 onClicked: PopupUtils.close(dialogue)
             }
         }
@@ -251,19 +252,19 @@ ItemPage {
             /* TRANSLATORS: %1 is the APN that the user has disconnected or
             disabled. */
             title: context.type === 'internet' ?
-                i18n.tr("Disconnect %1").arg(context.name) :
-                i18n.tr("Disable %1").arg(context.name)
+                I18nd.tr("Disconnect %1").arg(context.name) :
+                I18nd.tr("Disable %1").arg(context.name)
 
             /* TRANSLATORS: %1 is the APN that the user has disconnected or
             disabled. */
             text: context.type === 'internet' ?
-                i18n.tr("This disconnects %1.").arg(context.name) :
-                i18n.tr("This disables %1.").arg(context.name)
+                I18nd.tr("This disconnects %1.").arg(context.name) :
+                I18nd.tr("This disables %1.").arg(context.name)
 
             Button {
                 text: context.type === 'mms' ?
-                    i18n.tr("Disable") :
-                    i18n.tr("Disconnect")
+                    I18nd.tr("Disable") :
+                    I18nd.tr("Disconnect")
                 onClicked: {
                     Manager.setPreferred(context, false, true);
                     PopupUtils.close(dialogue);
@@ -271,7 +272,7 @@ ItemPage {
             }
 
             Button {
-                text: i18n.tr("Cancel")
+                text: I18nd.tr("Cancel")
                 onClicked: PopupUtils.close(dialogue)
             }
         }
@@ -300,7 +301,7 @@ ItemPage {
                 actions: [
                     Action {
                         iconName: "delete"
-                        name: i18n.tr("Delete")
+                        name: I18nd.tr("Delete")
                         onTriggered: Manager.removeContext(path)
                     }
                 ]

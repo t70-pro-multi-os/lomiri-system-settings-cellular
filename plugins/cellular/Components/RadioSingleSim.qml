@@ -21,6 +21,7 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
+import "i18nd.js" as I18nd
 
 Column {
     id: radioSingleSim
@@ -28,7 +29,7 @@ Column {
 
     property bool enabled: sim.radioSettings.technologyPreference !== ""
 
-    SettingsItemTitle { text: i18n.tr("Connection type:") }
+    SettingsItemTitle { text: I18nd.tr("Connection type:") }
 
     ListItem.ItemSelector {
         id: selector
