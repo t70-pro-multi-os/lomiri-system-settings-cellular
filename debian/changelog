@@ -1,3 +1,9 @@
+lomiri-system-settings-cellular (1.0+ubports2) focal; urgency=medium
+
+  * Fix plugin installation path
+
+ -- Guido Berhoerster <guido+gitlab.com@berhoerster.name>  Thu, 20 Jan 2022 14:05:16 +0100
+
 lomiri-system-settings-cellular (1.0+ubports1) focal; urgency=medium
 
   * Initial Release
