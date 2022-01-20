@@ -28,6 +28,7 @@ pkg_check_modules(LomiriSystemSettings
 )
 pkg_get_variable(PLUGIN_MANIFEST_DIR LomiriSystemSettings plugin_manifest_dir)
 pkg_get_variable(PLUGIN_PRIVATE_MODULE_DIR LomiriSystemSettings plugin_private_module_dir)
+pkg_get_variable(PLUGIN_MODULE_DIR LomiriSystemSettings plugin_module_dir)
 pkg_get_variable(PLUGIN_QML_DIR LomiriSystemSettings plugin_qml_dir)
 
 add_subdirectory(plugins/cellular)
