@@ -22,7 +22,7 @@ import SystemSettings 1.0
 import Lomiri.Components 1.3
 import Lomiri.Components.ListItems 1.3 as ListItem
 import Lomiri.Connectivity 1.0
-import "i18nd.js" as I18nd
+import "../i18nd.js" as I18nd
 
 Column {
 

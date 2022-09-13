@@ -19,7 +19,7 @@
 */
 import QtQuick 2.4
 import Lomiri.Components 1.3
-import "i18nd.js" as I18nd
+import "../i18nd.js" as I18nd
 
 Column {
 

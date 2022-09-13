@@ -21,7 +21,7 @@ import Lomiri.Components 1.3
 import Lomiri.Components.Themes.Ambiance 1.3
 import Ubuntu.Keyboard 0.1
 import SystemSettings 1.0
-import "i18nd.js" as I18nd
+import "../i18nd.js" as I18nd
 
 TextField {
     id: field
