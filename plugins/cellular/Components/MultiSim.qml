@@ -24,7 +24,7 @@ import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
 import Lomiri.SystemSettings.Cellular 1.0
 import Lomiri.Components.ListItems 1.3 as ListItems
-import "i18nd.js" as I18nd
+import "../i18nd.js" as I18nd
 
 Column {
     id: multiSim

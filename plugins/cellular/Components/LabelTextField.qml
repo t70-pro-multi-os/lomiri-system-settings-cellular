@@ -19,9 +19,9 @@
 import QtQuick 2.4
 import Lomiri.Components 1.3
 import Lomiri.Components.Themes.Ambiance 1.3
-import Ubuntu.Keyboard 0.1
+import Lomiri.Keyboard 0.1
 import SystemSettings 1.0
-import "i18nd.js" as I18nd
+import "../i18nd.js" as I18nd
 
 TextField {
     id: field
@@ -46,7 +46,7 @@ TextField {
         color: Theme.palette.selected.backgroundText
     }
 
-    // Ubuntu.Keyboard
+    // Lomiri.Keyboard
     // TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
     // this word must be less than 5 characters
     InputMethod.extensions: { "enterKeyText": I18nd.tr("Next") }
