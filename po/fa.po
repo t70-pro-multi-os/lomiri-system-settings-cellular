@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 13:32+0000\n"
 "PO-Revision-Date: 2020-02-16 01:21+0000\n"
 "Last-Translator: HSN80 <hosseinabbasi80@outlook.com>\n"
 "Language-Team: Persian <https://translate.ubports.com/projects/ubports/"
@@ -19,33 +19,6 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 3.8\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
-
-#: ../plugins/cellular/PageApnEditor.qml:371
-#: ../plugins/cellular/PageCarrierAndApn.qml:47
-#: ../plugins/cellular/PageCarriersAndApns.qml:59
-msgid "None"
-msgstr "هيچ‌کدام"
-
-#: ../plugins/cellular/PageChooseApn.qml:178
-#: ../plugins/cellular/PageChooseApn.qml:209
-#: ../plugins/cellular/PageChooseApn.qml:240
-#: ../plugins/cellular/PageChooseApn.qml:274
-#: ../plugins/cellular/Components/SimEditor.qml:203
-msgid "Cancel"
-msgstr "انصراف"
-
-#: ../plugins/cellular/PageApnEditor.qml:157
-msgid "Name"
-msgstr "نام"
-
-#: ../plugins/cellular/PageChooseApn.qml:201
-#: ../plugins/cellular/PageChooseApn.qml:266
-msgid "Disconnect"
-msgstr "قطع اتّصال"
-
-#: ../plugins/cellular/Components/SimEditor.qml:214
-msgid "OK"
-msgstr "قبول"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
 msgid "Edit"
@@ -80,6 +53,10 @@ msgstr "پیام چندرسانه‌ای"
 #: ../plugins/cellular/PageChooseApn.qml:111
 msgid "LTE"
 msgstr ""
+
+#: ../plugins/cellular/PageApnEditor.qml:157
+msgid "Name"
+msgstr "نام"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
@@ -147,6 +124,12 @@ msgstr "عبارت‌عبور را وارد کنید"
 msgid "Authentication"
 msgstr "آگهی‌ها"
 
+#: ../plugins/cellular/PageApnEditor.qml:371
+#: ../plugins/cellular/PageCarrierAndApn.qml:47
+#: ../plugins/cellular/PageCarriersAndApns.qml:59
+msgid "None"
+msgstr "هيچ‌کدام"
+
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
 msgstr ""
@@ -178,7 +161,6 @@ msgid "IPv4v6"
 msgstr ""
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:27
-#: ../plugins/cellular/Components/SingleSim.qml:110
 #, fuzzy
 msgid "Carrier & APN"
 msgstr "اپراتور"
@@ -228,6 +210,21 @@ msgstr "آیا مطمئنید که می‌خواهید تنظیمات نقطه�
 msgid "Reset"
 msgstr "بازنشانی"
 
+#: ../plugins/cellular/PageChooseApn.qml:178
+#: ../plugins/cellular/PageChooseApn.qml:209
+#: ../plugins/cellular/PageChooseApn.qml:240
+#: ../plugins/cellular/PageChooseApn.qml:274
+msgid "Cancel"
+msgstr "انصراف"
+
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
@@ -245,6 +242,11 @@ msgstr ""
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
 msgstr ""
+
+#: ../plugins/cellular/PageChooseApn.qml:201
+#: ../plugins/cellular/PageChooseApn.qml:266
+msgid "Disconnect"
+msgstr "قطع اتّصال"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
@@ -288,156 +290,104 @@ msgstr "حذف"
 msgid "Automatically"
 msgstr "به صورت خودکار"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../plugins/cellular/PageComponent.qml:32 ../build/po/settings.js:112
+#: ../plugins/cellular/PageComponent.qml:32
 msgid "Cellular"
 msgstr "سلّولی"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:36
+#~ msgid "OK"
+#~ msgstr "قبول"
+
 #, fuzzy
-msgid "Cellular data"
-msgstr "داده‌های سلّولی:"
+#~ msgid "Cellular data"
+#~ msgstr "داده‌های سلّولی:"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:73
-#: ../plugins/cellular/Components/NoSim.qml:36
 #, fuzzy
-msgid "No SIM detected"
-msgstr "هیچ چیز پیدا نشد"
+#~ msgid "No SIM detected"
+#~ msgstr "هیچ چیز پیدا نشد"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:81
-#: ../plugins/cellular/Components/NoSim.qml:45
 #, fuzzy
-msgid "Insert a SIM, then restart the device."
-msgstr "یک سیم‌کارت بیفزایید و دستگاهتان را شروع مجدّد کنید"
+#~ msgid "Insert a SIM, then restart the device."
+#~ msgstr "یک سیم‌کارت بیفزایید و دستگاهتان را شروع مجدّد کنید"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:147
-#: ../plugins/cellular/Components/SingleSim.qml:92
-msgid "Data roaming"
-msgstr "رومینگ داده"
+#~ msgid "Data roaming"
+#~ msgstr "رومینگ داده"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:33
-msgid "Ask me each time"
-msgstr "هربار پرسیده شود"
+#~ msgid "Ask me each time"
+#~ msgstr "هربار پرسیده شود"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:40
-msgid "For outgoing calls, use:"
-msgstr "برای تماس‌های خروجی استفاده شود:"
+#~ msgid "For outgoing calls, use:"
+#~ msgstr "برای تماس‌های خروجی استفاده شود:"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:57
-msgid ""
-"You can change the SIM for individual calls, or for contacts in the address "
-"book."
-msgstr ""
-"می‌توانید به صورت جدا برای هر تماسی، یا برای مخاطبین داخل دفترچه تلفن، "
-"تنظیمات سیم‌کارت را عوض کنید."
+#~ msgid ""
+#~ "You can change the SIM for individual calls, or for contacts in the "
+#~ "address book."
+#~ msgstr ""
+#~ "می‌توانید به صورت جدا برای هر تماسی، یا برای مخاطبین داخل دفترچه تلفن، "
+#~ "تنظیمات سیم‌کارت را عوض کنید."
 
-#: ../plugins/cellular/Components/DefaultSim.qml:62
-msgid "For messages, use:"
-msgstr "برای پیام‌ها استفاده شود:"
+#~ msgid "For messages, use:"
+#~ msgstr "برای پیام‌ها استفاده شود:"
 
-#. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
-#. this word must be less than 5 characters
-#: ../plugins/cellular/Components/LabelTextField.qml:51
-msgid "Next"
-msgstr ""
+#~ msgid "Data usage statistics"
+#~ msgstr "آمار مصرف داده"
 
-#: ../plugins/cellular/Components/MultiSim.qml:55
-#: ../plugins/cellular/Components/SingleSim.qml:105
-msgid "Data usage statistics"
-msgstr "آمار مصرف داده"
+#~ msgid "Carriers"
+#~ msgstr "اپراتور"
 
-#: ../plugins/cellular/Components/MultiSim.qml:60
-msgid "Carriers"
-msgstr "اپراتور"
-
-#: ../plugins/cellular/Components/MultiSim.qml:83
-#: ../plugins/cellular/Components/RadioSingleSim.qml:31
 #, fuzzy
-msgid "Connection type:"
-msgstr "متّصل"
+#~ msgid "Connection type:"
+#~ msgstr "متّصل"
 
-#: ../plugins/cellular/Components/Sim.qml:46
-msgid "2G only (saves battery)"
-msgstr "فقط نسل دوم (باتری را حفظ می‌کند)"
+#~ msgid "2G only (saves battery)"
+#~ msgstr "فقط نسل دوم (باتری را حفظ می‌کند)"
 
-#: ../plugins/cellular/Components/Sim.qml:47
-msgid "2G/3G (faster)"
-msgstr "نسل دوم/سوم (سریع‌تر)"
+#~ msgid "2G/3G (faster)"
+#~ msgstr "نسل دوم/سوم (سریع‌تر)"
 
-#: ../plugins/cellular/Components/Sim.qml:48
-msgid "2G/3G/4G (faster)"
-msgstr "نسل دوم/سوم/چهارم (سریع‌تر)"
+#~ msgid "2G/3G/4G (faster)"
+#~ msgstr "نسل دوم/سوم/چهارم (سریع‌تر)"
 
-#: ../plugins/cellular/Components/SimEditor.qml:88
-msgid "Edit SIM Name"
-msgstr "ویرایش نام سیم‌کارت"
+#~ msgid "Edit SIM Name"
+#~ msgstr "ویرایش نام سیم‌کارت"
 
-#: ../plugins/cellular/Components/SingleSim.qml:69
-msgid "Cellular data:"
-msgstr "داده‌های سلّولی:"
+#~ msgid "Cellular data:"
+#~ msgstr "داده‌های سلّولی:"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:114
-msgid "cellular"
-msgstr "شبکه همراه"
+#~ msgid "cellular"
+#~ msgstr "شبکه همراه"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:116
-msgid "network"
-msgstr "شبکه"
+#~ msgid "network"
+#~ msgstr "شبکه"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:118
-msgid "mobile"
-msgstr "تلفن همراه"
+#~ msgid "mobile"
+#~ msgstr "تلفن همراه"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:120
-msgid "gsm"
-msgstr "جی‌اس‌ام"
+#~ msgid "gsm"
+#~ msgstr "جی‌اس‌ام"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:122
-msgid "data"
-msgstr "داده"
+#~ msgid "data"
+#~ msgstr "داده"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:124
-msgid "carrier"
-msgstr "اپراتور"
+#~ msgid "carrier"
+#~ msgstr "اپراتور"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:126
-msgid "4g"
-msgstr "نسل۴"
+#~ msgid "4g"
+#~ msgstr "نسل۴"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:128
-msgid "3g"
-msgstr "نسل۳"
+#~ msgid "3g"
+#~ msgstr "نسل۳"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:130
-msgid "2g"
-msgstr "نسل۲"
+#~ msgid "2g"
+#~ msgstr "نسل۲"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:132
-msgid "lte"
-msgstr "lte"
+#~ msgid "lte"
+#~ msgstr "lte"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:134
-msgid "apn"
-msgstr "apn"
+#~ msgid "apn"
+#~ msgstr "apn"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:136
-msgid "roam"
-msgstr "رومینگ"
+#~ msgid "roam"
+#~ msgstr "رومینگ"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:138
-msgid "sim"
-msgstr "سیم‌کارت"
-
+#~ msgid "sim"
+#~ msgstr "سیم‌کارت"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 13:32+0000\n"
 "PO-Revision-Date: 2020-10-26 22:41+0000\n"
 "Last-Translator: Adria <adriamartinmor@gmail.com>\n"
 "Language-Team: Sardinian <https://translate.ubports.com/projects/ubports/"
@@ -18,33 +18,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 3.11.3\n"
-
-#: ../plugins/cellular/PageApnEditor.qml:371
-#: ../plugins/cellular/PageCarrierAndApn.qml:47
-#: ../plugins/cellular/PageCarriersAndApns.qml:59
-msgid "None"
-msgstr "Peruna"
-
-#: ../plugins/cellular/PageChooseApn.qml:178
-#: ../plugins/cellular/PageChooseApn.qml:209
-#: ../plugins/cellular/PageChooseApn.qml:240
-#: ../plugins/cellular/PageChooseApn.qml:274
-#: ../plugins/cellular/Components/SimEditor.qml:203
-msgid "Cancel"
-msgstr "Annulla"
-
-#: ../plugins/cellular/PageApnEditor.qml:157
-msgid "Name"
-msgstr "Nòmine"
-
-#: ../plugins/cellular/PageChooseApn.qml:201
-#: ../plugins/cellular/PageChooseApn.qml:266
-msgid "Disconnect"
-msgstr "Disconnete"
-
-#: ../plugins/cellular/Components/SimEditor.qml:214
-msgid "OK"
-msgstr "AB"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
 msgid "Edit"
@@ -77,6 +50,10 @@ msgstr "MMS"
 #: ../plugins/cellular/PageChooseApn.qml:111
 msgid "LTE"
 msgstr "LTE"
+
+#: ../plugins/cellular/PageApnEditor.qml:157
+msgid "Name"
+msgstr "Nòmine"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
@@ -139,6 +116,12 @@ msgstr "Inserta sa crae"
 msgid "Authentication"
 msgstr "Autenticatzione"
 
+#: ../plugins/cellular/PageApnEditor.qml:371
+#: ../plugins/cellular/PageCarrierAndApn.qml:47
+#: ../plugins/cellular/PageCarriersAndApns.qml:59
+msgid "None"
+msgstr "Peruna"
+
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
 msgstr "PAP o CHAP"
@@ -168,7 +151,6 @@ msgid "IPv4v6"
 msgstr "IPv4v6"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:27
-#: ../plugins/cellular/Components/SingleSim.qml:110
 msgid "Carrier & APN"
 msgstr "Operadore e puntu de atzessu"
 
@@ -212,6 +194,21 @@ msgstr "Seguru chi boles resetare sa cunfiguratzione de su puntu de atzessu?"
 msgid "Reset"
 msgstr "Reseta"
 
+#: ../plugins/cellular/PageChooseApn.qml:178
+#: ../plugins/cellular/PageChooseApn.qml:209
+#: ../plugins/cellular/PageChooseApn.qml:240
+#: ../plugins/cellular/PageChooseApn.qml:274
+msgid "Cancel"
+msgstr "Annulla"
+
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
@@ -229,6 +226,11 @@ msgstr "Preferi %1"
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
 msgstr "As seberadu %1 comente puntu de atzessu pro MMS preferidu. "
+
+#: ../plugins/cellular/PageChooseApn.qml:201
+#: ../plugins/cellular/PageChooseApn.qml:266
+msgid "Disconnect"
+msgstr "Disconnete"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
@@ -271,151 +273,103 @@ msgstr "Cantzella"
 msgid "Automatically"
 msgstr "In automàticu"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../plugins/cellular/PageComponent.qml:32 ../build/po/settings.js:112
+#: ../plugins/cellular/PageComponent.qml:32
 msgid "Cellular"
 msgstr "Mòbile"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:36
-msgid "Cellular data"
-msgstr "Datos mòbiles"
+#~ msgid "OK"
+#~ msgstr "AB"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:73
-#: ../plugins/cellular/Components/NoSim.qml:36
-msgid "No SIM detected"
-msgstr "Peruna SIM rilevada"
+#~ msgid "Cellular data"
+#~ msgstr "Datos mòbiles"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:81
-#: ../plugins/cellular/Components/NoSim.qml:45
-msgid "Insert a SIM, then restart the device."
-msgstr "Inserta una SIM e torra a aviare su dispositivu."
+#~ msgid "No SIM detected"
+#~ msgstr "Peruna SIM rilevada"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:147
-#: ../plugins/cellular/Components/SingleSim.qml:92
-msgid "Data roaming"
-msgstr "Roaming de datos"
+#~ msgid "Insert a SIM, then restart the device."
+#~ msgstr "Inserta una SIM e torra a aviare su dispositivu."
 
-#: ../plugins/cellular/Components/DefaultSim.qml:33
-msgid "Ask me each time"
-msgstr "Pregonta·mi·lu cada borta"
+#~ msgid "Data roaming"
+#~ msgstr "Roaming de datos"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:40
-msgid "For outgoing calls, use:"
-msgstr "Pro fàghere mutidas, imprea:"
+#~ msgid "Ask me each time"
+#~ msgstr "Pregonta·mi·lu cada borta"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:57
-msgid ""
-"You can change the SIM for individual calls, or for contacts in the address "
-"book."
-msgstr ""
-"Podes cambiare sa SIM pro mutidas personales o pro cada cuntatu in rubrica."
+#~ msgid "For outgoing calls, use:"
+#~ msgstr "Pro fàghere mutidas, imprea:"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:62
-msgid "For messages, use:"
-msgstr "Pro is messàgios, imprea:"
+#~ msgid ""
+#~ "You can change the SIM for individual calls, or for contacts in the "
+#~ "address book."
+#~ msgstr ""
+#~ "Podes cambiare sa SIM pro mutidas personales o pro cada cuntatu in "
+#~ "rubrica."
 
-#. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
-#. this word must be less than 5 characters
-#: ../plugins/cellular/Components/LabelTextField.qml:51
-msgid "Next"
-msgstr "A in antis"
+#~ msgid "For messages, use:"
+#~ msgstr "Pro is messàgios, imprea:"
 
-#: ../plugins/cellular/Components/MultiSim.qml:55
-#: ../plugins/cellular/Components/SingleSim.qml:105
-msgid "Data usage statistics"
-msgstr "Istatìsticas de impreu de datos"
+#~ msgid "Next"
+#~ msgstr "A in antis"
 
-#: ../plugins/cellular/Components/MultiSim.qml:60
-msgid "Carriers"
-msgstr "Operadores"
+#~ msgid "Data usage statistics"
+#~ msgstr "Istatìsticas de impreu de datos"
 
-#: ../plugins/cellular/Components/MultiSim.qml:83
-#: ../plugins/cellular/Components/RadioSingleSim.qml:31
-msgid "Connection type:"
-msgstr "Genia de connessione:"
+#~ msgid "Carriers"
+#~ msgstr "Operadores"
 
-#: ../plugins/cellular/Components/Sim.qml:46
-msgid "2G only (saves battery)"
-msgstr "Isceti 2G (istràvia bateria)"
+#~ msgid "Connection type:"
+#~ msgstr "Genia de connessione:"
 
-#: ../plugins/cellular/Components/Sim.qml:47
-msgid "2G/3G (faster)"
-msgstr "2G/3G (prus lestru)"
+#~ msgid "2G only (saves battery)"
+#~ msgstr "Isceti 2G (istràvia bateria)"
 
-#: ../plugins/cellular/Components/Sim.qml:48
-msgid "2G/3G/4G (faster)"
-msgstr "2G/3G/4G (prus lestru)"
+#~ msgid "2G/3G (faster)"
+#~ msgstr "2G/3G (prus lestru)"
 
-#: ../plugins/cellular/Components/SimEditor.qml:88
-msgid "Edit SIM Name"
-msgstr "Modìfica su nòmine de sa SIM"
+#~ msgid "2G/3G/4G (faster)"
+#~ msgstr "2G/3G/4G (prus lestru)"
 
-#: ../plugins/cellular/Components/SingleSim.qml:69
-msgid "Cellular data:"
-msgstr "Datos mòbiles:"
+#~ msgid "Edit SIM Name"
+#~ msgstr "Modìfica su nòmine de sa SIM"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:114
-msgid "cellular"
-msgstr "mòbile"
+#~ msgid "Cellular data:"
+#~ msgstr "Datos mòbiles:"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:116
-msgid "network"
-msgstr "rete"
+#~ msgid "cellular"
+#~ msgstr "mòbile"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:118
-msgid "mobile"
-msgstr "mòbile"
+#~ msgid "network"
+#~ msgstr "rete"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:120
-msgid "gsm"
-msgstr "gsm"
+#~ msgid "mobile"
+#~ msgstr "mòbile"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:122
-msgid "data"
-msgstr "datos"
+#~ msgid "gsm"
+#~ msgstr "gsm"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:124
-msgid "carrier"
-msgstr "operadore"
+#~ msgid "data"
+#~ msgstr "datos"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:126
-msgid "4g"
-msgstr "4g"
+#~ msgid "carrier"
+#~ msgstr "operadore"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:128
-msgid "3g"
-msgstr "3g"
+#~ msgid "4g"
+#~ msgstr "4g"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:130
-msgid "2g"
-msgstr "2g"
+#~ msgid "3g"
+#~ msgstr "3g"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:132
-msgid "lte"
-msgstr "lte"
+#~ msgid "2g"
+#~ msgstr "2g"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:134
-msgid "apn"
-msgstr "puntu de atzessu"
+#~ msgid "lte"
+#~ msgstr "lte"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:136
-msgid "roam"
-msgstr "roam"
+#~ msgid "apn"
+#~ msgstr "puntu de atzessu"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:138
-msgid "sim"
-msgstr "sim"
+#~ msgid "roam"
+#~ msgstr "roam"
 
+#~ msgid "sim"
+#~ msgstr "sim"

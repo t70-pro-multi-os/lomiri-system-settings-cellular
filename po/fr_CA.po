@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-02-05 20:03+0000\n"
+"POT-Creation-Date: 2021-12-29 13:32+0000\n"
 "PO-Revision-Date: 2021-03-14 01:00+0000\n"
 "Last-Translator: Ryan Argente <rargente@lonerider.one>\n"
 "Language-Team: French (Canada) <https://translate.ubports.com/projects/"
@@ -18,117 +18,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 3.11.3\n"
-
-#: ../plugins/cellular/PageApnEditor.qml:371
-#: ../plugins/cellular/PageCarrierAndApn.qml:47
-#: ../plugins/cellular/PageCarriersAndApns.qml:59
-msgid "None"
-msgstr "Aucun"
-
-#: ../plugins/cellular/Components/SimEditor.qml:203
-#: ../plugins/cellular/PageChooseApn.qml:178
-#: ../plugins/cellular/PageChooseApn.qml:209
-#: ../plugins/cellular/PageChooseApn.qml:240
-#: ../plugins/cellular/PageChooseApn.qml:274
-msgid "Cancel"
-msgstr "Annuler"
-
-#: ../plugins/cellular/PageApnEditor.qml:157
-msgid "Name"
-msgstr "Nom"
-
-#: ../plugins/cellular/PageChooseApn.qml:201
-#: ../plugins/cellular/PageChooseApn.qml:266
-msgid "Disconnect"
-msgstr "Déconnecter"
-
-#: ../plugins/cellular/Components/SimEditor.qml:214
-msgid "OK"
-msgstr "OK"
-
-#: ../plugins/cellular/Components/DataMultiSim.qml:36
-msgid "Cellular data"
-msgstr "Données cellulaires"
-
-#: ../plugins/cellular/Components/DataMultiSim.qml:73
-#: ../plugins/cellular/Components/NoSim.qml:36
-msgid "No SIM detected"
-msgstr "Aucune carte SIM détectée"
-
-#: ../plugins/cellular/Components/DataMultiSim.qml:81
-#: ../plugins/cellular/Components/NoSim.qml:45
-msgid "Insert a SIM, then restart the device."
-msgstr "Insérez une carte SIM, puis redémarrez l'appareil."
-
-#: ../plugins/cellular/Components/DataMultiSim.qml:147
-#: ../plugins/cellular/Components/SingleSim.qml:92
-msgid "Data roaming"
-msgstr "Itinérance des données"
-
-#: ../plugins/cellular/Components/DefaultSim.qml:33
-msgid "Ask me each time"
-msgstr "Me demander à chaque fois"
-
-#: ../plugins/cellular/Components/DefaultSim.qml:40
-msgid "For outgoing calls, use:"
-msgstr "Pour les appels sortants, utiliser :"
-
-#: ../plugins/cellular/Components/DefaultSim.qml:57
-msgid ""
-"You can change the SIM for individual calls, or for contacts in the address "
-"book."
-msgstr ""
-"Vous pouvez changer de carte SIM pour les appels individuels ou pour les "
-"contacts dans le carnet d’adresse."
-
-#: ../plugins/cellular/Components/DefaultSim.qml:62
-msgid "For messages, use:"
-msgstr "Pour les messages, utiliser :"
-
-#. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
-#. this word must be less than 5 characters
-#: ../plugins/cellular/Components/LabelTextField.qml:51
-msgid "Next"
-msgstr "Suivant"
-
-#: ../plugins/cellular/Components/MultiSim.qml:55
-#: ../plugins/cellular/Components/SingleSim.qml:105
-msgid "Data usage statistics"
-msgstr "Données sur les statistiques d'utilisation"
-
-#: ../plugins/cellular/Components/MultiSim.qml:60
-msgid "Carriers"
-msgstr "Opérateurs"
-
-#: ../plugins/cellular/Components/MultiSim.qml:83
-#: ../plugins/cellular/Components/RadioSingleSim.qml:31
-msgid "Connection type:"
-msgstr "Type de connexion :"
-
-#: ../plugins/cellular/Components/Sim.qml:46
-msgid "2G only (saves battery)"
-msgstr "2G seulement (économise la batterie)"
-
-#: ../plugins/cellular/Components/Sim.qml:47
-msgid "2G/3G"
-msgstr "2G/3G"
-
-#: ../plugins/cellular/Components/Sim.qml:48
-msgid "2G/3G/4G"
-msgstr "2G/3G/4G"
-
-#: ../plugins/cellular/Components/SimEditor.qml:88
-msgid "Edit SIM Name"
-msgstr "Modifier le nom de la carte SIM"
-
-#: ../plugins/cellular/Components/SingleSim.qml:69
-msgid "Cellular data:"
-msgstr "Données cellulaires :"
-
-#: ../plugins/cellular/Components/SingleSim.qml:110
-#: ../plugins/cellular/PageCarrierAndApn.qml:27
-msgid "Carrier & APN"
-msgstr "Operateur et nom du point d’accès"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
 msgid "Edit"
@@ -161,6 +50,10 @@ msgstr "MMS"
 #: ../plugins/cellular/PageChooseApn.qml:111
 msgid "LTE"
 msgstr "LTE"
+
+#: ../plugins/cellular/PageApnEditor.qml:157
+msgid "Name"
+msgstr "Nom"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
@@ -223,6 +116,12 @@ msgstr "Saisissez le mot de passe"
 msgid "Authentication"
 msgstr "Authentification"
 
+#: ../plugins/cellular/PageApnEditor.qml:371
+#: ../plugins/cellular/PageCarrierAndApn.qml:47
+#: ../plugins/cellular/PageCarriersAndApns.qml:59
+msgid "None"
+msgstr "Aucun"
+
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
 msgstr "PAP ou CHAP"
@@ -250,6 +149,10 @@ msgstr "IPv6"
 #: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv4v6"
 msgstr "IPv4v6"
+
+#: ../plugins/cellular/PageCarrierAndApn.qml:27
+msgid "Carrier & APN"
+msgstr "Operateur et nom du point d’accès"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:45
 #: ../plugins/cellular/PageCarrierAndApn.qml:54
@@ -291,6 +194,21 @@ msgstr "Voulez-vous vraiment réinitialiser les paramètres des APNs?"
 msgid "Reset"
 msgstr "Réinitialiser"
 
+#: ../plugins/cellular/PageChooseApn.qml:178
+#: ../plugins/cellular/PageChooseApn.qml:209
+#: ../plugins/cellular/PageChooseApn.qml:240
+#: ../plugins/cellular/PageChooseApn.qml:274
+msgid "Cancel"
+msgstr "Annuler"
+
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
@@ -308,6 +226,11 @@ msgstr "Préférer %1"
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
 msgstr "Vous avez choisi %1 en tant que APN préféré pour les MMS. "
+
+#: ../plugins/cellular/PageChooseApn.qml:201
+#: ../plugins/cellular/PageChooseApn.qml:266
+msgid "Disconnect"
+msgstr "Déconnecter"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
@@ -350,73 +273,103 @@ msgstr "Supprimer"
 msgid "Automatically"
 msgstr "Automatiquement"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../plugins/cellular/PageComponent.qml:32 settings.js:364
+#: ../plugins/cellular/PageComponent.qml:32
 msgid "Cellular"
 msgstr "Cellulaire"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:88
-msgid "network"
-msgstr "réseau"
+#~ msgid "OK"
+#~ msgstr "OK"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:240
-msgid "sim"
-msgstr "sim"
+#~ msgid "Cellular data"
+#~ msgstr "Données cellulaires"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:366
-msgid "cellular"
-msgstr "cellulaire"
+#~ msgid "No SIM detected"
+#~ msgstr "Aucune carte SIM détectée"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:370
-msgid "mobile"
-msgstr "mobile"
+#~ msgid "Insert a SIM, then restart the device."
+#~ msgstr "Insérez une carte SIM, puis redémarrez l'appareil."
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:372
-msgid "gsm"
-msgstr "gsm"
+#~ msgid "Data roaming"
+#~ msgstr "Itinérance des données"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:374
-msgid "data"
-msgstr "données"
+#~ msgid "Ask me each time"
+#~ msgstr "Me demander à chaque fois"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:376
-msgid "carrier"
-msgstr "opérateur"
+#~ msgid "For outgoing calls, use:"
+#~ msgstr "Pour les appels sortants, utiliser :"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:378
-msgid "4g"
-msgstr "4g"
+#~ msgid ""
+#~ "You can change the SIM for individual calls, or for contacts in the "
+#~ "address book."
+#~ msgstr ""
+#~ "Vous pouvez changer de carte SIM pour les appels individuels ou pour les "
+#~ "contacts dans le carnet d’adresse."
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:380
-msgid "3g"
-msgstr "3g"
+#~ msgid "For messages, use:"
+#~ msgstr "Pour les messages, utiliser :"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:382
-msgid "2g"
-msgstr "2g"
+#~ msgid "Next"
+#~ msgstr "Suivant"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:384
-msgid "lte"
-msgstr "lte"
+#~ msgid "Data usage statistics"
+#~ msgstr "Données sur les statistiques d'utilisation"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:386
-msgid "apn"
-msgstr "apn"
+#~ msgid "Carriers"
+#~ msgstr "Opérateurs"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: settings.js:388
-msgid "roam"
-msgstr "parcourir"
+#~ msgid "Connection type:"
+#~ msgstr "Type de connexion :"
 
+#~ msgid "2G only (saves battery)"
+#~ msgstr "2G seulement (économise la batterie)"
+
+#~ msgid "2G/3G"
+#~ msgstr "2G/3G"
+
+#~ msgid "2G/3G/4G"
+#~ msgstr "2G/3G/4G"
+
+#~ msgid "Edit SIM Name"
+#~ msgstr "Modifier le nom de la carte SIM"
+
+#~ msgid "Cellular data:"
+#~ msgstr "Données cellulaires :"
+
+#~ msgid "network"
+#~ msgstr "réseau"
+
+#~ msgid "sim"
+#~ msgstr "sim"
+
+#~ msgid "cellular"
+#~ msgstr "cellulaire"
+
+#~ msgid "mobile"
+#~ msgstr "mobile"
+
+#~ msgid "gsm"
+#~ msgstr "gsm"
+
+#~ msgid "data"
+#~ msgstr "données"
+
+#~ msgid "carrier"
+#~ msgstr "opérateur"
+
+#~ msgid "4g"
+#~ msgstr "4g"
+
+#~ msgid "3g"
+#~ msgstr "3g"
+
+#~ msgid "2g"
+#~ msgstr "2g"
+
+#~ msgid "lte"
+#~ msgstr "lte"
+
+#~ msgid "apn"
+#~ msgstr "apn"
+
+#~ msgid "roam"
+#~ msgstr "parcourir"

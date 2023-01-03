@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-12-18 11:12-0600\n"
+"POT-Creation-Date: 2021-12-29 13:32+0000\n"
 "PO-Revision-Date: 2021-03-09 20:27+0000\n"
 "Last-Translator: Zmicer <nashtlumach@gmail.com>\n"
 "Language-Team: Belarusian <https://translate.ubports.com/projects/ubports/"
@@ -16,37 +16,10 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<="
-"4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
-
-#: ../plugins/cellular/PageApnEditor.qml:371
-#: ../plugins/cellular/PageCarrierAndApn.qml:47
-#: ../plugins/cellular/PageCarriersAndApns.qml:59
-msgid "None"
-msgstr "Няма"
-
-#: ../plugins/cellular/PageChooseApn.qml:178
-#: ../plugins/cellular/PageChooseApn.qml:209
-#: ../plugins/cellular/PageChooseApn.qml:240
-#: ../plugins/cellular/PageChooseApn.qml:274
-#: ../plugins/cellular/Components/SimEditor.qml:203
-msgid "Cancel"
-msgstr "Скасаваць"
-
-#: ../plugins/cellular/PageApnEditor.qml:157
-msgid "Name"
-msgstr "Назва"
-
-#: ../plugins/cellular/PageChooseApn.qml:201
-#: ../plugins/cellular/PageChooseApn.qml:266
-msgid "Disconnect"
-msgstr "Адлучыцца"
-
-#: ../plugins/cellular/Components/SimEditor.qml:214
-msgid "OK"
-msgstr "Добра"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
 msgid "Edit"
@@ -79,6 +52,10 @@ msgstr "MMS"
 #: ../plugins/cellular/PageChooseApn.qml:111
 msgid "LTE"
 msgstr "LTE"
+
+#: ../plugins/cellular/PageApnEditor.qml:157
+msgid "Name"
+msgstr "Назва"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
@@ -141,6 +118,12 @@ msgstr "Увядзіце пароль"
 msgid "Authentication"
 msgstr "Аўтэнтыфікацыя"
 
+#: ../plugins/cellular/PageApnEditor.qml:371
+#: ../plugins/cellular/PageCarrierAndApn.qml:47
+#: ../plugins/cellular/PageCarriersAndApns.qml:59
+msgid "None"
+msgstr "Няма"
+
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
 msgstr "PAP або CHAP"
@@ -170,7 +153,6 @@ msgid "IPv4v6"
 msgstr "IPv4v6"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:27
-#: ../plugins/cellular/Components/SingleSim.qml:110
 msgid "Carrier & APN"
 msgstr "Аператар і APN"
 
@@ -214,6 +196,21 @@ msgstr "Сапраўды хочаце скінуць налады APN?"
 msgid "Reset"
 msgstr "Скінуць"
 
+#: ../plugins/cellular/PageChooseApn.qml:178
+#: ../plugins/cellular/PageChooseApn.qml:209
+#: ../plugins/cellular/PageChooseApn.qml:240
+#: ../plugins/cellular/PageChooseApn.qml:274
+msgid "Cancel"
+msgstr "Скасаваць"
+
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
+#. “preferred”.
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
+#. be “preferred”.
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
@@ -231,6 +228,11 @@ msgstr "Аддаваць перавагу %1"
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
 msgstr "Вы выбралі %1 як пераважную службу MMS APN. "
+
+#: ../plugins/cellular/PageChooseApn.qml:201
+#: ../plugins/cellular/PageChooseApn.qml:266
+msgid "Disconnect"
+msgstr "Адлучыцца"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
@@ -273,152 +275,103 @@ msgstr "Выдаліць"
 msgid "Automatically"
 msgstr "Аўтаматычна"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../plugins/cellular/PageComponent.qml:32 ../build/po/settings.js:112
+#: ../plugins/cellular/PageComponent.qml:32
 msgid "Cellular"
 msgstr "Сувязь"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:36
-msgid "Cellular data"
-msgstr "Мабільная перадача даных"
+#~ msgid "OK"
+#~ msgstr "Добра"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:73
-#: ../plugins/cellular/Components/NoSim.qml:36
-msgid "No SIM detected"
-msgstr "SIM-картак не выяўлена"
+#~ msgid "Cellular data"
+#~ msgstr "Мабільная перадача даных"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:81
-#: ../plugins/cellular/Components/NoSim.qml:45
-msgid "Insert a SIM, then restart the device."
-msgstr "Устаўце SIM-картку і перазапусціце прыладу."
+#~ msgid "No SIM detected"
+#~ msgstr "SIM-картак не выяўлена"
 
-#: ../plugins/cellular/Components/DataMultiSim.qml:147
-#: ../plugins/cellular/Components/SingleSim.qml:92
-msgid "Data roaming"
-msgstr "Даныя ў роўмінгу"
+#~ msgid "Insert a SIM, then restart the device."
+#~ msgstr "Устаўце SIM-картку і перазапусціце прыладу."
 
-#: ../plugins/cellular/Components/DefaultSim.qml:33
-msgid "Ask me each time"
-msgstr "Пытацца штораз"
+#~ msgid "Data roaming"
+#~ msgstr "Даныя ў роўмінгу"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:40
-msgid "For outgoing calls, use:"
-msgstr "Выходныя выклікі:"
+#~ msgid "Ask me each time"
+#~ msgstr "Пытацца штораз"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:57
-msgid ""
-"You can change the SIM for individual calls, or for contacts in the address "
-"book."
-msgstr ""
-"У тэлефоннай кнізе вы можаце змяніць SIM-картку для асобных выклікаў або "
-"кантактаў."
+#~ msgid "For outgoing calls, use:"
+#~ msgstr "Выходныя выклікі:"
 
-#: ../plugins/cellular/Components/DefaultSim.qml:62
-msgid "For messages, use:"
-msgstr "Паведамленні:"
+#~ msgid ""
+#~ "You can change the SIM for individual calls, or for contacts in the "
+#~ "address book."
+#~ msgstr ""
+#~ "У тэлефоннай кнізе вы можаце змяніць SIM-картку для асобных выклікаў або "
+#~ "кантактаў."
 
-#. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
-#. this word must be less than 5 characters
-#: ../plugins/cellular/Components/LabelTextField.qml:51
-msgid "Next"
-msgstr "Далей"
+#~ msgid "For messages, use:"
+#~ msgstr "Паведамленні:"
 
-#: ../plugins/cellular/Components/MultiSim.qml:55
-#: ../plugins/cellular/Components/SingleSim.qml:105
-msgid "Data usage statistics"
-msgstr "Статыстыка выкарыстання трафіка"
+#~ msgid "Next"
+#~ msgstr "Далей"
 
-#: ../plugins/cellular/Components/MultiSim.qml:60
-msgid "Carriers"
-msgstr "Аператары"
+#~ msgid "Data usage statistics"
+#~ msgstr "Статыстыка выкарыстання трафіка"
 
-#: ../plugins/cellular/Components/MultiSim.qml:83
-#: ../plugins/cellular/Components/RadioSingleSim.qml:31
-msgid "Connection type:"
-msgstr "Тып злучэння:"
+#~ msgid "Carriers"
+#~ msgstr "Аператары"
 
-#: ../plugins/cellular/Components/Sim.qml:46
-msgid "2G only (saves battery)"
-msgstr "Толькі 2G (эканомія энергіі)"
+#~ msgid "Connection type:"
+#~ msgstr "Тып злучэння:"
 
-#: ../plugins/cellular/Components/Sim.qml:47
-msgid "2G/3G (faster)"
-msgstr "2G/3G (хутчэй)"
+#~ msgid "2G only (saves battery)"
+#~ msgstr "Толькі 2G (эканомія энергіі)"
 
-#: ../plugins/cellular/Components/Sim.qml:48
-msgid "2G/3G/4G (faster)"
-msgstr "2G/3G/4G (хутчэй)"
+#~ msgid "2G/3G (faster)"
+#~ msgstr "2G/3G (хутчэй)"
 
-#: ../plugins/cellular/Components/SimEditor.qml:88
-msgid "Edit SIM Name"
-msgstr "Рэдагаваць назву SIM-карткі"
+#~ msgid "2G/3G/4G (faster)"
+#~ msgstr "2G/3G/4G (хутчэй)"
 
-#: ../plugins/cellular/Components/SingleSim.qml:69
-msgid "Cellular data:"
-msgstr "Даныя сотавай сеткі:"
+#~ msgid "Edit SIM Name"
+#~ msgstr "Рэдагаваць назву SIM-карткі"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:114
-msgid "cellular"
-msgstr "сотавая"
+#~ msgid "Cellular data:"
+#~ msgstr "Даныя сотавай сеткі:"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:116
-msgid "network"
-msgstr "сетка"
+#~ msgid "cellular"
+#~ msgstr "сотавая"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:118
-msgid "mobile"
-msgstr "мабільны"
+#~ msgid "network"
+#~ msgstr "сетка"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:120
-msgid "gsm"
-msgstr "gsm"
+#~ msgid "mobile"
+#~ msgstr "мабільны"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:122
-msgid "data"
-msgstr "даныя"
+#~ msgid "gsm"
+#~ msgstr "gsm"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:124
-msgid "carrier"
-msgstr "аператар"
+#~ msgid "data"
+#~ msgstr "даныя"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:126
-msgid "4g"
-msgstr "4g"
+#~ msgid "carrier"
+#~ msgstr "аператар"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:128
-msgid "3g"
-msgstr "3g"
+#~ msgid "4g"
+#~ msgstr "4g"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:130
-msgid "2g"
-msgstr "2g"
+#~ msgid "3g"
+#~ msgstr "3g"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:132
-msgid "lte"
-msgstr "lte"
+#~ msgid "2g"
+#~ msgstr "2g"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:134
-msgid "apn"
-msgstr "apn"
+#~ msgid "lte"
+#~ msgstr "lte"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:136
-msgid "roam"
-msgstr "роўмінг"
+#~ msgid "apn"
+#~ msgstr "apn"
 
-#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: ../build/po/settings.js:138
-msgid "sim"
-msgstr "sim"
+#~ msgid "roam"
+#~ msgstr "роўмінг"
 
+#~ msgid "sim"
+#~ msgstr "sim"
