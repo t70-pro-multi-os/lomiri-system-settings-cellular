@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
 "PO-Revision-Date: 2023-01-04 19:45+0000\n"
-"Last-Translator: Muhammad <muhammad23012009@hotmail.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Urdu <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/ur/>\n"
 "Language: ur\n"
@@ -266,8 +266,9 @@ msgid "This disables %1."
 msgstr "یہ %1 کو غیر فعال کرتا ہے۔"
 
 #: ../plugins/cellular/PageChooseApn.qml:303
+#, fuzzy
 msgid "Delete"
-msgstr ""
+msgstr "Delete"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:153
 msgid "Automatically"
