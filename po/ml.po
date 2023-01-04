@@ -8,20 +8,22 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2014-12-18 13:51+0000\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Malayalam <ml@li.org>\n"
+"PO-Revision-Date: 2023-01-04 19:45+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Malayalam <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/ml/>\n"
 "Language: ml\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.15.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
-"X-Generator: Launchpad (build 17628)\n"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
+#, fuzzy
 msgid "Edit"
-msgstr ""
+msgstr "Edit"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
 msgid "New APN"
@@ -198,8 +200,9 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:209
 #: ../plugins/cellular/PageChooseApn.qml:240
 #: ../plugins/cellular/PageChooseApn.qml:274
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
@@ -266,8 +269,9 @@ msgid "This disables %1."
 msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:303
+#, fuzzy
 msgid "Delete"
-msgstr ""
+msgstr "Delete"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:153
 msgid "Automatically"
