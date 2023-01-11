@@ -9,17 +9,17 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2020-07-03 12:44+0000\n"
-"Last-Translator: Stoian Minaiev <stoyan.minaev@gmail.com>\n"
-"Language-Team: Ukrainian <https://translate.ubports.com/projects/ubports/"
-"system-settings/uk/>\n"
+"PO-Revision-Date: 2023-01-11 15:55+0000\n"
+"Last-Translator: Dan <denqwerta@gmail.com>\n"
+"Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/uk/>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 3.11.3\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.15.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
@@ -27,19 +27,17 @@ msgid "Edit"
 msgstr "Редагувати"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
-#, fuzzy
 msgid "New APN"
-msgstr "Точка доступу %1"
+msgstr "Новий APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:132
 msgid "Used for:"
-msgstr ""
+msgstr "Використовується для:"
 
 #: ../plugins/cellular/PageApnEditor.qml:136
 #: ../plugins/cellular/PageChooseApn.qml:107
-#, fuzzy
 msgid "Internet and MMS"
-msgstr "Інтернет"
+msgstr "Інтернет та MMS"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:109
@@ -54,7 +52,7 @@ msgstr "MMS"
 #: ../plugins/cellular/PageApnEditor.qml:139
 #: ../plugins/cellular/PageChooseApn.qml:111
 msgid "LTE"
-msgstr ""
+msgstr "LTE"
 
 #: ../plugins/cellular/PageApnEditor.qml:157
 msgid "Name"
@@ -62,7 +60,7 @@ msgstr "Назва"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
-msgstr ""
+msgstr "Введіть назву, що описує APN"
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
@@ -75,7 +73,7 @@ msgstr "APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:192
 msgid "Enter the name of the access point"
-msgstr ""
+msgstr "Введіть назву точки доступу"
 
 #: ../plugins/cellular/PageApnEditor.qml:206
 msgid "MMSC"
@@ -83,7 +81,7 @@ msgstr "MMSC"
 
 #: ../plugins/cellular/PageApnEditor.qml:216
 msgid "Enter message center"
-msgstr ""
+msgstr "Увійти в центр повідомлень"
 
 #: ../plugins/cellular/PageApnEditor.qml:234
 msgid "Proxy"
@@ -91,40 +89,35 @@ msgstr "Проксі"
 
 #: ../plugins/cellular/PageApnEditor.qml:244
 msgid "Enter message proxy"
-msgstr ""
+msgstr "Введіть проксі повідомлення"
 
 #: ../plugins/cellular/PageApnEditor.qml:289
-#, fuzzy
 msgid "Proxy port"
-msgstr "Проксі"
+msgstr "Порт проксі"
 
 #: ../plugins/cellular/PageApnEditor.qml:300
 msgid "Enter message proxy port"
-msgstr ""
+msgstr "Введіть повідомлення про порт проксі"
 
 #: ../plugins/cellular/PageApnEditor.qml:318
-#, fuzzy
 msgid "User name"
-msgstr "Користувач"
+msgstr "Ім'я користувача"
 
 #: ../plugins/cellular/PageApnEditor.qml:328
-#, fuzzy
 msgid "Enter username"
-msgstr "Введіть пароль"
+msgstr "Введіть ім'я користувача"
 
 #: ../plugins/cellular/PageApnEditor.qml:341
 msgid "Password"
 msgstr "Пароль"
 
 #: ../plugins/cellular/PageApnEditor.qml:353
-#, fuzzy
 msgid "Enter password"
 msgstr "Введіть пароль"
 
 #: ../plugins/cellular/PageApnEditor.qml:367
-#, fuzzy
 msgid "Authentication"
-msgstr "сповіщення"
+msgstr "Автентифікація"
 
 #: ../plugins/cellular/PageApnEditor.qml:371
 #: ../plugins/cellular/PageCarrierAndApn.qml:47
@@ -134,38 +127,35 @@ msgstr "Немає"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
-msgstr ""
+msgstr "PAP або CHAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
-#, fuzzy
 msgid "PAP only"
-msgstr "лише телефон"
+msgstr "Лише PAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:374
-#, fuzzy
 msgid "CHAP only"
-msgstr "лише телефон"
+msgstr "Тільки CHAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:385
 msgid "Protocol"
-msgstr ""
+msgstr "Протокол"
 
 #: ../plugins/cellular/PageApnEditor.qml:389
 msgid "IPv4"
-msgstr ""
+msgstr "IPv4"
 
 #: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv6"
-msgstr ""
+msgstr "IPv6"
 
 #: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv4v6"
-msgstr ""
+msgstr "IPv4v6"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:27
-#, fuzzy
 msgid "Carrier & APN"
-msgstr "Носій сигналу"
+msgstr "Оператор і APN"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:45
 #: ../plugins/cellular/PageCarrierAndApn.qml:54
@@ -176,29 +166,24 @@ msgid "Carrier"
 msgstr "Носій сигналу"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:27
-#, fuzzy
 msgid "Carriers & APNs"
-msgstr "Носії сигналу"
+msgstr "Оператори та APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:85
-#, fuzzy
 msgid "MMS APN"
-msgstr "Точка доступу MMS:"
+msgstr "MMS APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:91
-#, fuzzy
 msgid "Internet APN"
-msgstr "Точка доступу інтернету:"
+msgstr "Інтернет APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:97
-#, fuzzy
 msgid "LTE APN"
-msgstr "Точка доступу %1"
+msgstr "LTE APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:156
-#, fuzzy
 msgid "Reset All APN Settings…"
-msgstr "Скинути параметри точки доступу"
+msgstr "Скинути всі налаштування APN…"
 
 #: ../plugins/cellular/PageChooseApn.qml:165
 msgid "Reset APN Settings"
@@ -235,7 +220,7 @@ msgstr "Скасувати"
 #: ../plugins/cellular/PageChooseApn.qml:223
 #, qt-format
 msgid "Prefer %1"
-msgstr ""
+msgstr "Віддаю перевагу %1"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
@@ -243,7 +228,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:196
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr ""
+msgstr "Ви обрали %1 як бажану MMS APN. "
 
 #: ../plugins/cellular/PageChooseApn.qml:201
 #: ../plugins/cellular/PageChooseApn.qml:266
@@ -256,33 +241,32 @@ msgstr "Від'єднатися"
 #: ../plugins/cellular/PageChooseApn.qml:227
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr ""
+msgstr "Ви вибрали %1 як бажаний Інтернет-APN. "
 
 #: ../plugins/cellular/PageChooseApn.qml:232
 #: ../plugins/cellular/PageChooseApn.qml:265
-#, fuzzy
 msgid "Disable"
-msgstr "вимкнути"
+msgstr "Вимкнути"
 
 #: ../plugins/cellular/PageChooseApn.qml:254
-#, fuzzy, qt-format
+#, qt-format
 msgid "Disconnect %1"
-msgstr "Від'єднатися"
+msgstr "Від'єднати %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:255
-#, fuzzy, qt-format
+#, qt-format
 msgid "Disable %1"
-msgstr "вимкнути"
+msgstr "Відключити %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:260
-#, fuzzy, qt-format
+#, qt-format
 msgid "This disconnects %1."
-msgstr "від’єднати"
+msgstr "Це відключає %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:261
 #, qt-format
 msgid "This disables %1."
-msgstr ""
+msgstr "Це вимикає %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:303
 msgid "Delete"
