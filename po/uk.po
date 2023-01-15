@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-01-11 15:55+0000\n"
-"Last-Translator: Dan <denqwerta@gmail.com>\n"
+"PO-Revision-Date: 2023-01-16 00:54+0000\n"
+"Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/uk/>\n"
 "Language: uk\n"
@@ -270,7 +270,7 @@ msgstr "Це вимикає %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:303
 msgid "Delete"
-msgstr "Вилучити"
+msgstr "Видалити"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:153
 msgid "Automatically"
