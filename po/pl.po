@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-01-25 21:48+0000\n"
+"PO-Revision-Date: 2023-02-06 03:01+0000\n"
 "Last-Translator: gnu-ewm <gnu.ewm@protonmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/pl/>\n"
@@ -116,7 +116,7 @@ msgstr "Wprowadź hasło"
 
 #: ../plugins/cellular/PageApnEditor.qml:367
 msgid "Authentication"
-msgstr "Autoryzacja"
+msgstr "Uwierzytelnianie"
 
 #: ../plugins/cellular/PageApnEditor.qml:371
 #: ../plugins/cellular/PageCarrierAndApn.qml:47
