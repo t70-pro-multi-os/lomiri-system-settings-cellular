@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-02-07 09:55+0000\n"
+"PO-Revision-Date: 2023-02-12 17:38+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/uk/>\n"
@@ -56,7 +56,7 @@ msgstr "LTE"
 
 #: ../plugins/cellular/PageApnEditor.qml:157
 msgid "Name"
-msgstr "Ім'я"
+msgstr "Назва"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
