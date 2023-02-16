@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2018-11-25 00:02+0000\n"
-"Last-Translator: Louies <louies0623@gmail.com>\n"
-"Language-Team: Esperanto <https://translate.ubports.com/projects/ubports/"
-"system-settings/eo/>\n"
+"PO-Revision-Date: 2023-02-16 22:38+0000\n"
+"Last-Translator: phlostically <phlostically@mailinator.com>\n"
+"Language-Team: Esperanto <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/eo/>\n"
 "Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.1.1\n"
+"X-Generator: Weblate 4.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
@@ -121,7 +121,7 @@ msgstr "Aŭtentikado"
 #: ../plugins/cellular/PageCarrierAndApn.qml:47
 #: ../plugins/cellular/PageCarriersAndApns.qml:59
 msgid "None"
-msgstr "Neniu"
+msgstr "Nenio"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
