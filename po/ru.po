@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-01-31 13:43+0000\n"
+"PO-Revision-Date: 2023-02-21 14:35+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/ru/>\n"
@@ -116,13 +116,13 @@ msgstr "Введите пароль"
 
 #: ../plugins/cellular/PageApnEditor.qml:367
 msgid "Authentication"
-msgstr "Авторизация"
+msgstr "Аутентификация"
 
 #: ../plugins/cellular/PageApnEditor.qml:371
 #: ../plugins/cellular/PageCarrierAndApn.qml:47
 #: ../plugins/cellular/PageCarriersAndApns.qml:59
 msgid "None"
-msgstr "Нічого"
+msgstr "Нет"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
