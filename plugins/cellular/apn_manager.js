@@ -21,6 +21,8 @@
  * of ofono contexts.
  */
 
+.import Lomiri.Connectivity 1.0 as LC
+
 // Map of path to QOfonoContextConnection objects
 var _pathToQml = {};
 var _totalContext = 0;
@@ -454,7 +456,10 @@ function reset () {
     // Connection component and connManPoweredChanged.
     if (sim.connMan.powered) {
         restorePowered.target = sim.connMan;
-        sim.connMan.powered = false;
+        // We have to go through Lomiri.Connectivity as otherwise it'll
+        // override us.
+        // FIXME: what if we're powered, but not the primary SIM?
+        LC.Connectivity.mobileDataEnabled = false;
     } else {
         connManPoweredChanged(sim.connMan.powered);
     }
@@ -479,7 +484,16 @@ function connManPoweredChanged (powered) {
         // If restorePowered had a target, we know to turn cellular
         // data back on.
         if (restorePowered.target) {
-            sim.connMan.powered = true;
+            // resetContexts() is asynchronous without a signal for its
+            // completion. So we have to piggy back on contexts being reloaded
+            // again to restore the settings.
+
+            function restoreMobileDataEnabled () {
+                LC.Connectivity.mobileDataEnabled = true;
+                root.ready.disconnect(restoreMobileDataEnabled);
+            }
+
+            root.ready.connect(restoreMobileDataEnabled);
         }
     }
     restorePowered.target = null;
