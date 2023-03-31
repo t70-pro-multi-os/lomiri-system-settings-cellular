@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-03-30 13:46+0000\n"
+"PO-Revision-Date: 2023-04-02 03:46+0000\n"
 "Last-Translator: Sylke Vicious <silkevicious@tuta.io>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/it/>\n"
@@ -193,7 +193,7 @@ msgstr "Sicuro di voler fare il reset della configurazione dell'APN?"
 
 #: ../plugins/cellular/PageChooseApn.qml:169
 msgid "Reset"
-msgstr "Reset"
+msgstr "Resetta"
 
 #: ../plugins/cellular/PageChooseApn.qml:178
 #: ../plugins/cellular/PageChooseApn.qml:209
