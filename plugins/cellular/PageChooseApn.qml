@@ -23,7 +23,8 @@
  *
  */
 
-import QtQuick 2.4
+import QtQml 2.12
+import QtQuick 2.12
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
@@ -47,7 +48,7 @@ ItemPage {
                   iconName: "add"
                   objectName: "newApn"
                   onTriggered: {
-                    editor = pageStack.addPageToNextColumn(root,
+                    editorIncubator = pageStack.addPageToNextColumn(root,
                       pageApnEditor, {
                         mmsModel:        mmsContexts,
                         internetModel:   internetContexts,
@@ -61,7 +62,20 @@ ItemPage {
     }
 
     property var sim
+    property var editorIncubator
     property var editor
+
+    Connections {
+        target: editorIncubator
+        enabled: (editorIncubator != null)
+
+        // Note: UITK-specific signal and API.
+        onStatusHasChanged: {
+            if (editorIncubator.status === 1 /* QQmlIncubator::Ready */) {
+                editor = editorIncubator.object;
+            }
+        }
+    }
 
     // Signal that indicates that we have all our contexts.
     signal ready()
@@ -308,7 +322,7 @@ ItemPage {
             }
 
             onClicked: {
-                editor = pageStack.addPageToNextColumn(root, pageApnEditor, {
+                editorIncubator = pageStack.addPageToNextColumn(root, pageApnEditor, {
                     contextQML:      qml,
                     mmsModel:        mmsContexts,
                     internetModel:   internetContexts,
