@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-04-11 19:51+0000\n"
+"PO-Revision-Date: 2023-04-11 20:27+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/ka/>\n"
@@ -243,7 +243,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:232
 #: ../plugins/cellular/PageChooseApn.qml:265
 msgid "Disable"
-msgstr ""
+msgstr "გამორთვა"
 
 #: ../plugins/cellular/PageChooseApn.qml:254
 #, qt-format
