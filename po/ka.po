@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2023-04-11 20:27+0000\n"
+"PO-Revision-Date: 2023-04-13 05:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/ka/>\n"
@@ -53,7 +53,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageApnEditor.qml:157
 msgid "Name"
-msgstr ""
+msgstr "სახელი"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
@@ -106,7 +106,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageApnEditor.qml:341
 msgid "Password"
-msgstr ""
+msgstr "პაროლი"
 
 #: ../plugins/cellular/PageApnEditor.qml:353
 msgid "Enter password"
@@ -120,7 +120,7 @@ msgstr ""
 #: ../plugins/cellular/PageCarrierAndApn.qml:47
 #: ../plugins/cellular/PageCarriersAndApns.qml:59
 msgid "None"
-msgstr ""
+msgstr "არაფერი"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
