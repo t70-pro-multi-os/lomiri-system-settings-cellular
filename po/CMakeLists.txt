@@ -12,14 +12,13 @@ file(GLOB CPPFILES RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}"
     "${CMAKE_SOURCE_DIR}/plugins/*/*.cpp")
 file(GLOB QMLFILES RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}"
     "${CMAKE_SOURCE_DIR}/plugins/*/*.qml")
-file(GLOB SETTINGSFILES RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}"
-    "${CMAKE_SOURCE_DIR}/plugins/*/*.settings")
-file(RELATIVE_PATH SETTINGSJSFILE "${CMAKE_CURRENT_SOURCE_DIR}"
-    "${CMAKE_CURRENT_SOURCE_DIR}/settings.js")
+file(GLOB SETTINGSFILES "${CMAKE_SOURCE_DIR}/plugins/*/*.settings")
+file(RELATIVE_PATH SETTINGSJSFILE "${CMAKE_CURRENT_BINARY_DIR}"
+    "${CMAKE_CURRENT_BINARY_DIR}/plugin-strings.generated.js")
 
 add_custom_command(OUTPUT ${SETTINGSJSFILE}
-    COMMAND ${Python3_EXECUTABLE} ./extractsettingsinfo ${SETTINGSFILES} -o ${SETTINGSJSFILE}
-    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/extractsettingsinfo ${SETTINGSFILES} -o ${SETTINGSJSFILE}
+    WORKING_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}"
     DEPENDS ${SETTINGSFILES}
 )
 
@@ -37,9 +36,12 @@ add_custom_target(pot-qml
                             --keyword=tr:1,2
                             --from-code=UTF-8
                             --sort-by-file
+                            -D ${CMAKE_CURRENT_SOURCE_DIR}
+                            -D ${CMAKE_CURRENT_BINARY_DIR}
                             ${QMLFILES}
+                            ${SETTINGSJSFILE}
     WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
-    DEPENDS ${QMLFILES}
+    DEPENDS ${QMLFILES} ${SETTINGSJSFILE}
 )
 
 add_custom_target(pot-cpp
