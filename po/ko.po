@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2020-08-04 23:58+0000\n"
-"Last-Translator: Young Kim <rsyh93@gmail.com>\n"
-"Language-Team: Korean <https://translate.ubports.com/projects/ubports/system-"
-"settings/ko/>\n"
+"PO-Revision-Date: 2024-02-13 19:29+0000\n"
+"Last-Translator: ancalina <yuntk2008@gmail.com>\n"
+"Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/ko/>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
@@ -120,9 +120,8 @@ msgid "Enter password"
 msgstr "암호문을 입력해주십시오."
 
 #: ../plugins/cellular/PageApnEditor.qml:367
-#, fuzzy
 msgid "Authentication"
-msgstr "알림"
+msgstr "인증"
 
 #: ../plugins/cellular/PageApnEditor.qml:371
 #: ../plugins/cellular/PageCarrierAndApn.qml:47
