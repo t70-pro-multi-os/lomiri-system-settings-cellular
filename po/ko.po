@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-12-29 13:32+0000\n"
-"PO-Revision-Date: 2024-02-13 19:29+0000\n"
+"PO-Revision-Date: 2024-02-14 11:31+0000\n"
 "Last-Translator: ancalina <yuntk2008@gmail.com>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/ko/>\n"
@@ -25,19 +25,17 @@ msgid "Edit"
 msgstr "편집"
 
 #: ../plugins/cellular/PageApnEditor.qml:71
-#, fuzzy
 msgid "New APN"
-msgstr "%1 APN"
+msgstr "새 APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:132
 msgid "Used for:"
-msgstr ""
+msgstr "사용 목적"
 
 #: ../plugins/cellular/PageApnEditor.qml:136
 #: ../plugins/cellular/PageChooseApn.qml:107
-#, fuzzy
 msgid "Internet and MMS"
-msgstr "인터넷"
+msgstr "인터넷과 MMS"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:109
@@ -52,7 +50,7 @@ msgstr "MMS"
 #: ../plugins/cellular/PageApnEditor.qml:139
 #: ../plugins/cellular/PageChooseApn.qml:111
 msgid "LTE"
-msgstr ""
+msgstr "LTE"
 
 #: ../plugins/cellular/PageApnEditor.qml:157
 msgid "Name"
@@ -60,7 +58,7 @@ msgstr "이름"
 
 #: ../plugins/cellular/PageApnEditor.qml:166
 msgid "Enter a name describing the APN"
-msgstr ""
+msgstr "APN을 설명하는 이름을 입력하세요."
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
@@ -73,7 +71,7 @@ msgstr "APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:192
 msgid "Enter the name of the access point"
-msgstr ""
+msgstr "액세스 포인트 이름을 입력하세요."
 
 #: ../plugins/cellular/PageApnEditor.qml:206
 msgid "MMSC"
@@ -81,7 +79,7 @@ msgstr "MMSC"
 
 #: ../plugins/cellular/PageApnEditor.qml:216
 msgid "Enter message center"
-msgstr ""
+msgstr "메시지 센터를 입력하세요."
 
 #: ../plugins/cellular/PageApnEditor.qml:234
 msgid "Proxy"
@@ -89,35 +87,31 @@ msgstr "프록시"
 
 #: ../plugins/cellular/PageApnEditor.qml:244
 msgid "Enter message proxy"
-msgstr ""
+msgstr "메시지 프록시를 입력하세요."
 
 #: ../plugins/cellular/PageApnEditor.qml:289
-#, fuzzy
 msgid "Proxy port"
-msgstr "프록시"
+msgstr "프록시 포트"
 
 #: ../plugins/cellular/PageApnEditor.qml:300
 msgid "Enter message proxy port"
-msgstr ""
+msgstr "메시지 프록시 포트를 입력하세요."
 
 #: ../plugins/cellular/PageApnEditor.qml:318
-#, fuzzy
 msgid "User name"
 msgstr "사용자 이름"
 
 #: ../plugins/cellular/PageApnEditor.qml:328
-#, fuzzy
 msgid "Enter username"
-msgstr "암호문을 입력해주십시오."
+msgstr "사용자 이름을 입력하세요."
 
 #: ../plugins/cellular/PageApnEditor.qml:341
 msgid "Password"
 msgstr "비밀번호"
 
 #: ../plugins/cellular/PageApnEditor.qml:353
-#, fuzzy
 msgid "Enter password"
-msgstr "암호문을 입력해주십시오."
+msgstr "비밀번호를 입력하세요."
 
 #: ../plugins/cellular/PageApnEditor.qml:367
 msgid "Authentication"
@@ -131,38 +125,35 @@ msgstr "없음"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 msgid "PAP or CHAP"
-msgstr ""
+msgstr "PAP 또는 CHAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
-#, fuzzy
 msgid "PAP only"
-msgstr "전화만 사용"
+msgstr "PAP 전용"
 
 #: ../plugins/cellular/PageApnEditor.qml:374
-#, fuzzy
 msgid "CHAP only"
-msgstr "전화만 사용"
+msgstr "CHAP 전용"
 
 #: ../plugins/cellular/PageApnEditor.qml:385
 msgid "Protocol"
-msgstr ""
+msgstr "프로토콜"
 
 #: ../plugins/cellular/PageApnEditor.qml:389
 msgid "IPv4"
-msgstr ""
+msgstr "IPv4"
 
 #: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv6"
-msgstr ""
+msgstr "IPv6"
 
 #: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv4v6"
-msgstr ""
+msgstr "IPv4v6"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:27
-#, fuzzy
 msgid "Carrier & APN"
-msgstr "통신사"
+msgstr "통신사 및 APN"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:45
 #: ../plugins/cellular/PageCarrierAndApn.qml:54
@@ -173,29 +164,24 @@ msgid "Carrier"
 msgstr "통신사"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:27
-#, fuzzy
 msgid "Carriers & APNs"
-msgstr "통신사"
+msgstr "통신사 및 APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:85
-#, fuzzy
 msgid "MMS APN"
-msgstr "MMS APN:"
+msgstr "MMS APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:91
-#, fuzzy
 msgid "Internet APN"
-msgstr "인터넷 APN:"
+msgstr "인터넷 APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:97
-#, fuzzy
 msgid "LTE APN"
-msgstr "%1 APN"
+msgstr "LTE APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:156
-#, fuzzy
 msgid "Reset All APN Settings…"
-msgstr "APN 설정 초기화"
+msgstr "모든 APN 설정 초기화"
 
 #: ../plugins/cellular/PageChooseApn.qml:165
 msgid "Reset APN Settings"
@@ -232,7 +218,7 @@ msgstr "취소"
 #: ../plugins/cellular/PageChooseApn.qml:223
 #, qt-format
 msgid "Prefer %1"
-msgstr ""
+msgstr "%1 우선"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
@@ -240,7 +226,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:196
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr ""
+msgstr "%1를 우선 MMS APN으로 설정했습니다. "
 
 #: ../plugins/cellular/PageChooseApn.qml:201
 #: ../plugins/cellular/PageChooseApn.qml:266
@@ -253,33 +239,32 @@ msgstr "연결 해제"
 #: ../plugins/cellular/PageChooseApn.qml:227
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr ""
+msgstr "%1를 우선 인터넷 APN으로 설정했습니다. "
 
 #: ../plugins/cellular/PageChooseApn.qml:232
 #: ../plugins/cellular/PageChooseApn.qml:265
-#, fuzzy
 msgid "Disable"
-msgstr "사용 안 함"
+msgstr "비활성화"
 
 #: ../plugins/cellular/PageChooseApn.qml:254
-#, fuzzy, qt-format
+#, qt-format
 msgid "Disconnect %1"
-msgstr "연결 해제"
+msgstr "%1 연결 해제"
 
 #: ../plugins/cellular/PageChooseApn.qml:255
-#, fuzzy, qt-format
+#, qt-format
 msgid "Disable %1"
-msgstr "사용 안 함"
+msgstr "%1 비활성화"
 
 #: ../plugins/cellular/PageChooseApn.qml:260
-#, fuzzy, qt-format
+#, qt-format
 msgid "This disconnects %1."
-msgstr "연결 해제"
+msgstr "이것은 %1을(를) 연결 해제합니다."
 
 #: ../plugins/cellular/PageChooseApn.qml:261
 #, qt-format
 msgid "This disables %1."
-msgstr ""
+msgstr "이것은 %1을(를) 바활성화 합니다."
 
 #: ../plugins/cellular/PageChooseApn.qml:303
 msgid "Delete"
