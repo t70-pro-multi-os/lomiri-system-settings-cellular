@@ -46,7 +46,8 @@ Item {
         var strings = {
             'gsm': I18nd.tr("2G only (saves battery)"),
             'umts': I18nd.tr("2G/3G"),
-            'lte': I18nd.tr("2G/3G/4G")
+            'lte': I18nd.tr("2G/3G/4G"),
+            'nr': I18nd.tr("2G/3G/4G/5G")
         };
         strings['umts_enable'] = strings['umts'];
         return strings[tech] || "";
