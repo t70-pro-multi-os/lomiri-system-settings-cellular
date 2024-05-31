@@ -18,7 +18,7 @@
  *
 */
 import QtQuick 2.4
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import "../i18nd.js" as I18nd
 
 Item {
