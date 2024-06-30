@@ -22,7 +22,7 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import Lomiri.SystemSettings.Cellular 1.0
 import Lomiri.Components 1.3
-import MeeGo.QOfono 0.2
+import QOfono 0.2
 import QMenuModel 1.0
 import "Components" as LocalComponents
 import "sims.js" as Sims

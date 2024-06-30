@@ -14,6 +14,7 @@ Build-Depends:
     python3:any,
     qml-module-lomiri-components <!nocheck>,
     qml-module-qtquick2 <!nocheck>,
+    qml-module-ofono (>=0.117~) <!nocheck>,
     qtbase5-dev,
     qtbase5-private-dev <!nocheck>,
     qtdeclarative5-dev,
