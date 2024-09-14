@@ -22,6 +22,11 @@
 #include <QDBusInterface>
 #include "connectivity.h"
 
+#ifdef ENABLE_DEVICEINFO
+#include <QVariant>
+#include <deviceinfo.h>
+#endif
+
 namespace {
     const QString conn_service("com.lomiri.connectivity1");
     const QString conn_object("/com/lomiri/connectivity1/Private");
@@ -31,6 +36,11 @@ namespace {
 
 Connectivity::Connectivity(QObject *parent) : QObject(parent)
 {
+#ifdef ENABLE_DEVICEINFO
+    DeviceInfo info;
+    m_imsSupported = QVariant(
+        QString::fromStdString(info.get("OfonoImplementsIms", "false"))).toBool();
+#endif
 }
 
 void Connectivity::unlockAllModems() {

@@ -29,7 +29,12 @@ public:
     explicit Connectivity(QObject *parent = nullptr);
     ~Connectivity() {};
 
+    Q_PROPERTY(bool imsSupported MEMBER m_imsSupported CONSTANT)
+
     Q_INVOKABLE void unlockAllModems();
+
+private:
+    bool m_imsSupported = false;
 };
 
 #endif

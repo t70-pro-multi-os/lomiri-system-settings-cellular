@@ -35,6 +35,11 @@ target_link_libraries(LomiriCellularPanel
     Qt5::Quick
     Qt5::DBus)
 
+if(ENABLE_LIBDEVICEINFO)
+    add_definitions(-DENABLE_DEVICEINFO)
+    target_link_libraries(LomiriCellularPanel PkgConfig::DeviceInfo)
+endif()
+
 set(PLUG_DIR ${PLUGIN_PRIVATE_MODULE_DIR}/Lomiri/SystemSettings/Cellular)
 install(TARGETS LomiriCellularPanel DESTINATION ${PLUG_DIR})
 install(FILES qmldir DESTINATION ${PLUG_DIR})
