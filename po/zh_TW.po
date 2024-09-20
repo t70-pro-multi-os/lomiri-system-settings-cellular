@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-12-29 13:32+0000\n"
+"POT-Creation-Date: 2024-01-23 19:36+0000\n"
 "PO-Revision-Date: 2021-02-21 01:01+0000\n"
 "Last-Translator: louies0623 <louies0623@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.ubports.com/projects/"
@@ -20,202 +20,279 @@ msgstr ""
 "X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
-#: ../plugins/cellular/PageApnEditor.qml:71
+#: ../plugins/cellular/Components/DataMultiSim.qml:37
+msgid "Cellular data"
+msgstr "行動數據"
+
+#: ../plugins/cellular/Components/DataMultiSim.qml:74
+#: ../plugins/cellular/Components/NoSim.qml:37
+msgid "No SIM detected"
+msgstr "沒有偵測到SIM卡"
+
+#: ../plugins/cellular/Components/DataMultiSim.qml:82
+#: ../plugins/cellular/Components/NoSim.qml:46
+msgid "Insert a SIM, then restart the device."
+msgstr "插入 SIM 卡並重新啟動裝置。"
+
+#: ../plugins/cellular/Components/DataMultiSim.qml:148
+#: ../plugins/cellular/Components/SingleSim.qml:93
+msgid "Data roaming"
+msgstr "數據漫游"
+
+#: ../plugins/cellular/Components/DefaultSim.qml:34
+msgid "Ask me each time"
+msgstr "每次都詢問我"
+
+#: ../plugins/cellular/Components/DefaultSim.qml:41
+msgid "For outgoing calls, use:"
+msgstr "撥打電話時使用："
+
+#: ../plugins/cellular/Components/DefaultSim.qml:58
+msgid ""
+"You can change the SIM for individual calls, or for contacts in the address "
+"book."
+msgstr "您可以為個別來電、或通訊錄的不同聯絡人指定 SIM 卡。"
+
+#: ../plugins/cellular/Components/DefaultSim.qml:63
+msgid "For messages, use:"
+msgstr "傳送訊息時使用："
+
+#. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
+#. this word must be less than 5 characters
+#: ../plugins/cellular/Components/LabelTextField.qml:52
+msgid "Next"
+msgstr "下一步"
+
+#: ../plugins/cellular/Components/MultiSim.qml:56
+#: ../plugins/cellular/Components/SingleSim.qml:106
+msgid "Data usage statistics"
+msgstr "數據用量統計"
+
+#: ../plugins/cellular/Components/MultiSim.qml:61
+msgid "Carriers"
+msgstr "電信業者"
+
+#: ../plugins/cellular/Components/MultiSim.qml:84
+#: ../plugins/cellular/Components/RadioSingleSim.qml:32
+msgid "Connection type:"
+msgstr "連接類型："
+
+#: ../plugins/cellular/Components/Sim.qml:47
+msgid "2G only (saves battery)"
+msgstr "僅 2G (可省電)"
+
+#: ../plugins/cellular/Components/Sim.qml:48
+msgid "2G/3G"
+msgstr ""
+
+#: ../plugins/cellular/Components/Sim.qml:49
+#, fuzzy
+#| msgid "2G/3G/4G (faster)"
+msgid "2G/3G/4G"
+msgstr "2G/3G/4G (較快)"
+
+#: ../plugins/cellular/Components/SimEditor.qml:89
+msgid "Edit SIM Name"
+msgstr "編輯 SIM 卡名稱"
+
+#: ../plugins/cellular/Components/SimEditor.qml:204
+#: ../plugins/cellular/PageChooseApn.qml:193
+#: ../plugins/cellular/PageChooseApn.qml:224
+#: ../plugins/cellular/PageChooseApn.qml:255
+#: ../plugins/cellular/PageChooseApn.qml:289
+msgid "Cancel"
+msgstr "取消"
+
+#: ../plugins/cellular/Components/SimEditor.qml:215
+msgid "OK"
+msgstr "確定"
+
+#: ../plugins/cellular/Components/SingleSim.qml:70
+msgid "Cellular data:"
+msgstr "行動數據："
+
+#: ../plugins/cellular/Components/SingleSim.qml:111
+#: ../plugins/cellular/PageCarrierAndApn.qml:28
+msgid "Carrier & APN"
+msgstr "電信業者與APN"
+
+#: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
 msgstr "編輯"
 
-#: ../plugins/cellular/PageApnEditor.qml:71
+#: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
 msgstr "新的 APN"
 
-#: ../plugins/cellular/PageApnEditor.qml:132
+#: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
 msgstr "用於："
 
-#: ../plugins/cellular/PageApnEditor.qml:136
-#: ../plugins/cellular/PageChooseApn.qml:107
+#: ../plugins/cellular/PageApnEditor.qml:137
+#: ../plugins/cellular/PageChooseApn.qml:122
 msgid "Internet and MMS"
 msgstr "網路與多媒體訊息"
 
-#: ../plugins/cellular/PageApnEditor.qml:137
-#: ../plugins/cellular/PageChooseApn.qml:109
+#: ../plugins/cellular/PageApnEditor.qml:138
+#: ../plugins/cellular/PageChooseApn.qml:124
 msgid "Internet"
 msgstr "網路"
 
-#: ../plugins/cellular/PageApnEditor.qml:138
-#: ../plugins/cellular/PageChooseApn.qml:113
+#: ../plugins/cellular/PageApnEditor.qml:139
+#: ../plugins/cellular/PageChooseApn.qml:128
 msgid "MMS"
 msgstr "多媒體訊息"
 
-#: ../plugins/cellular/PageApnEditor.qml:139
-#: ../plugins/cellular/PageChooseApn.qml:111
+#: ../plugins/cellular/PageApnEditor.qml:140
+#: ../plugins/cellular/PageChooseApn.qml:126
 msgid "LTE"
 msgstr "LTE"
 
-#: ../plugins/cellular/PageApnEditor.qml:157
+#: ../plugins/cellular/PageApnEditor.qml:158
 msgid "Name"
 msgstr "名稱"
 
-#: ../plugins/cellular/PageApnEditor.qml:166
+#: ../plugins/cellular/PageApnEditor.qml:167
 msgid "Enter a name describing the APN"
 msgstr "輸入描述 APN 的名稱"
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
-#: ../plugins/cellular/PageApnEditor.qml:182
-#: ../plugins/cellular/PageCarrierAndApn.qml:59
-#: ../plugins/cellular/PageCarriersAndApns.qml:71
-#: ../plugins/cellular/PageChooseApn.qml:41
+#: ../plugins/cellular/PageApnEditor.qml:183
+#: ../plugins/cellular/PageCarrierAndApn.qml:60
+#: ../plugins/cellular/PageCarriersAndApns.qml:72
+#: ../plugins/cellular/PageChooseApn.qml:43
 msgid "APN"
 msgstr "APN"
 
-#: ../plugins/cellular/PageApnEditor.qml:192
+#: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
 msgstr "輸入存取點的名稱"
 
-#: ../plugins/cellular/PageApnEditor.qml:206
+#: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
 msgstr "多媒體訊息儲存與傳送伺服器"
 
-#: ../plugins/cellular/PageApnEditor.qml:216
+#: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
 msgstr "輸入訊息中心"
 
-#: ../plugins/cellular/PageApnEditor.qml:234
+#: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
 msgstr "代理伺服器"
 
-#: ../plugins/cellular/PageApnEditor.qml:244
+#: ../plugins/cellular/PageApnEditor.qml:245
 msgid "Enter message proxy"
 msgstr "輸入訊息代理伺服器"
 
-#: ../plugins/cellular/PageApnEditor.qml:289
+#: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
 msgstr "代理伺服器接口"
 
-#: ../plugins/cellular/PageApnEditor.qml:300
+#: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
 msgstr "輸入訊息代理伺服器接口"
 
-#: ../plugins/cellular/PageApnEditor.qml:318
+#: ../plugins/cellular/PageApnEditor.qml:319
 msgid "User name"
 msgstr "使用者名稱"
 
-#: ../plugins/cellular/PageApnEditor.qml:328
+#: ../plugins/cellular/PageApnEditor.qml:329
 msgid "Enter username"
 msgstr "輸入使用者名稱"
 
-#: ../plugins/cellular/PageApnEditor.qml:341
+#: ../plugins/cellular/PageApnEditor.qml:342
 msgid "Password"
 msgstr "密碼"
 
-#: ../plugins/cellular/PageApnEditor.qml:353
+#: ../plugins/cellular/PageApnEditor.qml:354
 msgid "Enter password"
 msgstr "輸入密碼"
 
-#: ../plugins/cellular/PageApnEditor.qml:367
+#: ../plugins/cellular/PageApnEditor.qml:368
 msgid "Authentication"
 msgstr "認證"
 
-#: ../plugins/cellular/PageApnEditor.qml:371
-#: ../plugins/cellular/PageCarrierAndApn.qml:47
-#: ../plugins/cellular/PageCarriersAndApns.qml:59
+#: ../plugins/cellular/PageApnEditor.qml:372
+#: ../plugins/cellular/PageCarrierAndApn.qml:48
+#: ../plugins/cellular/PageCarriersAndApns.qml:60
 msgid "None"
 msgstr "沒有"
 
-#: ../plugins/cellular/PageApnEditor.qml:372
+#: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
 msgstr "PAP 協定或 CHAP 協定"
 
-#: ../plugins/cellular/PageApnEditor.qml:373
+#: ../plugins/cellular/PageApnEditor.qml:374
 msgid "PAP only"
 msgstr "僅 PAP 協定"
 
-#: ../plugins/cellular/PageApnEditor.qml:374
+#: ../plugins/cellular/PageApnEditor.qml:375
 msgid "CHAP only"
 msgstr "僅 CHAP 協定"
 
-#: ../plugins/cellular/PageApnEditor.qml:385
+#: ../plugins/cellular/PageApnEditor.qml:386
 msgid "Protocol"
 msgstr "協定"
 
-#: ../plugins/cellular/PageApnEditor.qml:389
+#: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv4"
 msgstr "IPv4"
 
-#: ../plugins/cellular/PageApnEditor.qml:390
+#: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv6"
 msgstr "IPv6"
 
-#: ../plugins/cellular/PageApnEditor.qml:391
+#: ../plugins/cellular/PageApnEditor.qml:392
 msgid "IPv4v6"
 msgstr "IPv4v6"
 
-#: ../plugins/cellular/PageCarrierAndApn.qml:27
-msgid "Carrier & APN"
-msgstr "電信業者與APN"
-
-#: ../plugins/cellular/PageCarrierAndApn.qml:45
-#: ../plugins/cellular/PageCarrierAndApn.qml:54
-#: ../plugins/cellular/PageCarriersAndApns.qml:56
-#: ../plugins/cellular/PageChooseCarrier.qml:32
-#: ../plugins/cellular/PageChooseCarrier.qml:129
+#: ../plugins/cellular/PageCarrierAndApn.qml:46
+#: ../plugins/cellular/PageCarrierAndApn.qml:55
+#: ../plugins/cellular/PageCarriersAndApns.qml:57
+#: ../plugins/cellular/PageChooseCarrier.qml:33
+#: ../plugins/cellular/PageChooseCarrier.qml:130
 msgid "Carrier"
 msgstr "電信業者"
 
-#: ../plugins/cellular/PageCarriersAndApns.qml:27
+#: ../plugins/cellular/PageCarriersAndApns.qml:28
 msgid "Carriers & APNs"
 msgstr "電信業者與APN"
 
-#: ../plugins/cellular/PageChooseApn.qml:85
+#: ../plugins/cellular/PageChooseApn.qml:100
 msgid "MMS APN"
 msgstr "多媒體訊息 APN"
 
-#: ../plugins/cellular/PageChooseApn.qml:91
+#: ../plugins/cellular/PageChooseApn.qml:106
 msgid "Internet APN"
 msgstr "網路 APN"
 
-#: ../plugins/cellular/PageChooseApn.qml:97
+#: ../plugins/cellular/PageChooseApn.qml:112
 msgid "LTE APN"
 msgstr "LTE APN"
 
-#: ../plugins/cellular/PageChooseApn.qml:156
+#: ../plugins/cellular/PageChooseApn.qml:171
 msgid "Reset All APN Settings…"
 msgstr "重設所有 APN 設定…"
 
-#: ../plugins/cellular/PageChooseApn.qml:165
+#: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
 msgstr "重設 APN 設定"
 
-#: ../plugins/cellular/PageChooseApn.qml:166
+#: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
 msgstr "確定重設 APN 設定？"
 
-#: ../plugins/cellular/PageChooseApn.qml:169
+#: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
 msgstr "重設"
 
-#: ../plugins/cellular/PageChooseApn.qml:178
-#: ../plugins/cellular/PageChooseApn.qml:209
-#: ../plugins/cellular/PageChooseApn.qml:240
-#: ../plugins/cellular/PageChooseApn.qml:274
-msgid "Cancel"
-msgstr "取消"
-
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”.
-#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
-#. “preferred”.
-#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
-#. be “preferred”.
-#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
-#. “preferred”.
-#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
-#. be “preferred”.
-#: ../plugins/cellular/PageChooseApn.qml:192
-#: ../plugins/cellular/PageChooseApn.qml:223
+#: ../plugins/cellular/PageChooseApn.qml:207
+#: ../plugins/cellular/PageChooseApn.qml:238
 #, qt-format
 msgid "Prefer %1"
 msgstr "首選 %1"
@@ -223,152 +300,126 @@ msgstr "首選 %1"
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
 #. APN that will be “de-preferred” as a result of this action.
-#: ../plugins/cellular/PageChooseApn.qml:196
+#: ../plugins/cellular/PageChooseApn.qml:211
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
 msgstr "您已選擇 %1 作為首選多媒體訊息 APN。 "
 
-#: ../plugins/cellular/PageChooseApn.qml:201
-#: ../plugins/cellular/PageChooseApn.qml:266
+#: ../plugins/cellular/PageChooseApn.qml:216
+#: ../plugins/cellular/PageChooseApn.qml:281
 msgid "Disconnect"
 msgstr "斷線"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
 #. APN that will be “de-preferred” as a result of this action.
-#: ../plugins/cellular/PageChooseApn.qml:227
+#: ../plugins/cellular/PageChooseApn.qml:242
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
 msgstr "您已選擇 %1 作為首選的 APN。 "
 
-#: ../plugins/cellular/PageChooseApn.qml:232
-#: ../plugins/cellular/PageChooseApn.qml:265
+#: ../plugins/cellular/PageChooseApn.qml:247
+#: ../plugins/cellular/PageChooseApn.qml:280
 msgid "Disable"
 msgstr "停用"
 
-#: ../plugins/cellular/PageChooseApn.qml:254
+#: ../plugins/cellular/PageChooseApn.qml:269
 #, qt-format
 msgid "Disconnect %1"
 msgstr "斷線 %1"
 
-#: ../plugins/cellular/PageChooseApn.qml:255
+#: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
 msgstr "停用 %1"
 
-#: ../plugins/cellular/PageChooseApn.qml:260
+#: ../plugins/cellular/PageChooseApn.qml:275
 #, qt-format
 msgid "This disconnects %1."
 msgstr "這會讓 %1 斷線。"
 
-#: ../plugins/cellular/PageChooseApn.qml:261
+#: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
 msgstr "禁用 %1。"
 
-#: ../plugins/cellular/PageChooseApn.qml:303
+#: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
 msgstr "刪除"
 
-#: ../plugins/cellular/PageChooseCarrier.qml:153
+#: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
 msgstr "自動"
 
-#: ../plugins/cellular/PageComponent.qml:32
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
 msgstr "行動網路"
 
-#~ msgid "OK"
-#~ msgstr "確定"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:4
+msgid "cellular"
+msgstr "行動網路"
 
-#~ msgid "Cellular data"
-#~ msgstr "行動數據"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:6
+msgid "network"
+msgstr "網路"
 
-#~ msgid "No SIM detected"
-#~ msgstr "沒有偵測到SIM卡"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:8
+msgid "mobile"
+msgstr "行動裝置"
 
-#~ msgid "Insert a SIM, then restart the device."
-#~ msgstr "插入 SIM 卡並重新啟動裝置。"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:10
+msgid "gsm"
+msgstr "GSM"
 
-#~ msgid "Data roaming"
-#~ msgstr "數據漫游"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:12
+msgid "data"
+msgstr "數據"
 
-#~ msgid "Ask me each time"
-#~ msgstr "每次都詢問我"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:14
+msgid "carrier"
+msgstr "電信業者"
 
-#~ msgid "For outgoing calls, use:"
-#~ msgstr "撥打電話時使用："
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:16
+msgid "4g"
+msgstr "4G"
 
-#~ msgid ""
-#~ "You can change the SIM for individual calls, or for contacts in the "
-#~ "address book."
-#~ msgstr "您可以為個別來電、或通訊錄的不同聯絡人指定 SIM 卡。"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:18
+msgid "3g"
+msgstr "3G"
 
-#~ msgid "For messages, use:"
-#~ msgstr "傳送訊息時使用："
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:20
+msgid "2g"
+msgstr "2G"
 
-#~ msgid "Next"
-#~ msgstr "下一步"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:22
+msgid "lte"
+msgstr "LTE"
 
-#~ msgid "Data usage statistics"
-#~ msgstr "數據用量統計"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:24
+msgid "apn"
+msgstr "APN"
 
-#~ msgid "Carriers"
-#~ msgstr "電信業者"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:26
+msgid "roam"
+msgstr "漫遊"
 
-#~ msgid "Connection type:"
-#~ msgstr "連接類型："
-
-#~ msgid "2G only (saves battery)"
-#~ msgstr "僅 2G (可省電)"
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:28
+msgid "sim"
+msgstr "SIM 卡"
 
 #~ msgid "2G/3G (faster)"
 #~ msgstr "2G/3G (較快)"
-
-#~ msgid "2G/3G/4G (faster)"
-#~ msgstr "2G/3G/4G (較快)"
-
-#~ msgid "Edit SIM Name"
-#~ msgstr "編輯 SIM 卡名稱"
-
-#~ msgid "Cellular data:"
-#~ msgstr "行動數據："
-
-#~ msgid "cellular"
-#~ msgstr "行動網路"
-
-#~ msgid "network"
-#~ msgstr "網路"
-
-#~ msgid "mobile"
-#~ msgstr "行動裝置"
-
-#~ msgid "gsm"
-#~ msgstr "GSM"
-
-#~ msgid "data"
-#~ msgstr "數據"
-
-#~ msgid "carrier"
-#~ msgstr "電信業者"
-
-#~ msgid "4g"
-#~ msgstr "4G"
-
-#~ msgid "3g"
-#~ msgstr "3G"
-
-#~ msgid "2g"
-#~ msgstr "2G"
-
-#~ msgid "lte"
-#~ msgstr "LTE"
-
-#~ msgid "apn"
-#~ msgstr "APN"
-
-#~ msgid "roam"
-#~ msgstr "漫遊"
-
-#~ msgid "sim"
-#~ msgstr "SIM 卡"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-12-29 13:32+0000\n"
+"POT-Creation-Date: 2024-01-23 19:36+0000\n"
 "PO-Revision-Date: 2013-07-02 11:06+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Xhosa <xh@li.org>\n"
@@ -19,202 +19,277 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 "X-Generator: Launchpad (build 17628)\n"
 
-#: ../plugins/cellular/PageApnEditor.qml:71
+#: ../plugins/cellular/Components/DataMultiSim.qml:37
+msgid "Cellular data"
+msgstr ""
+
+#: ../plugins/cellular/Components/DataMultiSim.qml:74
+#: ../plugins/cellular/Components/NoSim.qml:37
+msgid "No SIM detected"
+msgstr ""
+
+#: ../plugins/cellular/Components/DataMultiSim.qml:82
+#: ../plugins/cellular/Components/NoSim.qml:46
+msgid "Insert a SIM, then restart the device."
+msgstr ""
+
+#: ../plugins/cellular/Components/DataMultiSim.qml:148
+#: ../plugins/cellular/Components/SingleSim.qml:93
+msgid "Data roaming"
+msgstr ""
+
+#: ../plugins/cellular/Components/DefaultSim.qml:34
+msgid "Ask me each time"
+msgstr ""
+
+#: ../plugins/cellular/Components/DefaultSim.qml:41
+msgid "For outgoing calls, use:"
+msgstr ""
+
+#: ../plugins/cellular/Components/DefaultSim.qml:58
+msgid ""
+"You can change the SIM for individual calls, or for contacts in the address "
+"book."
+msgstr ""
+
+#: ../plugins/cellular/Components/DefaultSim.qml:63
+msgid "For messages, use:"
+msgstr ""
+
+#. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
+#. this word must be less than 5 characters
+#: ../plugins/cellular/Components/LabelTextField.qml:52
+msgid "Next"
+msgstr ""
+
+#: ../plugins/cellular/Components/MultiSim.qml:56
+#: ../plugins/cellular/Components/SingleSim.qml:106
+msgid "Data usage statistics"
+msgstr ""
+
+#: ../plugins/cellular/Components/MultiSim.qml:61
+msgid "Carriers"
+msgstr ""
+
+#: ../plugins/cellular/Components/MultiSim.qml:84
+#: ../plugins/cellular/Components/RadioSingleSim.qml:32
+msgid "Connection type:"
+msgstr ""
+
+#: ../plugins/cellular/Components/Sim.qml:47
+msgid "2G only (saves battery)"
+msgstr ""
+
+#: ../plugins/cellular/Components/Sim.qml:48
+msgid "2G/3G"
+msgstr ""
+
+#: ../plugins/cellular/Components/Sim.qml:49
+msgid "2G/3G/4G"
+msgstr ""
+
+#: ../plugins/cellular/Components/SimEditor.qml:89
+msgid "Edit SIM Name"
+msgstr ""
+
+#: ../plugins/cellular/Components/SimEditor.qml:204
+#: ../plugins/cellular/PageChooseApn.qml:193
+#: ../plugins/cellular/PageChooseApn.qml:224
+#: ../plugins/cellular/PageChooseApn.qml:255
+#: ../plugins/cellular/PageChooseApn.qml:289
+msgid "Cancel"
+msgstr ""
+
+#: ../plugins/cellular/Components/SimEditor.qml:215
+msgid "OK"
+msgstr ""
+
+#: ../plugins/cellular/Components/SingleSim.qml:70
+msgid "Cellular data:"
+msgstr ""
+
+#: ../plugins/cellular/Components/SingleSim.qml:111
+#: ../plugins/cellular/PageCarrierAndApn.qml:28
+msgid "Carrier & APN"
+msgstr ""
+
+#: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:71
+#: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:132
+#: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:136
-#: ../plugins/cellular/PageChooseApn.qml:107
+#: ../plugins/cellular/PageApnEditor.qml:137
+#: ../plugins/cellular/PageChooseApn.qml:122
 msgid "Internet and MMS"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:137
-#: ../plugins/cellular/PageChooseApn.qml:109
+#: ../plugins/cellular/PageApnEditor.qml:138
+#: ../plugins/cellular/PageChooseApn.qml:124
 msgid "Internet"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:138
-#: ../plugins/cellular/PageChooseApn.qml:113
+#: ../plugins/cellular/PageApnEditor.qml:139
+#: ../plugins/cellular/PageChooseApn.qml:128
 msgid "MMS"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:139
-#: ../plugins/cellular/PageChooseApn.qml:111
+#: ../plugins/cellular/PageApnEditor.qml:140
+#: ../plugins/cellular/PageChooseApn.qml:126
 msgid "LTE"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:157
+#: ../plugins/cellular/PageApnEditor.qml:158
 msgid "Name"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:166
+#: ../plugins/cellular/PageApnEditor.qml:167
 msgid "Enter a name describing the APN"
 msgstr ""
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
-#: ../plugins/cellular/PageApnEditor.qml:182
-#: ../plugins/cellular/PageCarrierAndApn.qml:59
-#: ../plugins/cellular/PageCarriersAndApns.qml:71
-#: ../plugins/cellular/PageChooseApn.qml:41
+#: ../plugins/cellular/PageApnEditor.qml:183
+#: ../plugins/cellular/PageCarrierAndApn.qml:60
+#: ../plugins/cellular/PageCarriersAndApns.qml:72
+#: ../plugins/cellular/PageChooseApn.qml:43
 msgid "APN"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:192
+#: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:206
+#: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:216
+#: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:234
+#: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:244
+#: ../plugins/cellular/PageApnEditor.qml:245
 msgid "Enter message proxy"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:289
+#: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:300
+#: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:318
+#: ../plugins/cellular/PageApnEditor.qml:319
 msgid "User name"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:328
+#: ../plugins/cellular/PageApnEditor.qml:329
 msgid "Enter username"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:341
+#: ../plugins/cellular/PageApnEditor.qml:342
 msgid "Password"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:353
+#: ../plugins/cellular/PageApnEditor.qml:354
 msgid "Enter password"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:367
+#: ../plugins/cellular/PageApnEditor.qml:368
 msgid "Authentication"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:371
-#: ../plugins/cellular/PageCarrierAndApn.qml:47
-#: ../plugins/cellular/PageCarriersAndApns.qml:59
+#: ../plugins/cellular/PageApnEditor.qml:372
+#: ../plugins/cellular/PageCarrierAndApn.qml:48
+#: ../plugins/cellular/PageCarriersAndApns.qml:60
 msgid "None"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:372
+#: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:373
+#: ../plugins/cellular/PageApnEditor.qml:374
 msgid "PAP only"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:374
+#: ../plugins/cellular/PageApnEditor.qml:375
 msgid "CHAP only"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:385
+#: ../plugins/cellular/PageApnEditor.qml:386
 msgid "Protocol"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:389
+#: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv4"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:390
+#: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv6"
 msgstr ""
 
-#: ../plugins/cellular/PageApnEditor.qml:391
+#: ../plugins/cellular/PageApnEditor.qml:392
 msgid "IPv4v6"
 msgstr ""
 
-#: ../plugins/cellular/PageCarrierAndApn.qml:27
-msgid "Carrier & APN"
-msgstr ""
-
-#: ../plugins/cellular/PageCarrierAndApn.qml:45
-#: ../plugins/cellular/PageCarrierAndApn.qml:54
-#: ../plugins/cellular/PageCarriersAndApns.qml:56
-#: ../plugins/cellular/PageChooseCarrier.qml:32
-#: ../plugins/cellular/PageChooseCarrier.qml:129
+#: ../plugins/cellular/PageCarrierAndApn.qml:46
+#: ../plugins/cellular/PageCarrierAndApn.qml:55
+#: ../plugins/cellular/PageCarriersAndApns.qml:57
+#: ../plugins/cellular/PageChooseCarrier.qml:33
+#: ../plugins/cellular/PageChooseCarrier.qml:130
 msgid "Carrier"
 msgstr ""
 
-#: ../plugins/cellular/PageCarriersAndApns.qml:27
+#: ../plugins/cellular/PageCarriersAndApns.qml:28
 msgid "Carriers & APNs"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:85
+#: ../plugins/cellular/PageChooseApn.qml:100
 msgid "MMS APN"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:91
+#: ../plugins/cellular/PageChooseApn.qml:106
 msgid "Internet APN"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:97
+#: ../plugins/cellular/PageChooseApn.qml:112
 msgid "LTE APN"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:156
+#: ../plugins/cellular/PageChooseApn.qml:171
 msgid "Reset All APN Settings…"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:165
+#: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:166
+#: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:169
+#: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:178
-#: ../plugins/cellular/PageChooseApn.qml:209
-#: ../plugins/cellular/PageChooseApn.qml:240
-#: ../plugins/cellular/PageChooseApn.qml:274
-msgid "Cancel"
-msgstr ""
-
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”.
-#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
-#. “preferred”.
-#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
-#. be “preferred”.
-#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
-#. “preferred”.
-#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
-#. be “preferred”.
-#: ../plugins/cellular/PageChooseApn.qml:192
-#: ../plugins/cellular/PageChooseApn.qml:223
+#: ../plugins/cellular/PageChooseApn.qml:207
+#: ../plugins/cellular/PageChooseApn.qml:238
 #, qt-format
 msgid "Prefer %1"
 msgstr ""
@@ -222,57 +297,123 @@ msgstr ""
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
 #. APN that will be “de-preferred” as a result of this action.
-#: ../plugins/cellular/PageChooseApn.qml:196
+#: ../plugins/cellular/PageChooseApn.qml:211
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:201
-#: ../plugins/cellular/PageChooseApn.qml:266
+#: ../plugins/cellular/PageChooseApn.qml:216
+#: ../plugins/cellular/PageChooseApn.qml:281
 msgid "Disconnect"
 msgstr ""
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
 #. APN that will be “de-preferred” as a result of this action.
-#: ../plugins/cellular/PageChooseApn.qml:227
+#: ../plugins/cellular/PageChooseApn.qml:242
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:232
-#: ../plugins/cellular/PageChooseApn.qml:265
+#: ../plugins/cellular/PageChooseApn.qml:247
+#: ../plugins/cellular/PageChooseApn.qml:280
 msgid "Disable"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:254
+#: ../plugins/cellular/PageChooseApn.qml:269
 #, qt-format
 msgid "Disconnect %1"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:255
+#: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:260
+#: ../plugins/cellular/PageChooseApn.qml:275
 #, qt-format
 msgid "This disconnects %1."
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:261
+#: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
 msgstr ""
 
-#: ../plugins/cellular/PageChooseApn.qml:303
+#: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
 msgstr ""
 
-#: ../plugins/cellular/PageChooseCarrier.qml:153
+#: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
 msgstr ""
 
-#: ../plugins/cellular/PageComponent.qml:32
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:4
+msgid "cellular"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:6
+msgid "network"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:8
+msgid "mobile"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:10
+msgid "gsm"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:12
+msgid "data"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:14
+msgid "carrier"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:16
+msgid "4g"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:18
+msgid "3g"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:20
+msgid "2g"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:22
+msgid "lte"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:24
+msgid "apn"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:26
+msgid "roam"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:28
+msgid "sim"
 msgstr ""
