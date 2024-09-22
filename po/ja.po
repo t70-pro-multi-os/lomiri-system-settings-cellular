@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-23 19:36+0000\n"
-"PO-Revision-Date: 2024-08-14 12:07+0000\n"
+"PO-Revision-Date: 2024-09-27 11:16+0000\n"
 "Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
-"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings-cellular/ja/>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.7-dev\n"
+"X-Generator: Weblate 5.8-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -26,14 +26,13 @@ msgstr "モバイルデータ"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
-#, fuzzy
 msgid "No SIM detected"
-msgstr "見つかりませんでした"
+msgstr "SIM が検出されませんでした"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
 msgid "Insert a SIM, then restart the device."
-msgstr ""
+msgstr "SIM を挿入し、デバイスを再起動します。"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
@@ -52,7 +51,7 @@ msgstr "発信するには:"
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
-msgstr ""
+msgstr "個別の通話またはアドレス帳の連絡先ごとに SIM を変更できます。"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
@@ -62,7 +61,7 @@ msgstr "メッセージを送るには:"
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr ""
+msgstr "次"
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
@@ -75,9 +74,8 @@ msgstr "キャリア"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
-#, fuzzy
 msgid "Connection type:"
-msgstr "接続済み"
+msgstr "接続タイプ:"
 
 #: ../plugins/cellular/Components/Sim.qml:47
 msgid "2G only (saves battery)"
@@ -85,11 +83,9 @@ msgstr "2Gのみ (バッテリー消費小)"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:49
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
 msgstr "2G/3G/4G (高速)"
 
@@ -110,10 +106,8 @@ msgid "OK"
 msgstr "OK"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
-#, fuzzy
-#| msgid "Cellular data"
 msgid "Cellular data:"
-msgstr "モバイルデータ"
+msgstr "携帯電話データ:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:28
@@ -383,53 +377,47 @@ msgstr "gsm"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr ""
+msgstr "データ"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
-#, fuzzy
-#| msgid "Carrier"
 msgid "carrier"
 msgstr "キャリア"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "4g"
-msgstr ""
+msgstr "4G"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "3g"
-msgstr ""
+msgstr "3G"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "2g"
-msgstr ""
+msgstr "2G"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
-#, fuzzy
-#| msgid "Delete"
 msgid "lte"
 msgstr "削除"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
 msgid "apn"
-msgstr ""
+msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "roam"
-msgstr ""
+msgstr "ローム"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
-#, fuzzy
-#| msgid "gsm"
 msgid "sim"
-msgstr "gsm"
+msgstr "sim"
 
 #~ msgid "2G/3G (faster)"
 #~ msgstr "2G/3G (高速)"
