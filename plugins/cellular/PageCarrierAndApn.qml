@@ -21,6 +21,8 @@ import QtQuick 2.4
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
+import Lomiri.SystemSettings.Cellular 1.0
+import MeeGo.QOfono 0.2
 import "i18nd.js" as I18nd
 
 ItemPage {
@@ -64,6 +66,25 @@ ItemPage {
                     Qt.resolvedUrl("PageChooseApn.qml"), {
                     sim: sim
                 })
+            }
+
+            SettingsListItems.Standard {
+                text: I18nd.tr("4G calling (VoLTE)")
+                Switch {
+                    enabled: Connectivity.imsSupported && sim.ims !== null && (
+                        sim.radioSettings.technologyPreference == 'lte' || sim.radioSettings.technologyPreference == 'nr')
+
+                    checked: sim.ims.registration == OfonoIpMultimediaSystem.RegistrationAuto
+                            || sim.ims.registration == OfonoIpMultimediaSystem.RegistrationOn
+
+                    function trigger() {
+                        if (sim.ims.registration === OfonoIpMultimediaSystem.RegistrationDisabled) {
+                            sim.ims.registration = OfonoIpMultimediaSystem.RegistrationAuto
+                        } else {
+                            sim.ims.registration = OfonoIpMultimediaSystem.RegistrationDisabled
+                        }
+                    }
+                }
             }
         }
     }

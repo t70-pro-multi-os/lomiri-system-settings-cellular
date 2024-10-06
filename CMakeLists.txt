@@ -9,6 +9,8 @@ set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${CMAKE_CURRENT_SOURCE_DIR}/cmake)
 include(FindPkgConfig)
 include(GNUInstallDirs)
 
+option(ENABLE_LIBDEVICEINFO "Build with libdeviceinfo support" OFF)
+
 set(CMAKE_CXX_STANDARD 11)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -26,6 +28,9 @@ pkg_check_modules(LomiriSystemSettings
     REQUIRED IMPORTED_TARGET
     LomiriSystemSettings
 )
+if(ENABLE_LIBDEVICEINFO)
+    pkg_check_modules(DeviceInfo REQUIRED IMPORTED_TARGET deviceinfo)
+endif()
 pkg_get_variable(PLUGIN_MANIFEST_DIR LomiriSystemSettings plugin_manifest_dir)
 pkg_get_variable(PLUGIN_PRIVATE_MODULE_DIR LomiriSystemSettings plugin_private_module_dir)
 pkg_get_variable(PLUGIN_MODULE_DIR LomiriSystemSettings plugin_module_dir)

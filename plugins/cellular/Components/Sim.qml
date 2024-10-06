@@ -28,6 +28,7 @@ Item {
     property alias radioSettings: radioSettings
     property alias simMng: simMng
     property alias connMan: connMan
+    property alias ims: ims
     property alias mtkSettings: mtkSettings
 
     property alias present: simMng.present
@@ -89,6 +90,11 @@ Item {
 
     OfonoConnMan {
         id: connMan
+        modemPath: path
+    }
+
+    OfonoIpMultimediaSystem {
+        id: ims
         modemPath: path
     }
 
