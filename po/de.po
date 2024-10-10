@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-01-23 19:36+0000\n"
-"PO-Revision-Date: 2023-01-19 17:51+0000\n"
-"Last-Translator: Daniel Frost <one@frostinfo.de>\n"
-"Language-Team: German <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings-cellular/de/>\n"
+"PO-Revision-Date: 2024-10-10 20:49+0000\n"
+"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15.1\n"
+"X-Generator: Weblate 5.8-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -83,13 +83,11 @@ msgstr "Nur 2G (spart Akku)"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:49
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
-msgstr "2G/3G/4G (schneller)"
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
