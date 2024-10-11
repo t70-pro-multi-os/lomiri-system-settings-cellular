@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-23 19:36+0000\n"
+"POT-Creation-Date: 2024-10-08 20:06+0000\n"
 "PO-Revision-Date: 2021-03-05 06:27+0000\n"
 "Last-Translator: Joan CiberSheep <cibersheep@gmail.com>\n"
 "Language-Team: Catalan <https://translate.ubports.com/projects/ubports/"
@@ -79,18 +79,24 @@ msgstr "Operador"
 msgid "Connection type:"
 msgstr "Tipus de connexió:"
 
-#: ../plugins/cellular/Components/Sim.qml:47
+#: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
 msgstr "Només 2G (estalvia bateria)"
 
-#: ../plugins/cellular/Components/Sim.qml:48
+#: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
 msgstr ""
 
-#: ../plugins/cellular/Components/Sim.qml:49
+#: ../plugins/cellular/Components/Sim.qml:50
 #, fuzzy
 #| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
+msgstr "2G/3G/4G (més ràpid)"
+
+#: ../plugins/cellular/Components/Sim.qml:51
+#, fuzzy
+#| msgid "2G/3G/4G (faster)"
+msgid "2G/3G/4G/5G"
 msgstr "2G/3G/4G (més ràpid)"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
@@ -114,7 +120,7 @@ msgid "Cellular data:"
 msgstr "Dades mòbils:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
-#: ../plugins/cellular/PageCarrierAndApn.qml:28
+#: ../plugins/cellular/PageCarrierAndApn.qml:30
 msgid "Carrier & APN"
 msgstr "Operador i APN"
 
@@ -161,8 +167,8 @@ msgstr "Entreu un nom que descrigui l'APN"
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
 #: ../plugins/cellular/PageApnEditor.qml:183
-#: ../plugins/cellular/PageCarrierAndApn.qml:60
-#: ../plugins/cellular/PageCarriersAndApns.qml:72
+#: ../plugins/cellular/PageCarrierAndApn.qml:62
+#: ../plugins/cellular/PageCarriersAndApns.qml:74
 #: ../plugins/cellular/PageChooseApn.qml:43
 msgid "APN"
 msgstr "APN"
@@ -216,8 +222,8 @@ msgid "Authentication"
 msgstr "Autenticació"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
-#: ../plugins/cellular/PageCarrierAndApn.qml:48
-#: ../plugins/cellular/PageCarriersAndApns.qml:60
+#: ../plugins/cellular/PageCarrierAndApn.qml:50
+#: ../plugins/cellular/PageCarriersAndApns.qml:62
 msgid "None"
 msgstr "Cap"
 
@@ -249,15 +255,20 @@ msgstr "IPv6"
 msgid "IPv4v6"
 msgstr "IPv4v6"
 
-#: ../plugins/cellular/PageCarrierAndApn.qml:46
-#: ../plugins/cellular/PageCarrierAndApn.qml:55
-#: ../plugins/cellular/PageCarriersAndApns.qml:57
+#: ../plugins/cellular/PageCarrierAndApn.qml:48
+#: ../plugins/cellular/PageCarrierAndApn.qml:57
+#: ../plugins/cellular/PageCarriersAndApns.qml:59
 #: ../plugins/cellular/PageChooseCarrier.qml:33
 #: ../plugins/cellular/PageChooseCarrier.qml:130
 msgid "Carrier"
 msgstr "Operador"
 
-#: ../plugins/cellular/PageCarriersAndApns.qml:28
+#: ../plugins/cellular/PageCarrierAndApn.qml:72
+#: ../plugins/cellular/PageCarriersAndApns.qml:83
+msgid "4G calling (VoLTE)"
+msgstr ""
+
+#: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
 msgstr "Operadors i APN"
 
@@ -390,36 +401,46 @@ msgstr "operador"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
+msgid "5g"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:18
 msgid "4g"
 msgstr "4g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: plugin-strings.generated.js:18
+#: plugin-strings.generated.js:20
 msgid "3g"
 msgstr "3g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: plugin-strings.generated.js:20
+#: plugin-strings.generated.js:22
 msgid "2g"
 msgstr "2g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: plugin-strings.generated.js:22
+#: plugin-strings.generated.js:24
 msgid "lte"
 msgstr "lte"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: plugin-strings.generated.js:24
+#: plugin-strings.generated.js:26
+msgid "nr"
+msgstr ""
+
+#. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
+#: plugin-strings.generated.js:28
 msgid "apn"
 msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: plugin-strings.generated.js:26
+#: plugin-strings.generated.js:30
 msgid "roam"
 msgstr "desplaçament"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
-#: plugin-strings.generated.js:28
+#: plugin-strings.generated.js:32
 msgid "sim"
 msgstr "sim"
 
