@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2024-10-10 20:49+0000\n"
+"PO-Revision-Date: 2024-10-12 02:47+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-"Language-Team: German <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings-cellular/de/>\n"
+"Language-Team: German <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -90,10 +90,8 @@ msgid "2G/3G/4G"
 msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
-#, fuzzy
-#| msgid "2G/3G/4G"
 msgid "2G/3G/4G/5G"
-msgstr "2G/3G/4G"
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
@@ -262,7 +260,7 @@ msgstr "Netzanbieter"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "4G-Anruf (VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
@@ -399,7 +397,7 @@ msgstr "Mobilfunkanbieter"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -424,7 +422,7 @@ msgstr "lte"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
