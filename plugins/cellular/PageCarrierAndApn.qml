@@ -73,6 +73,7 @@ ItemPage {
                 Switch {
                     enabled: Connectivity.imsSupported && sim.ims !== null && (
                         sim.radioSettings.technologyPreference == 'lte' || sim.radioSettings.technologyPreference == 'nr')
+                    visible: showAllUI || enabled
 
                     checked: sim.ims.registration == OfonoIpMultimediaSystem.RegistrationAuto
                             || sim.ims.registration == OfonoIpMultimediaSystem.RegistrationOn
