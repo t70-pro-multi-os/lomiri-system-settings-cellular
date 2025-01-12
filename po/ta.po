@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2021-01-18 04:27+0000\n"
-"Last-Translator: GK <miscgk@pm.me>\n"
-"Language-Team: Tamil <https://translate.ubports.com/projects/ubports/system-"
-"settings/ta/>\n"
+"PO-Revision-Date: 2025-01-13 20:00+0000\n"
+"Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
+"Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/ta/>\n"
 "Language: ta\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.10-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -32,30 +32,32 @@ msgstr "செறிவட்டை எதுவும் காணப்பட�
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
 msgid "Insert a SIM, then restart the device."
-msgstr ""
+msgstr "ஒரு சிம் செருகவும், பின்னர் சாதனத்தை மறுதொடக்கம் செய்யவும்."
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
 msgid "Data roaming"
-msgstr ""
+msgstr "தரவு ரோமிங்"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr ""
+msgstr "ஒவ்வொரு முறையும் என்னிடம் கேளுங்கள்"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr ""
+msgstr "வெளிச்செல்லும் அழைப்புகளுக்கு, பயன்படுத்தவும்:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
 msgstr ""
+"தனிப்பட்ட அழைப்புகளுக்காக அல்லது முகவரி புத்தகத்தில் உள்ள தொடர்புகளுக்கு நீங்கள் சிம் "
+"மாற்றலாம்."
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
-msgstr ""
+msgstr "செய்திகளுக்கு, பயன்படுத்தவும்:"
 
 #. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
 #. this word must be less than 5 characters
@@ -69,36 +71,33 @@ msgid "Data usage statistics"
 msgstr "தரவு பயன்பாட்டு நிலவரம்"
 
 #: ../plugins/cellular/Components/MultiSim.qml:61
-#, fuzzy
-#| msgid "Carrier"
 msgid "Carriers"
-msgstr "கடத்தி"
+msgstr "கேரியர்கள்"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
-#, fuzzy
 msgid "Connection type:"
-msgstr "இணை"
+msgstr "இணைப்பு வகை:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr ""
+msgstr "2 ஐயா மட்டும் (பேட்டரியைச் சேமிக்கிறது)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2 சி/3 ஐயா"
 
 #: ../plugins/cellular/Components/Sim.qml:50
 msgid "2G/3G/4G"
-msgstr ""
+msgstr "2 சி/3 சி/4 ஐயா"
 
 #: ../plugins/cellular/Components/Sim.qml:51
 msgid "2G/3G/4G/5G"
-msgstr ""
+msgstr "2 சி/3 சி/4 சி/5 ஐயா"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr ""
+msgstr "சிம் பெயரைத் திருத்தவும்"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -113,10 +112,8 @@ msgid "OK"
 msgstr "சரி"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
-#, fuzzy
-#| msgid "Cellular data"
 msgid "Cellular data:"
-msgstr "நகர்ப்பேசித் தரவுன"
+msgstr "செல்லுலார் தரவு:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
@@ -125,7 +122,7 @@ msgstr "கடத்தி & APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
-msgstr "திருத்துக"
+msgstr "தொகு"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
@@ -265,7 +262,7 @@ msgstr "கடத்தி"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "4 ஐயா அழைப்பு (வோல்ட்)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
@@ -370,10 +367,8 @@ msgstr "Cellular"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
-#, fuzzy
-#| msgid "Cellular"
 msgid "cellular"
-msgstr "Cellular"
+msgstr "செல்லுலார்"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
@@ -388,61 +383,57 @@ msgstr "அலைபேசி"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr ""
+msgstr "சி.எச்.எம்"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr ""
+msgstr "தகவல்கள்"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
-#, fuzzy
-#| msgid "Carrier"
 msgid "carrier"
-msgstr "கடத்தி"
+msgstr "சுமைப்பியை"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5 ஐயா"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "4g"
-msgstr ""
+msgstr "Hgum"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "3g"
-msgstr ""
+msgstr "Zg"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "2g"
-msgstr ""
+msgstr "2 ஐயா"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
-#, fuzzy
-#| msgid "Delete"
 msgid "lte"
-msgstr "நீக்குக"
+msgstr "எல்.டி.இ."
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "என்.ஆர்"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
 msgid "apn"
-msgstr ""
+msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:30
 msgid "roam"
-msgstr ""
+msgstr "சுற்றும்"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
