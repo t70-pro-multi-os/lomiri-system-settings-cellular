@@ -1,3 +1,10 @@
+lomiri-system-settings-cellular (1.1) unstable; urgency=medium
+
+  * Upstream-provided Debian package for lomiri-system-settings-
+    cellular. See upstream ChangeLog for recent changes.
+
+ -- UBports developers <developers@ubports.com>  Thu, 23 Jan 2025 10:08:09 +0100
+
 lomiri-system-settings-cellular (1.0+ubports2) focal; urgency=medium
 
   * Fix plugin installation path

@@ -1,0 +1,517 @@
+2025-01-23 Mike Gabriel
+
+        * Release 1.1 (HEAD -> main, tag: 1.1)
+
+2025-01-12 தமிழ்நேரம்
+
+        * Translated using Weblate (Tamil) (36772ff)
+
+2025-01-04 Mike Gabriel
+
+        * Merge branch 'personal/mariogrip/qofono-m' into 'main' (5373e20)
+
+2025-01-04 Marius Gripsgard
+
+        * Fix some missing namespace changes MeeGo.QOfono -> QOfono (a3e2287)
+
+2024-12-28 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (cfe4c51)
+
+2024-12-29 Adam Havelka
+
+        * Translated using Weblate (Czech) (e619174)
+
+2024-12-27 Hosted Weblate
+
+        * Update translation files (1d81b1a)
+
+2024-11-24 Steve
+
+        * Translated using Weblate (French) (8a1c0cf)
+
+2024-11-13 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/hide-volte-toggle' into 'main'
+          (9f03981)
+
+2024-11-13 Ratchanan Srirattanamet
+
+        * Hide VoLTE switch on unsupported devices (980f75d)
+          Fixes:
+          https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular/-/issues/4
+
+2024-10-30 Serhii Horichenko
+
+        * Translated using Weblate (Ukrainian) (c06e72d)
+
+2024-10-29 Joan CiberSheep
+
+        * Translated using Weblate (Catalan) (e91c3ea)
+
+2024-10-26 bittin1ddc447d824349b2
+
+        * Translated using Weblate (Swedish) (d6b30b0)
+
+2024-10-22 Jozef Mlich
+
+        * Translated using Weblate (Czech) (8a13711)
+
+2024-10-20 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (25805a9)
+
+2024-10-16 Eryk Michalak
+
+        * Translated using Weblate (Polish) (bf66fbb)
+
+2024-10-14 Lars Bahner
+
+        * Translated using Weblate (Norwegian Bokmål) (ef1fc7a)
+
+2024-10-13 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (b08e8e7)
+
+2024-10-12 gallegonovato
+
+        * Translated using Weblate (Spanish) (7cbe167)
+
+2024-10-12 ikozyris
+
+        * Translated using Weblate (Greek) (78df809)
+
+2024-10-12 Ettore Atalan
+
+        * Translated using Weblate (German) (15c6938)
+
+2024-10-11 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (d8f4cfd)
+
+2024-10-11 Hosted Weblate
+
+        * Update translation files (e913833)
+
+2024-10-11 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/update-pot-2024oct' into 'main'
+          (c05f55e)
+
+2024-10-09 Ratchanan Srirattanamet
+
+        * po/: update .pot file (18db77f)
+
+2024-10-10 Ettore Atalan
+
+        * Translated using Weblate (German) (32f2430)
+
+2024-10-06 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/notkit/ims-volte' into 'main' (c871cfd)
+
+2024-10-05 TheKit
+
+        * debian/rules: build with libdeviceinfo support enabled (2d0c909)
+
+2024-09-15 TheKit
+
+        * Implement a VoLTE Switch in Cellular Settings (97c8dc6)
+
+2024-09-21 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (6bc802c)
+
+2024-09-22 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (470aaf4)
+
+2024-09-21 gallegonovato
+
+        * Translated using Weblate (Spanish) (3d6266b)
+
+2024-09-20 Jozef Mlich
+
+        * Translated using Weblate (Czech) (aca864d)
+
+2024-09-20 Hosted Weblate
+
+        * Update translation files (b71bfe4)
+
+2024-09-20 Mike Gabriel
+
+        * Merge branch 'personal/peat-psuwit/fix-translations' into 'main'
+          (c2cdc71)
+
+2024-01-24 Ratchanan Srirattanamet
+
+        * po: update .pot (edfad33)
+        * po: fix missing translations of files inside subdirectory (17d9d26)
+        * po: fix the ability to translate .settings file (53038b0)
+
+2024-08-11 umesaburo sagawa
+
+        * Translated using Weblate (Japanese) (7ce81ff)
+
+2024-07-22 Jiri Grönroos
+
+        * Translated using Weblate (Finnish) (09173d2)
+
+2024-07-03 Ricky From Hong Kong
+
+        * Translated using Weblate (Chinese (Traditional, Hong Kong))
+          (c11ac27)
+
+2024-06-30 Mike Gabriel
+
+        * Merge branch 'personal/lduboeuf/remove_meego' into 'main' (39daaf2)
+
+2024-05-31 Lionel Duboeuf
+
+        * Follow namespace change in libqofono >= 0.117 (86cee7a)
+
+2024-06-12 Xuan Yun
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (67cfcec)
+        * Translated using Weblate (Chinese (Min Nan) (nan)) (9159c56)
+
+2024-06-01 Ali Beyaz
+
+        * Translated using Weblate (Turkish) (464812b)
+
+2024-04-12 复予
+
+        * Translated using Weblate (Chinese (Simplified)) (da105d7)
+
+2024-04-16 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/mariogrip/focal_-_5g' into 'main' (52d7a63)
+
+2024-04-13 Marius Gripsgard
+
+        * Add 5g/nr support (6fde4c2)
+
+2024-03-24 Steve
+
+        * Translated using Weblate (French) (d6c771a)
+
+2024-03-06 Giannis Vassilopoulos
+
+        * Translated using Weblate (Greek) (21fb49c)
+
+2024-03-02 Ermete D'Oro
+
+        * Translated using Weblate (Italian) (58a4b75)
+
+2024-02-14 ancalina
+
+        * Translated using Weblate (Korean) (f55f6e5)
+
+2024-02-13 ancalina
+
+        * Translated using Weblate (Korean) (7daff1e)
+
+2023-12-27 Weblate
+
+        * Added translation using Weblate (Chinese (Simplified)
+          (zh_LATN@pinyin)) (7f6ecb5)
+        * Added translation using Weblate (Tamil (Sri Lanka)) (0b4d2ca)
+        * Added translation using Weblate (German (Walser)) (54df45a)
+        * Added translation using Weblate (Meadow Mari) (a35ea84)
+        * Added translation using Weblate (Crimean Tatar) (084c4a1)
+        * Added translation using Weblate (Chuvash) (7c60912)
+        * Added translation using Weblate (Silesian) (0efb30d)
+        * Added translation using Weblate (Latin) (75d3ddc)
+        * Added translation using Weblate (Venetian) (697fb4f)
+        * Added translation using Weblate (Ossetian) (72b0bf0)
+        * Added translation using Weblate (Sami (Northern)) (60387ea)
+        * Added translation using Weblate (Greenlandic) (fbaa3a7)
+        * Added translation using Weblate (Assamese) (05bec28)
+        * Added translation using Weblate (Haitian) (6ed97de)
+        * Added translation using Weblate (Cornish) (2e56346)
+        * Added translation using Weblate (Frisian) (54b8e25)
+        * Added translation using Weblate (Kashubian) (cc7f92d)
+        * Added translation using Weblate (Aragonese) (72e2ca7)
+        * Added translation using Weblate (Tibetan) (4411238)
+        * Added translation using Weblate (Filipino) (7de846e)
+        * Added translation using Weblate (Tigrinya) (33a386c)
+        * Added translation using Weblate (Tatar) (2fdca63)
+
+2023-12-26 Weblate
+
+        * Added translation using Weblate (Italian (it_CARES)) (2106bc4)
+
+2023-11-10 gallegonovato
+
+        * Translated using Weblate (Spanish) (02a0cc8)
+
+2023-10-17 Weblate
+
+        * Added translation using Weblate (Manx) (c0bf7a6)
+        * Added translation using Weblate (Corsican) (4410b54)
+        * Added translation using Weblate (Chechen) (8755929)
+        * Added translation using Weblate (Wolof) (3d13c28)
+        * Added translation using Weblate (Uzbek) (8fdf976)
+        * Added translation using Weblate (Kyrgyz) (b96a603)
+        * Added translation using Weblate (Kurdish) (8308cab)
+        * Added translation using Weblate (Kannada) (61a2655)
+        * Added translation using Weblate (Kazakh) (8fcc4d5)
+        * Added translation using Weblate (Faroese) (2b3c959)
+        * Added translation using Weblate (Nepali) (3293f9c)
+        * Added translation using Weblate (Norwegian Nynorsk) (dfbef62)
+        * Added translation using Weblate (Swahili) (0dec5d1)
+        * Added translation using Weblate (Odia) (1b06efe)
+        * Added translation using Weblate (Bengali) (1e41672)
+        * Added translation using Weblate (Estonian) (503d143)
+
+2023-10-11 phlostically
+
+        * Translated using Weblate (Esperanto) (a17453b)
+
+2023-06-30 Rudra Harsh V.Singh
+
+        * Translated using Weblate (Sanskrit) (15e3b1f)
+
+2023-04-12 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (1b2c22c)
+
+2023-04-11 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (b5ef92d)
+        * Translated using Weblate (Georgian) (0f74f21)
+
+2023-04-06 Marius Gripsgard
+
+        * Merge branch 'personal/peat-psuwit/1-fix-add-apn' into 'main'
+          (5fffa35)
+
+2023-03-31 Ratchanan Srirattanamet
+
+        * Fix saving a newly-created context (eae0d34)
+          Fixes:
+          https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular/-/issues/1
+
+2023-03-31 Sylke Vicious
+
+        * Translated using Weblate (Italian) (ccdeeea)
+
+2023-03-30 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/peat-psuwit/fix-reset-contexts' into 'main'
+          (b6520b5)
+
+2023-03-29 Ratchanan Srirattanamet
+
+        * Fix APN settings reset on a couple of fronts (c83c24a)
+
+2023-03-30 Sylke Vicious
+
+        * Translated using Weblate (Italian) (145ffc1)
+
+2023-03-27 Jozef Mlich
+
+        * Translated using Weblate (Czech) (a08a8b1)
+
+2023-03-01 Allan Nordhøy
+
+        * Translated using Weblate (Norwegian Bokmål) (2a8bcbe)
+
+2023-02-28 Luna Jernberg
+
+        * Translated using Weblate (Swedish) (bad62e2)
+
+2023-02-26 Luna Jernberg
+
+        * Translated using Weblate (Swedish) (2239880)
+
+2023-02-22 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (2f87a07)
+
+2023-02-20 Sergii Horichenko
+
+        * Translated using Weblate (Russian) (2d6f40a)
+
+2023-02-16 phlostically
+
+        * Translated using Weblate (Esperanto) (c008e47)
+
+2023-02-11 Sergii Horichenko
+
+        * Translated using Weblate (Ukrainian) (b2f1ad9)
+
+2023-02-06 Sergii Horichenko
+
+        * Translated using Weblate (Ukrainian) (b8d214b)
+
+2023-02-05 gnu-ewm
+
+        * Translated using Weblate (Polish) (a6d13f7)
+
+2023-01-30 Sergii Horichenko
+
+        * Translated using Weblate (Ukrainian) (50b2726)
+        * Translated using Weblate (Russian) (8768ec4)
+
+2023-01-24 gnu-ewm
+
+        * Translated using Weblate (Polish) (5fccc4e)
+
+2023-01-18 Sergii Horichenko
+
+        * Translated using Weblate (Russian) (6a0208e)
+
+2023-01-17 Daniel Frost
+
+        * Translated using Weblate (German) (294c8b5)
+
+2023-01-15 Sergii Horichenko
+
+        * Translated using Weblate (Ukrainian) (d69dfb2)
+
+2023-01-11 Dan
+
+        * Translated using Weblate (Ukrainian) (033857e)
+
+2023-01-04 Muhammad
+
+        * Translated using Weblate (Urdu) (af33974)
+
+2023-01-05 Mike Gabriel
+
+        * Revert "Deleted translation using Weblate (Chinese (Traditional,
+          Hong Kong))" (a7372ca)
+        * Revert "Added translation using Weblate (Chinese (Traditional, Hong
+          Kong))" (7912d7e)
+
+2023-01-04 Anonymous
+
+        * Translated using Weblate (Chinese (Min Nan)) (b0fa69d)
+        * Translated using Weblate (Kurdish (Southern)) (75568be)
+        * Translated using Weblate (French (Switzerland)) (6c1182b)
+        * Translated using Weblate (Kurdish (Northern)) (5f30a19)
+        * Translated using Weblate (Bemba) (7f6964b)
+        * Translated using Weblate (Oromo) (bf746eb)
+        * Translated using Weblate (Dhivehi) (9a84466)
+        * Translated using Weblate (Nyanja) (9134045)
+        * Translated using Weblate (Lojban) (68d6df3)
+        * Translated using Weblate (Macedonian) (fcc3028)
+        * Translated using Weblate (Maori) (f07d05c)
+        * Translated using Weblate (Friulian) (d12a7fb)
+        * Translated using Weblate (Pashto) (807e000)
+        * Translated using Weblate (Tajik) (bf7dc93)
+        * Translated using Weblate (Turkmen) (3ea9193)
+        * Translated using Weblate (Lingala) (edc83d3)
+        * Translated using Weblate (Luxembourgish) (9f29b83)
+        * Translated using Weblate (Urdu) (bd2d0dd)
+
+2023-01-04 Muhammad
+
+        * Translated using Weblate (Urdu) (e6ebd47)
+
+2023-01-04 Anonymous
+
+        * Translated using Weblate (Ido) (64213f7)
+        * Translated using Weblate (Tetum) (38e5172)
+        * Translated using Weblate (Scots) (604e480)
+        * Translated using Weblate (Franco-Provençal) (3da2a24)
+        * Translated using Weblate (Sindhi) (724c205)
+        * Translated using Weblate (Pampanga) (cb67eab)
+        * Translated using Weblate (Kabyle) (e15e8c8)
+        * Translated using Weblate (Malagasy) (bb4c74e)
+        * Translated using Weblate (Telugu) (52dfd21)
+        * Translated using Weblate (Shan) (0d5c049)
+        * Translated using Weblate (Sanskrit) (d9ae8bc)
+        * Translated using Weblate (Burmese) (dd5d608)
+        * Translated using Weblate (Marathi) (2f7585a)
+        * Translated using Weblate (Malayalam) (5d2f7b8)
+        * Translated using Weblate (Lao) (1597d5e)
+        * Translated using Weblate (English (United States)) (5f99105)
+        * Translated using Weblate (Kurdish (Central)) (f7be457)
+        * Translated using Weblate (Valencian) (f8ecc1a)
+        * Translated using Weblate (Bulgarian) (98b8601)
+        * Translated using Weblate (Asturian) (933802a)
+
+2023-01-04 Weblate
+
+        * Added translation using Weblate (Chinese (Traditional, Hong Kong))
+          (c81dbe5)
+
+2023-01-04 Mike Gabriel
+
+        * Deleted translation using Weblate (Chinese (Traditional, Hong
+          Kong)) (3d049c0)
+
+2023-01-04 Weblate
+
+        * Added translation using Weblate (Chinese (Min Nan)) (0a718bd)
+        * Added translation using Weblate (Kurdish (Southern)) (82403bb)
+        * Added translation using Weblate (French (Switzerland)) (93d3844)
+        * Added translation using Weblate (Kurdish (Northern)) (8ac2fa2)
+        * Added translation using Weblate (Bemba) (5ce5ecd)
+        * Added translation using Weblate (Oromo) (4cf18c0)
+        * Added translation using Weblate (Dhivehi) (1d668ac)
+        * Added translation using Weblate (Nyanja) (3f88e15)
+        * Added translation using Weblate (English (Canada)) (c60f5a3)
+        * Added translation using Weblate (Lojban) (fd2398b)
+        * Added translation using Weblate (Georgian) (9900096)
+        * Added translation using Weblate (Macedonian) (004223b)
+        * Added translation using Weblate (Maori) (0b863cc)
+        * Added translation using Weblate (Friulian) (31c21b5)
+        * Added translation using Weblate (Pashto) (4734265)
+        * Added translation using Weblate (Tajik) (a1e55d7)
+        * Added translation using Weblate (Turkmen) (c37c8e6)
+        * Added translation using Weblate (Lingala) (f49d2a5)
+        * Added translation using Weblate (Luxembourgish) (21d1b58)
+
+2023-01-03 Muhammad
+
+        * Translated using Weblate (Urdu) (88e8b44)
+
+2023-01-03 Weblate
+
+        * Added translation using Weblate (Urdu) (934670c)
+        * Added translation using Weblate (Ido) (0473dc8)
+        * Added translation using Weblate (Tetum) (a0929d4)
+        * Added translation using Weblate (Scots) (296beba)
+        * Added translation using Weblate (Franco-Provençal) (a4847d4)
+        * Added translation using Weblate (Sindhi) (f558de5)
+        * Added translation using Weblate (Pampanga) (6e39eb2)
+        * Added translation using Weblate (Kabyle) (6132f83)
+        * Added translation using Weblate (Malagasy) (5d06db9)
+
+2023-01-03 Hosted Weblate
+
+        * Update translation files (2920c76)
+
+2022-09-14 Ratchanan Srirattanamet
+
+        * Merge branch 'personal/peat-psuwit/fix-imports' into 'main'
+          (1dbe4bc)
+        * LabelTextField: rename {Ubuntu => Lomiri}.Keyboard (dfc7ecd)
+        * Fix incorrect import in Components/ (a8728fa)
+
+2022-01-20 Guido Berhoerster
+
+        * Merge branch 'fix-installation-directory' into 'main' (d7abf95)
+        * Fix plugin installation path (issue
+          ubports/core/lomiri-system-settings-phone#1) (5922e9d)
+
+2022-01-17 Ratchanan Srirattanamet
+
+        * Merge branch 'main' into 'main' (c19ba28)
+
+2022-01-06 Guido Berhoerster
+
+        * Fix incorrectly named translation files (960304b)
+        * Use the plugin-specific translation domain (26896fe)
+
+2021-12-30 Guido Berhoerster
+
+        * Trim translations (df2d8d6)
+
+2021-12-29 Guido Berhoerster
+
+        * Initial revision (f06c159)
