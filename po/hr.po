@@ -8,66 +8,68 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2014-08-26 14:40+0000\n"
-"Last-Translator: Ante Karamatić <ante.karamatic@canonical.com>\n"
-"Language-Team: Croatian <hr@li.org>\n"
+"PO-Revision-Date: 2025-02-04 07:51+0000\n"
+"Last-Translator: Milo Ivir <mail@milotype.de>\n"
+"Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/hr/>\n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.10-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
-"X-Generator: Launchpad (build 17628)\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
-#, fuzzy
 msgid "Cellular data"
-msgstr "Mobilno"
+msgstr "Mobilni podaci"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
 msgid "No SIM detected"
-msgstr ""
+msgstr "SIM kartica nije pronađena"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
 msgid "Insert a SIM, then restart the device."
-msgstr ""
+msgstr "Umetnite SIM karticu i zatim ponovo pokrenite uređaj."
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
 msgid "Data roaming"
-msgstr ""
+msgstr "Roaming podataka"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr ""
+msgstr "Pitaj me svaki put"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr ""
+msgstr "Za izlazne pozive koristi:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
 msgstr ""
+"Možete promijeniti SIM karticu za pojedinačne pozive ili za kontakte u "
+"adresaru."
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
-msgstr ""
+msgstr "Za poruke koristi:"
 
 #. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr ""
+msgstr "Dalje"
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
 msgid "Data usage statistics"
-msgstr ""
+msgstr "Statistika korištenja podataka"
 
 #: ../plugins/cellular/Components/MultiSim.qml:61
 msgid "Carriers"
@@ -75,29 +77,28 @@ msgstr "Operateri"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
-#, fuzzy
 msgid "Connection type:"
-msgstr "Povezano"
+msgstr "Vrta veze:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr ""
+msgstr "Samo 2G (štedi bateriju)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
 msgid "2G/3G/4G"
-msgstr ""
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
 msgid "2G/3G/4G/5G"
-msgstr ""
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr ""
+msgstr "Uredi ime SIM kartice"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -112,55 +113,53 @@ msgid "OK"
 msgstr "U redu"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
-#, fuzzy
 msgid "Cellular data:"
-msgstr "Mobilno"
+msgstr "Mobilni podaci:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
-#, fuzzy
 msgid "Carrier & APN"
-msgstr "Operateri"
+msgstr "Operater i APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
-msgstr ""
+msgstr "Uredi"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
-msgstr ""
+msgstr "Novo ime točke pristupa"
 
 #: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
-msgstr ""
+msgstr "Koristi se za:"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:122
 msgid "Internet and MMS"
-msgstr ""
+msgstr "Internet i MMS"
 
 #: ../plugins/cellular/PageApnEditor.qml:138
 #: ../plugins/cellular/PageChooseApn.qml:124
 msgid "Internet"
-msgstr ""
+msgstr "Internet"
 
 #: ../plugins/cellular/PageApnEditor.qml:139
 #: ../plugins/cellular/PageChooseApn.qml:128
 msgid "MMS"
-msgstr ""
+msgstr "MMS"
 
 #: ../plugins/cellular/PageApnEditor.qml:140
 #: ../plugins/cellular/PageChooseApn.qml:126
 msgid "LTE"
-msgstr ""
+msgstr "LTE"
 
 #: ../plugins/cellular/PageApnEditor.qml:158
 msgid "Name"
-msgstr "Naziv"
+msgstr "Ime"
 
 #: ../plugins/cellular/PageApnEditor.qml:167
 msgid "Enter a name describing the APN"
-msgstr ""
+msgstr "Upiši ime koje opisuje točku pristupa (APN)"
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
@@ -169,58 +168,55 @@ msgstr ""
 #: ../plugins/cellular/PageCarriersAndApns.qml:74
 #: ../plugins/cellular/PageChooseApn.qml:43
 msgid "APN"
-msgstr ""
+msgstr "APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
-msgstr ""
+msgstr "Upiši ime točke pristupa (APN)"
 
 #: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
-msgstr ""
+msgstr "MMSC"
 
 #: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
-msgstr ""
+msgstr "Upiši centar za poruke"
 
 #: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
-msgstr ""
+msgstr "Proxy"
 
 #: ../plugins/cellular/PageApnEditor.qml:245
 msgid "Enter message proxy"
-msgstr ""
+msgstr "Upiši proxy za poruke"
 
 #: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
-msgstr ""
+msgstr "Proxy port"
 
 #: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
-msgstr ""
+msgstr "Upiši proxy port za poruke"
 
 #: ../plugins/cellular/PageApnEditor.qml:319
-#, fuzzy
 msgid "User name"
-msgstr "Naziv mreže"
+msgstr "Korisničko ime"
 
 #: ../plugins/cellular/PageApnEditor.qml:329
 msgid "Enter username"
-msgstr ""
+msgstr "Upiši korisničko ime"
 
 #: ../plugins/cellular/PageApnEditor.qml:342
 msgid "Password"
 msgstr "Lozinka"
 
 #: ../plugins/cellular/PageApnEditor.qml:354
-#, fuzzy
 msgid "Enter password"
-msgstr "Prikaži lozinku"
+msgstr "Upiši lozinku"
 
 #: ../plugins/cellular/PageApnEditor.qml:368
-#, fuzzy
 msgid "Authentication"
-msgstr "Automatsko ispravljanje"
+msgstr "Autentifikacija"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
@@ -230,33 +226,31 @@ msgstr "Ništa"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
-msgstr ""
+msgstr "PAP ili CHAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:374
-#, fuzzy
 msgid "PAP only"
-msgstr "Samo telefon"
+msgstr "Samo PAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:375
-#, fuzzy
 msgid "CHAP only"
-msgstr "Samo telefon"
+msgstr "Samo CHAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:386
 msgid "Protocol"
-msgstr ""
+msgstr "Protokol"
 
 #: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv4"
-msgstr ""
+msgstr "IPv4"
 
 #: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv6"
-msgstr ""
+msgstr "IPv6"
 
 #: ../plugins/cellular/PageApnEditor.qml:392
 msgid "IPv4v6"
-msgstr ""
+msgstr "IPv4v6"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:48
 #: ../plugins/cellular/PageCarrierAndApn.qml:57
@@ -264,46 +258,44 @@ msgstr ""
 #: ../plugins/cellular/PageChooseCarrier.qml:33
 #: ../plugins/cellular/PageChooseCarrier.qml:130
 msgid "Carrier"
-msgstr ""
+msgstr "Operater"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "4G poziv (VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
-#, fuzzy
 msgid "Carriers & APNs"
-msgstr "Operateri"
+msgstr "Operateri i APN-ovi"
 
 #: ../plugins/cellular/PageChooseApn.qml:100
 msgid "MMS APN"
-msgstr ""
+msgstr "MMS APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:106
 msgid "Internet APN"
-msgstr ""
+msgstr "Internet APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:112
 msgid "LTE APN"
-msgstr ""
+msgstr "LTE APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:171
-#, fuzzy
 msgid "Reset All APN Settings…"
-msgstr "Ponovo postavi sve postavke sustava"
+msgstr "Resetiraj sve APN postavke …"
 
 #: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
-msgstr ""
+msgstr "Resetiraj APN postavke"
 
 #: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
-msgstr ""
+msgstr "Stvarno želite resetirati APN postavke?"
 
 #: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
-msgstr ""
+msgstr "Resetiraj"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
@@ -313,7 +305,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:238
 #, qt-format
 msgid "Prefer %1"
-msgstr ""
+msgstr "Preferiraj %1"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
@@ -321,7 +313,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:211
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr ""
+msgstr "Odabrali ste %1 kao preferirani MMS APN. "
 
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
@@ -334,37 +326,36 @@ msgstr "Odspoji"
 #: ../plugins/cellular/PageChooseApn.qml:242
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr ""
+msgstr "Odabrali ste %1 kao preferirani internet APN. "
 
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
-#, fuzzy
 msgid "Disable"
-msgstr "Tablet"
+msgstr "Deaktiviraj"
 
 #: ../plugins/cellular/PageChooseApn.qml:269
-#, fuzzy, qt-format
+#, qt-format
 msgid "Disconnect %1"
-msgstr "Odspoji"
+msgstr "Odspoji %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
-msgstr ""
+msgstr "Deaktiviraj %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:275
-#, fuzzy, qt-format
+#, qt-format
 msgid "This disconnects %1."
-msgstr "Odspoji"
+msgstr "Ovo odspaja %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
-msgstr ""
+msgstr "Ovo deaktivira %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr ""
+msgstr "Obriši"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
@@ -373,83 +364,79 @@ msgstr "Automatski"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr "Mobilno"
+msgstr "Mobilna mreža"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
-#, fuzzy
-#| msgid "Cellular"
 msgid "cellular"
-msgstr "Mobilno"
+msgstr "mobilna mreža"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
 msgid "network"
-msgstr ""
+msgstr "mreža"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
 msgid "mobile"
-msgstr ""
+msgstr "mobitel"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr ""
+msgstr "gsm"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr ""
+msgstr "podaci"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
-#, fuzzy
-#| msgid "Carriers"
 msgid "carrier"
-msgstr "Operateri"
+msgstr "operater"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "4g"
-msgstr ""
+msgstr "4g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "3g"
-msgstr ""
+msgstr "3g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "2g"
-msgstr ""
+msgstr "2g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
 msgid "lte"
-msgstr ""
+msgstr "lte"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
 msgid "apn"
-msgstr ""
+msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:30
 msgid "roam"
-msgstr ""
+msgstr "roam"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "sim"
-msgstr ""
+msgstr "sim"
