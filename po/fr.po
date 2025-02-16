@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2024-12-01 21:00+0000\n"
+"PO-Revision-Date: 2025-02-16 15:18+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
-"Language-Team: French <https://hosted.weblate.org/projects/lomiri/lomiri-"
-"system-settings-cellular/fr/>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 5.10\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -109,7 +109,7 @@ msgstr "Annuler"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
-msgstr "Valider"
+msgstr "OK"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
