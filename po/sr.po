@@ -8,17 +8,18 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2015-04-13 13:14+0000\n"
-"Last-Translator: Данило Шеган <Unknown>\n"
-"Language-Team: Serbian <sr@li.org>\n"
+"PO-Revision-Date: 2025-03-12 01:50+0000\n"
+"Last-Translator: Niko <nikomoto1@gmail.com>\n"
+"Language-Team: Serbian <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/sr/>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.10.3-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
-"X-Generator: Launchpad (build 17628)\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
 #, fuzzy
@@ -64,7 +65,7 @@ msgstr "За поруке, користи:"
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr ""
+msgstr "Dalje"
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
@@ -111,7 +112,7 @@ msgstr "Уредити назив СИМ картице"
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "Откажи"
+msgstr "Otkaži"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
@@ -129,7 +130,7 @@ msgstr "Оператер"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
-msgstr ""
+msgstr "Uredi"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
@@ -369,7 +370,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr ""
+msgstr "Obriši"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
