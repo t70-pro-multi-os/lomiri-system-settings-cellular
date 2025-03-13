@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-03-12 01:50+0000\n"
+"PO-Revision-Date: 2025-03-13 04:16+0000\n"
 "Last-Translator: Niko <nikomoto1@gmail.com>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/sr/>\n"
@@ -370,7 +370,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "Obriši"
+msgstr "Izbriši"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
