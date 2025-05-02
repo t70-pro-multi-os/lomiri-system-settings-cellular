@@ -1,3 +1,10 @@
+lomiri-system-settings-cellular (1.2) unstable; urgency=medium
+
+  * Upstream-provided Debian package for lomiri-system-settings-
+    cellular. See upstream ChangeLog for recent changes.
+
+ -- UBports developers <developers@ubports.com>  Fri, 02 May 2025 14:26:22 +0200
+
 lomiri-system-settings-cellular (1.1) unstable; urgency=medium
 
   * Upstream-provided Debian package for lomiri-system-settings-
