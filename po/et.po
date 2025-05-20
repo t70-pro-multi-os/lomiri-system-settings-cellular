@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-05-10 18:00+0000\n"
+"PO-Revision-Date: 2025-05-20 20:13+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/et/>\n"
@@ -316,7 +316,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
 msgid "Disconnect"
-msgstr ""
+msgstr "Katkesta ühendus"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
