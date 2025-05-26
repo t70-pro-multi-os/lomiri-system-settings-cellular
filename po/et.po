@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-05-20 20:13+0000\n"
+"PO-Revision-Date: 2025-05-27 05:13+0000\n"
 "Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/et/>\n"
@@ -220,7 +220,7 @@ msgstr ""
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
 #: ../plugins/cellular/PageCarriersAndApns.qml:62
 msgid "None"
-msgstr ""
+msgstr "Puudub"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
