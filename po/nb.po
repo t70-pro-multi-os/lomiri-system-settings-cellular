@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-05-19 10:38+0000\n"
+"PO-Revision-Date: 2025-05-31 03:15+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/nb_NO/>\n"
@@ -44,7 +44,7 @@ msgstr "Spør meg hver gang"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr "Bruk følgende kort til å ringe:"
+msgstr "For utgående anrop bruk:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
@@ -84,13 +84,11 @@ msgstr "Kun 2G (sparer batteri)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
-msgstr "2G/3G/4G (raskere)"
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
 msgid "2G/3G/4G/5G"
@@ -263,7 +261,7 @@ msgstr "Tilbyder"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "4G-anrop (VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
@@ -399,7 +397,7 @@ msgstr "operatør"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -424,7 +422,7 @@ msgstr "lte"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
