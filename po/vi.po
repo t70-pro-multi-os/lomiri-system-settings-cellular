@@ -8,98 +8,96 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2020-06-16 19:14+0000\n"
-"Last-Translator: Phu1237 <phuvip867@gmail.com>\n"
-"Language-Team: Vietnamese <https://translate.ubports.com/projects/ubports/"
-"system-settings/vi/>\n"
+"PO-Revision-Date: 2025-06-25 16:20+0000\n"
+"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/vi/>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
-#, fuzzy
-#| msgid "Cellular"
 msgid "Cellular data"
 msgstr "Dữ liệu di động"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
 msgid "No SIM detected"
-msgstr ""
+msgstr "Không có SIM được phát hiện"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
 msgid "Insert a SIM, then restart the device."
-msgstr ""
+msgstr "Lắp SIM vào, và khởi động lại thiết bị."
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
 msgid "Data roaming"
-msgstr ""
+msgstr "Chuyển vùng dữ liệu"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr ""
+msgstr "Hỏi tôi mỗi lần"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr ""
+msgstr "Đối với cuộc gọi đi, hãy sử dụng:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
 msgstr ""
+"Bạn có thể thay đổi SIM cho từng cuộc gọi hoặc cho từng số liên lạc trong sổ "
+"địa chỉ."
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
-msgstr ""
+msgstr "Đối với tin nhắn, hãy sử dụng:"
 
 #. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr ""
+msgstr "Tiếp theo"
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
 msgid "Data usage statistics"
-msgstr ""
+msgstr "Thống kê sử dụng dữ liệu"
 
 #: ../plugins/cellular/Components/MultiSim.qml:61
-#, fuzzy
-#| msgid "Carrier"
 msgid "Carriers"
-msgstr "Nhà cung cấp"
+msgstr "Nhà cung cấp viễn thông"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
 msgid "Connection type:"
-msgstr ""
+msgstr "Loại kết nối:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr ""
+msgstr "Chỉ 2G (tiết kiệm pin)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
 msgid "2G/3G/4G"
-msgstr ""
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
 msgid "2G/3G/4G/5G"
-msgstr ""
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr ""
+msgstr "Chỉnh sửa tên SIM"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -107,17 +105,15 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "Huỷ bỏ"
+msgstr "Hủy bỏ"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
-msgstr "Chấp nhận"
+msgstr "Ô kê"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
-#, fuzzy
-#| msgid "Cellular"
 msgid "Cellular data:"
-msgstr "Dữ liệu di động"
+msgstr "Dữ liệu di động:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
@@ -266,7 +262,7 @@ msgstr "Nhà cung cấp"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "Cuộc gọi 4G (VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
@@ -278,7 +274,7 @@ msgstr "MMS APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:106
 msgid "Internet APN"
-msgstr "Internet APN"
+msgstr "Mạng APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:112
 msgid "LTE APN"
@@ -347,9 +343,9 @@ msgid "Disable %1"
 msgstr "Vô hiệu hoá %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:275
-#, fuzzy, qt-format
+#, qt-format
 msgid "This disconnects %1."
-msgstr "Nó ngắt kết nối %1."
+msgstr "Điều này sẽ ngắt kết nối %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
@@ -371,81 +367,75 @@ msgstr "Dữ liệu di động"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
-#, fuzzy
-#| msgid "Cellular"
 msgid "cellular"
-msgstr "Dữ liệu di động"
+msgstr "di động"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
 msgid "network"
-msgstr ""
+msgstr "mạng"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
 msgid "mobile"
-msgstr ""
+msgstr "điện thoại"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr ""
+msgstr "gsm"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr ""
+msgstr "dữ liệu"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
-#, fuzzy
-#| msgid "Carrier"
 msgid "carrier"
-msgstr "Nhà cung cấp"
+msgstr "nhà cung cấp viễn thông"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "4g"
-msgstr ""
+msgstr "4g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "3g"
-msgstr ""
+msgstr "3g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "2g"
-msgstr ""
+msgstr "2g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
-#, fuzzy
-#| msgid "Delete"
 msgid "lte"
-msgstr "Xóa bỏ"
+msgstr "lte"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
 msgid "apn"
-msgstr ""
+msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:30
 msgid "roam"
-msgstr ""
+msgstr "chuyển vùng"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "sim"
-msgstr ""
+msgstr "sim"
