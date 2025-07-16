@@ -63,7 +63,7 @@ msgstr "Đối với tin nhắn, hãy sử dụng:"
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr "Tiếp theo"
+msgstr "Tiếp"
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
@@ -354,7 +354,7 @@ msgstr "Nó vô hiệu hoá %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "Xóa"
+msgstr "Xóa bỏ"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
