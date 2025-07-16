@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-07-06 03:56+0000\n"
+"PO-Revision-Date: 2025-07-17 00:37+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/vi/>\n"
@@ -354,7 +354,7 @@ msgstr "Nó vô hiệu hoá %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "Xóa bỏ"
+msgstr "Xóa"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
