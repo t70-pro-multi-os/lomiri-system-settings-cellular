@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
 "PO-Revision-Date: 2025-08-14 02:02+0000\n"
-"Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
+"Last-Translator: \"Bảo Nam (Namm)\" <namb20994@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/vi/>\n"
 "Language: vi\n"
@@ -105,7 +105,7 @@ msgstr "Chỉnh sửa tên SIM"
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Huỷ bỏ"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
@@ -330,7 +330,7 @@ msgstr "Bạn đã chọn %1 là Internet APN ưu tiên. "
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
 msgid "Disable"
-msgstr "Vô hiệu hoá"
+msgstr "Vô hiệu hóa"
 
 #: ../plugins/cellular/PageChooseApn.qml:269
 #, qt-format
