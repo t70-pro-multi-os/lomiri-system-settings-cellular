@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-07-26 21:08+0000\n"
+"PO-Revision-Date: 2025-08-23 22:02+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13-dev\n"
+"X-Generator: Weblate 5.13\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
 msgid "Cellular data"
@@ -214,7 +214,7 @@ msgstr "Sisesta salasõna"
 
 #: ../plugins/cellular/PageApnEditor.qml:368
 msgid "Authentication"
-msgstr ""
+msgstr "Autentimine"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
@@ -289,11 +289,11 @@ msgstr "Lähtesta APN-i seadistused"
 
 #: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
-msgstr ""
+msgstr "Kas oled kindel, et soovid APN-i seadistused lähtestada?"
 
 #: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
-msgstr ""
+msgstr "Lähtesta suum"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
@@ -303,7 +303,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:238
 #, qt-format
 msgid "Prefer %1"
-msgstr ""
+msgstr "Eelista: %1"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
@@ -334,22 +334,22 @@ msgstr "Eemalda kasutuselt"
 #: ../plugins/cellular/PageChooseApn.qml:269
 #, qt-format
 msgid "Disconnect %1"
-msgstr ""
+msgstr "Katkesta ühendus: %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
-msgstr ""
+msgstr "Eemalda kasutuselt: %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:275
 #, qt-format
 msgid "This disconnects %1."
-msgstr ""
+msgstr "Järgnevaga katkestatakse %1 ühendus."
 
 #: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
-msgstr ""
+msgstr "Järgnevaga eemaldatakse %1 kasutuselt."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
@@ -357,84 +357,84 @@ msgstr "Kustuta"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
-msgstr ""
+msgstr "Automaatselt"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr ""
+msgstr "Mobiiltelefonivõrk"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
 msgid "cellular"
-msgstr ""
+msgstr "mobiiltelefonivõrk"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
 msgid "network"
-msgstr ""
+msgstr "võrk"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
 msgid "mobile"
-msgstr ""
+msgstr "mobiiltelefonivõrk"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr ""
+msgstr "gsm"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr ""
+msgstr "data"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
 msgid "carrier"
-msgstr ""
+msgstr "carrier"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "4g"
-msgstr ""
+msgstr "4g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "3g"
-msgstr ""
+msgstr "3g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "2g"
-msgstr ""
+msgstr "2g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
 msgid "lte"
-msgstr ""
+msgstr "lte"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
 msgid "apn"
-msgstr ""
+msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:30
 msgid "roam"
-msgstr ""
+msgstr "rändlus"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "sim"
-msgstr ""
+msgstr "sim"
