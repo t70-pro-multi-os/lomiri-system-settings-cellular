@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-08-23 22:02+0000\n"
+"PO-Revision-Date: 2025-09-11 22:01+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
 msgid "Cellular data"
@@ -170,31 +170,31 @@ msgstr "APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
-msgstr ""
+msgstr "Sisesta pääsupunkti nimi"
 
 #: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
-msgstr ""
+msgstr "MMSC"
 
 #: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
-msgstr ""
+msgstr "Sisesta sõnumikeskuse number"
 
 #: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
-msgstr ""
+msgstr "Proksiserver"
 
 #: ../plugins/cellular/PageApnEditor.qml:245
 msgid "Enter message proxy"
-msgstr ""
+msgstr "Sisesta sõnumiproksi aadress"
 
 #: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
-msgstr ""
+msgstr "Proksi port"
 
 #: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
-msgstr ""
+msgstr "Sisesta sõnumiproksi port"
 
 #: ../plugins/cellular/PageApnEditor.qml:319
 msgid "User name"
@@ -311,7 +311,7 @@ msgstr "Eelista: %1"
 #: ../plugins/cellular/PageChooseApn.qml:211
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr ""
+msgstr "Sinu valik multimeediasõnumite pääsupunktiks on nüüd: %1 "
 
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
@@ -324,7 +324,7 @@ msgstr "Katkesta ühendus"
 #: ../plugins/cellular/PageChooseApn.qml:242
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr ""
+msgstr "Sinu valik interneti pääsupunktiks on nüüd: %1 "
 
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
