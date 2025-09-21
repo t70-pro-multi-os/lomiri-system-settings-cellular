@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-03-04 01:16+0000\n"
-"Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
+"PO-Revision-Date: 2025-09-21 16:02+0000\n"
+"Last-Translator: Libre Fox <libre_fox@ilyamikcoder.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/uk/>\n"
 "Language: uk\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.10.3-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -47,7 +47,7 @@ msgstr "Завжди питати"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr "Для вихідних дзвінків:"
+msgstr "Вихідні виклики:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
@@ -83,7 +83,7 @@ msgstr "Тип з'єднання:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr "лише 2G (економити енергію)"
+msgstr "Лише 2G (економити енергію)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
@@ -99,7 +99,7 @@ msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr "Змінити назву SIM"
+msgstr "Змінити назву SIM-карти"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -111,7 +111,7 @@ msgstr "Скасувати"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
-msgstr "Добре"
+msgstr "ОК"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
