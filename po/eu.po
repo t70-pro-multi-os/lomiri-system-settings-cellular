@@ -8,32 +8,29 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2019-07-07 21:48+0000\n"
-"Last-Translator: Aitzol Berasategi <aitzol@disroot.org>\n"
-"Language-Team: Basque <https://translate.ubports.com/projects/ubports/system-"
-"settings/eu/>\n"
+"PO-Revision-Date: 2025-10-09 21:07+0000\n"
+"Last-Translator: Joana R <git@joana.click>\n"
+"Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
+"lomiri-system-settings-cellular/eu/>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.6.1\n"
+"X-Generator: Weblate 5.14-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
-#, fuzzy
 msgid "Cellular data"
-msgstr "Mugikorreko datuak:"
+msgstr "Mugikorreko datuak"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
-#, fuzzy
 msgid "No SIM detected"
-msgstr "Ez da bat ere detektatu"
+msgstr "Ez da SIMik detektatu"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
-#, fuzzy
 msgid "Insert a SIM, then restart the device."
 msgstr "Gehitu SIM txartel bat eta berrabiarazi zure gailua"
 
