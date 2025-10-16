@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-10-09 21:07+0000\n"
+"PO-Revision-Date: 2025-10-23 23:02+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
 "lomiri-system-settings-cellular/eu/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14-dev\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -62,7 +62,7 @@ msgstr "Mezuentzat, erabili:"
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr ""
+msgstr "Urr."
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
