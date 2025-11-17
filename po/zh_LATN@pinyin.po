@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-11-11 13:51+0000\n"
+"PO-Revision-Date: 2025-11-18 14:51+0000\n"
 "Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "lomiri/lomiri-system-settings-cellular/zh_LATN@pinyin/>\n"
@@ -40,21 +40,21 @@ msgstr "数据漫游"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr ""
+msgstr "每次都询问我"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr ""
+msgstr "拨出电话使用："
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
-msgstr ""
+msgstr "您可以在单次通话中切换 SIM 卡，也可为通讯录中的联系人设置默认 SIM 卡。"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
-msgstr ""
+msgstr "留言，使用："
 
 #. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
 #. this word must be less than 5 characters
@@ -106,7 +106,7 @@ msgstr "取消"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
-msgstr ""
+msgstr "确认"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
