@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-10-23 23:02+0000\n"
+"PO-Revision-Date: 2025-12-25 03:39+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
-"Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/"
-"lomiri-system-settings-cellular/eu/>\n"
+"Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/lomiri-"
+"system-settings-cellular/eu/>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.14.1-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -75,9 +75,8 @@ msgstr "Operadoreak"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
-#, fuzzy
 msgid "Connection type:"
-msgstr "Konektatuta"
+msgstr "Konekzio mota:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
@@ -85,19 +84,15 @@ msgstr "2G soilik (bateria aurrezten du)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
-msgstr "2G/3G/4G (bizkorragoa)"
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G/5G"
-msgstr "2G/3G/4G (bizkorragoa)"
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
