@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2023-01-04 19:45+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-cellular/lo/>\n"
 "Language: lo\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -104,13 +104,12 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:224
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "ຍົກເລີກ"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
-msgstr ""
+msgstr "ຕົກລົງ"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 #, fuzzy
@@ -211,7 +210,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageApnEditor.qml:342
 msgid "Password"
-msgstr ""
+msgstr "ລະຫັດຜ່ານ"
 
 #: ../plugins/cellular/PageApnEditor.qml:354
 msgid "Enter password"
@@ -226,7 +225,7 @@ msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
 #: ../plugins/cellular/PageCarriersAndApns.qml:62
 msgid "None"
-msgstr "ບໍ່ມີຫຍັງ"
+msgstr "ບໍ່ມີ"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
@@ -302,7 +301,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
-msgstr ""
+msgstr "ຣີເຊັດ"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”.
@@ -325,7 +324,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
 msgid "Disconnect"
-msgstr "ຖອນອອກ"
+msgstr "ຕັດການເຊື່ອມຕໍ່"
 
 #. TRANSLATORS: %1 is the Internet APN that the user has chosen to
 #. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
@@ -362,9 +361,8 @@ msgid "This disables %1."
 msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:318
-#, fuzzy
 msgid "Delete"
-msgstr "Delete"
+msgstr "ລຶບ"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
@@ -451,4 +449,4 @@ msgstr ""
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "sim"
-msgstr ""
+msgstr "sim"
