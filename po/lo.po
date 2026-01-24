@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"PO-Revision-Date: 2026-01-25 06:43+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-cellular/lo/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -122,9 +122,8 @@ msgid "Carrier & APN"
 msgstr ""
 
 #: ../plugins/cellular/PageApnEditor.qml:72
-#, fuzzy
 msgid "Edit"
-msgstr "Edit"
+msgstr "ແກ້ໄຂ"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
@@ -362,7 +361,7 @@ msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "ລຶບ"
+msgstr "ລືບ"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
