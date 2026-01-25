@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-01-25 17:49+0000\n"
+"PO-Revision-Date: 2026-01-25 18:03+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-cellular/lo/>\n"
@@ -26,37 +26,36 @@ msgstr "ຂໍ້ມູນມືຖື"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
-#, fuzzy
 msgid "No SIM detected"
-msgstr "ບໍ່ພໍ້ຫຍັງ"
+msgstr "ບໍ່ພົບຊິມ"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
 msgid "Insert a SIM, then restart the device."
-msgstr ""
+msgstr "ໃສ່ຊິມ, ແລ້ວເລີ່ມເຄື່ອງໃໝ່."
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
 msgid "Data roaming"
-msgstr ""
+msgstr "ຂໍ້ມູນໂຣມມິງ"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr ""
+msgstr "ຖາມຂ້ອຍທຸກຄັ້ງ"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr ""
+msgstr "ສຳລັບການໂທອອກ, ໃຊ້:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
-msgstr ""
+msgstr "ເຈົ້າສາມາດປ່ຽນຊິມສຳລັບການໂທແຕ່ລະຄັ້ງ, ຫຼື ສຳລັບລາຍຊື່ໃນປຶ້ມໂທລະສັບ."
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
-msgstr ""
+msgstr "ສຳລັບຂໍ້ຄວາມ, ໃຊ້:"
 
 #. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
 #. this word must be less than 5 characters
@@ -71,32 +70,32 @@ msgstr "ສະຖິຕິການນໍາໃຊ້ຂໍ້ມູນ"
 
 #: ../plugins/cellular/Components/MultiSim.qml:61
 msgid "Carriers"
-msgstr ""
+msgstr "ຜູ້ໃຫ້ບໍລິການ"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
 msgid "Connection type:"
-msgstr ""
+msgstr "ປະເພດການເຊື່ອມຕໍ່:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr ""
+msgstr "2G ເທົ່ານັ້ນ (ປະຢັດແບັດເຕີຣີ)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
 msgid "2G/3G/4G"
-msgstr ""
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
 msgid "2G/3G/4G/5G"
-msgstr ""
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr ""
+msgstr "ແກ້ໄຂຊື່ຊິມ"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -111,14 +110,13 @@ msgid "OK"
 msgstr "ຕົກລົງ"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
-#, fuzzy
 msgid "Cellular data:"
-msgstr "ຜູ້ບໍລິການ"
+msgstr "ຂໍ້ມູນມືຖື:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
 msgid "Carrier & APN"
-msgstr ""
+msgstr "ຜູ້ໃຫ້ບໍລິການ ແລະ APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
@@ -126,21 +124,21 @@ msgstr "ແກ້ໄຂ"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
-msgstr ""
+msgstr "APN ໃໝ່"
 
 #: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
-msgstr ""
+msgstr "ໃຊ້ສຳລັບ:"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:122
 msgid "Internet and MMS"
-msgstr ""
+msgstr "ອິນເຕີເນັດ ແລະ MMS"
 
 #: ../plugins/cellular/PageApnEditor.qml:138
 #: ../plugins/cellular/PageChooseApn.qml:124
 msgid "Internet"
-msgstr ""
+msgstr "ອິນເຕີເນັດ"
 
 #: ../plugins/cellular/PageApnEditor.qml:139
 #: ../plugins/cellular/PageChooseApn.qml:128
@@ -150,7 +148,7 @@ msgstr "MMS"
 #: ../plugins/cellular/PageApnEditor.qml:140
 #: ../plugins/cellular/PageChooseApn.qml:126
 msgid "LTE"
-msgstr ""
+msgstr "LTE"
 
 #: ../plugins/cellular/PageApnEditor.qml:158
 msgid "Name"
@@ -158,7 +156,7 @@ msgstr "ຊື່"
 
 #: ../plugins/cellular/PageApnEditor.qml:167
 msgid "Enter a name describing the APN"
-msgstr ""
+msgstr "ປ້ອນຊື່ທີ່ອະທິບາຍ APN"
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
@@ -167,44 +165,43 @@ msgstr ""
 #: ../plugins/cellular/PageCarriersAndApns.qml:74
 #: ../plugins/cellular/PageChooseApn.qml:43
 msgid "APN"
-msgstr ""
+msgstr "APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
-msgstr ""
+msgstr "ປ້ອນຊື່ຂອງຈຸດເຂົ້າໃຊ້"
 
 #: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
-msgstr ""
+msgstr "MMSC"
 
 #: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
-msgstr ""
+msgstr "ປ້ອນສູນຂໍ້ຄວາມ"
 
 #: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
-msgstr ""
+msgstr "ພຣັອກຊີ"
 
 #: ../plugins/cellular/PageApnEditor.qml:245
 msgid "Enter message proxy"
-msgstr ""
+msgstr "ປ້ອນພຣັອກຊີຂໍ້ຄວາມ"
 
 #: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
-msgstr ""
+msgstr "ພອດພຣັອກຊີ"
 
 #: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
-msgstr ""
+msgstr "ປ້ອນພອດພຣັອກຊີຂໍ້ຄວາມ"
 
 #: ../plugins/cellular/PageApnEditor.qml:319
-#, fuzzy
 msgid "User name"
-msgstr "ໂດຍຊື່"
+msgstr "ຊື່ຜູ້ໃຊ້"
 
 #: ../plugins/cellular/PageApnEditor.qml:329
 msgid "Enter username"
-msgstr ""
+msgstr "ປ້ອນຊື່ຜູ້ໃຊ້"
 
 #: ../plugins/cellular/PageApnEditor.qml:342
 msgid "Password"
@@ -212,7 +209,7 @@ msgstr "ລະຫັດຜ່ານ"
 
 #: ../plugins/cellular/PageApnEditor.qml:354
 msgid "Enter password"
-msgstr ""
+msgstr "ປ້ອນລະຫັດຜ່ານ"
 
 #: ../plugins/cellular/PageApnEditor.qml:368
 msgid "Authentication"
@@ -226,33 +223,31 @@ msgstr "ບໍ່ມີ"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
-msgstr ""
+msgstr "PAP ຫຼື CHAP"
 
 #: ../plugins/cellular/PageApnEditor.qml:374
-#, fuzzy
 msgid "PAP only"
-msgstr "ພຽງແຕ່ໂທລະສັບ"
+msgstr "PAP ເທົ່ານັ້ນ"
 
 #: ../plugins/cellular/PageApnEditor.qml:375
-#, fuzzy
 msgid "CHAP only"
-msgstr "ພຽງແຕ່ໂທລະສັບ"
+msgstr "CHAP ເທົ່ານັ້ນ"
 
 #: ../plugins/cellular/PageApnEditor.qml:386
 msgid "Protocol"
-msgstr ""
+msgstr "ໂປຣໂຕຄໍ"
 
 #: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv4"
-msgstr ""
+msgstr "IPv4"
 
 #: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv6"
-msgstr ""
+msgstr "IPv6"
 
 #: ../plugins/cellular/PageApnEditor.qml:392
 msgid "IPv4v6"
-msgstr ""
+msgstr "IPv4v6"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:48
 #: ../plugins/cellular/PageCarrierAndApn.qml:57
@@ -260,41 +255,40 @@ msgstr ""
 #: ../plugins/cellular/PageChooseCarrier.qml:33
 #: ../plugins/cellular/PageChooseCarrier.qml:130
 msgid "Carrier"
-msgstr ""
+msgstr "ຜູ້ໃຫ້ບໍລິການ"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "ການໂທ 4G (VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
-msgstr ""
+msgstr "ຜູ້ໃຫ້ບໍລິການ ແລະ APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:100
 msgid "MMS APN"
-msgstr ""
+msgstr "MMS APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:106
 msgid "Internet APN"
-msgstr ""
+msgstr "ອິນເຕີນິດ ເອພີເອັນ"
 
 #: ../plugins/cellular/PageChooseApn.qml:112
 msgid "LTE APN"
-msgstr ""
+msgstr "LTE APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:171
-#, fuzzy
 msgid "Reset All APN Settings…"
-msgstr "ປັບທຸກສິ່ງທຸກຢ່າງຂອງລະບົບຕັ້ງຄ່າ"
+msgstr "ຣີເຊັດການຕັ້ງຄ່າ APN ທັງໝົດ…"
 
 #: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
-msgstr ""
+msgstr "ຣີເຊັດການຕັ້ງຄ່າ APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
-msgstr ""
+msgstr "ເຈົ້າແນ່ໃຈບໍ່ວ່າຕ້ອງການຣີເຊັດການຕັ້ງຄ່າ APN?"
 
 #: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
@@ -308,7 +302,7 @@ msgstr "ຣີເຊັດ"
 #: ../plugins/cellular/PageChooseApn.qml:238
 #, qt-format
 msgid "Prefer %1"
-msgstr ""
+msgstr "ເລືອກ %1"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
@@ -316,7 +310,7 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:211
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr ""
+msgstr "ເຈົ້າໄດ້ເລືອກ %1 ເປັນ MMS APN ທີ່ຕ້ອງການ. "
 
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
@@ -329,7 +323,7 @@ msgstr "ຕັດການເຊື່ອມຕໍ່"
 #: ../plugins/cellular/PageChooseApn.qml:242
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr ""
+msgstr "ເຈົ້າໄດ້ເລືອກ %1 ເປັນ Internet APN ທີ່ຕ້ອງການ. "
 
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
@@ -337,28 +331,28 @@ msgid "Disable"
 msgstr "ປິດໃຊ້ງານ"
 
 #: ../plugins/cellular/PageChooseApn.qml:269
-#, fuzzy, qt-format
+#, qt-format
 msgid "Disconnect %1"
-msgstr "ຖອນອອກ"
+msgstr "ຕັດການເຊື່ອມຕໍ່ %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
-msgstr ""
+msgstr "ປິດໃຊ້ງານ %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:275
-#, fuzzy, qt-format
+#, qt-format
 msgid "This disconnects %1."
-msgstr "ຖອນອອກ"
+msgstr "ສິ່ງນີ້ຈະຕັດການເຊື່ອມຕໍ່ %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
-msgstr ""
+msgstr "ສິ່ງນີ້ຈະປິດໃຊ້ງານ %1."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "ລືບ"
+msgstr "ລຶບ"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
@@ -367,14 +361,12 @@ msgstr "ອັດຕະໂນມັດ"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr "ຜູ້ບໍລິການ"
+msgstr "ມືຖື"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
-#, fuzzy
-#| msgid "Cellular"
 msgid "cellular"
-msgstr "ຜູ້ບໍລິການ"
+msgstr "ມືຖື"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
@@ -384,63 +376,62 @@ msgstr "ເຄືອຂ່າຍ"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
 msgid "mobile"
-msgstr ""
+msgstr "ມືຖື"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr ""
+msgstr "gsm"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr ""
+msgstr "ຂໍ້ມູນ"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
 msgid "carrier"
-msgstr ""
+msgstr "ຜູ້ໃຫ້ບໍລິການ"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "4g"
-msgstr ""
+msgstr "4g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "3g"
-msgstr ""
+msgstr "3g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "2g"
-msgstr ""
+msgstr "2g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
-#, fuzzy
 msgid "lte"
-msgstr "Delete"
+msgstr "lte"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
 msgid "apn"
-msgstr ""
+msgstr "apn"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:30
 msgid "roam"
-msgstr ""
+msgstr "ໂຣມມິງ"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
