@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-01-25 15:46+0000\n"
+"PO-Revision-Date: 2026-01-25 16:48+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/lomiri-system-"
 "settings-cellular/lo/>\n"
@@ -216,9 +216,8 @@ msgid "Enter password"
 msgstr ""
 
 #: ../plugins/cellular/PageApnEditor.qml:368
-#, fuzzy
 msgid "Authentication"
-msgstr "ການປັບອັກສອນອັດຕະໂນມັດ"
+msgstr "ການຢືນຢັນຕົວຕົນ"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
@@ -335,9 +334,8 @@ msgstr ""
 
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
-#, fuzzy
 msgid "Disable"
-msgstr "ເເທບເລດທ໌"
+msgstr "ປິດໃຊ້ງານ"
 
 #: ../plugins/cellular/PageChooseApn.qml:269
 #, fuzzy, qt-format
@@ -382,7 +380,7 @@ msgstr "ຜູ້ບໍລິການ"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
 msgid "network"
-msgstr ""
+msgstr "ເຄືອຂ່າຍ"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
