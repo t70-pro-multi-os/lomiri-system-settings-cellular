@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2024-06-01 13:22+0000\n"
-"Last-Translator: Ali Beyaz <alipolatbeyaz@gmail.com>\n"
+"PO-Revision-Date: 2026-01-30 10:33+0000\n"
+"Last-Translator: mahmucan nahmudo <erenbalik76@protonmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/tr/>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -84,19 +84,15 @@ msgstr "Sadece 2G (pil ömrünü korur)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
-msgstr "2G/3G/4G (daha hızlı)"
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G/5G"
-msgstr "2G/3G/4G (daha hızlı)"
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
@@ -224,7 +220,7 @@ msgstr "Doğrulama"
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
 #: ../plugins/cellular/PageCarriersAndApns.qml:62
 msgid "None"
-msgstr "Yok"
+msgstr "Hiçbir şey"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
@@ -265,7 +261,7 @@ msgstr "Operatör"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "4G arama (VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
