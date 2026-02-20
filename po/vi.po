@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2025-12-27 15:20+0000\n"
+"PO-Revision-Date: 2026-02-20 16:28+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/vi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16.1-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:42+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -221,7 +221,7 @@ msgstr "Xác thực"
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
 #: ../plugins/cellular/PageCarriersAndApns.qml:62
 msgid "None"
-msgstr "Không gì cả"
+msgstr "Trống"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
