@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-02-18 16:09+0000\n"
+"PO-Revision-Date: 2026-02-20 16:28+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/hi/>\n"
@@ -41,15 +41,11 @@ msgstr "डेटा रोमिंग"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr "मुझसे पूछिए।"
+msgstr "मुझसे पूछिए"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr ""
-"निकाले गए बोलते हुए स्थान का उपयोग करें:\n"
-"\n"
-"Note: I've used a more formal tone to maintain the essence of the original "
-"text while translating it into natural Hindi."
+msgstr "आउटगोइंग कॉल के लिए, उपयोग:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
