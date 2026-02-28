@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-02-20 16:28+0000\n"
+"PO-Revision-Date: 2026-03-01 03:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/hi/>\n"
@@ -112,7 +112,7 @@ msgstr "मान लीजिए"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
-msgstr "सेल्युलर डेटा"
+msgstr "सेल्युलर डेटा:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
@@ -129,7 +129,7 @@ msgstr "नया APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
-msgstr "उपयोग के लिए"
+msgstr "के लिए इस्तेमाल होता है:"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:122
@@ -159,7 +159,7 @@ msgstr "नाम"
 
 #: ../plugins/cellular/PageApnEditor.qml:167
 msgid "Enter a name describing the APN"
-msgstr "आप एक नाम डालें जो एपीएन का वर्णन करे।"
+msgstr "एपीएन का वर्णन करने वाला नाम दर्ज करें"
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
