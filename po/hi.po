@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-03-11 04:18+0000\n"
+"PO-Revision-Date: 2026-03-11 21:29+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/hi/>\n"
@@ -354,7 +354,7 @@ msgstr "ये डिस्कनेक्ट करता है %1।"
 #: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
-msgstr "isarjita karta hai %1"
+msgstr "यह अक्षम %1।।"
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
