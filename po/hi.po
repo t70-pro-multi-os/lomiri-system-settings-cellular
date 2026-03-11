@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-03-01 03:09+0000\n"
+"PO-Revision-Date: 2026-03-11 04:18+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/hi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:40+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
@@ -285,7 +285,7 @@ msgstr "एलटी आईपीई एनपी (LTE APN)"
 
 #: ../plugins/cellular/PageChooseApn.qml:171
 msgid "Reset All APN Settings…"
-msgstr "સમस्त APN નिर्देशांकો કેટલાય માફ કરીને."
+msgstr "सभी APN सेटिंग्स को रीसेट करें …"
 
 #: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
@@ -344,7 +344,7 @@ msgstr "विस्तारित हों: %1"
 #: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
-msgstr "अस्थायी रूप से अस्काइप हो जाए।"
+msgstr "डिसेबल %1"
 
 #: ../plugins/cellular/PageChooseApn.qml:275
 #, qt-format
@@ -367,7 +367,7 @@ msgstr "अवश्यमा"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr "Cellular"
+msgstr "सेलुलर"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
