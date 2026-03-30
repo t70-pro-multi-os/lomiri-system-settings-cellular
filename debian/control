@@ -1,10 +1,11 @@
 Source: lomiri-system-settings-cellular
 Priority: optional
+Section: x11
 Maintainer: UBports Developers <devs@ubports.com>
 Build-Depends:
     cmake,
     cmake-extras,
-    debhelper-compat (= 12),
+    debhelper-compat (= 13),
     gettext,
     libaccountsservice-dev,
     libdeviceinfo-dev,
@@ -20,8 +21,7 @@ Build-Depends:
     qtbase5-private-dev <!nocheck>,
     qtdeclarative5-dev,
     xvfb <!nocheck>,
-Standards-Version: 4.4.1
-Section: libs
+Standards-Version: 4.7.0
 Homepage: https://gitlab.com/ubports/core/lomiri-system-settings-cellular
 Vcs-Git: https://gitlab.com/ubports/core/lomiri-system-settings-cellular.git
 Vcs-Browser: https://gitlab.com/ubports/core/lomiri-system-settings-cellular
@@ -34,5 +34,10 @@ Depends:
     qml-module-lomiri-components,
     ${shlibs:Depends},
     ${misc:Depends},
-Description: Cellular settings plugin for Lomiri system settings
- This plugin provides the cellular settings plugin to lomiri-system-settings.
+Description: Cellular settings plugin for Lomiri's system settings
+ Lomiri-system-settings is the System Settings application used in Lomiri
+ operating environment. it's designed for phones, tablets and convergent
+ devices.
+ .
+ This package provides the cellular (GSM) settings plugin to
+ lomiri-system-settings.
