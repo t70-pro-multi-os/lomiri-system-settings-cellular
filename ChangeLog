@@ -1,6 +1,269 @@
+2026-06-19 Mike Gabriel
+
+        * Release 1.3 (HEAD -> main, tag: 1.3)
+
+2026-05-29 Roker2 (Dmitry Minko)
+
+        * Translated using Weblate (Russian) (a7cccae)
+
+2026-05-28 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (dded50f)
+
+2026-05-28 Heimen Stoffels
+
+        * Translated using Weblate (Dutch) (e8bd252)
+
+2026-05-05 Alyaksandr Koshal
+
+        * Translated using Weblate (Belarusian) (4fe9045)
+
+2026-05-11 Walter Garcia-Fontes
+
+        * Translated using Weblate (Catalan) (8ba37c9)
+
+2026-04-15 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (927bb64)
+
+2026-03-30 Mike Gabriel
+
+        * Merge branch
+          'personal/alteholz/sync-with-debian-lomiri-system-settings-cellular'
+          into 'main' (30acb91)
+
+2026-03-29 Thorsten Alteholz
+
+        * debian/: Sync packaging from salsa.debian.org. (f7af733)
+
+2026-03-15 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (79973b2)
+
+2026-03-11 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (5bf5b72)
+        * Translated using Weblate (Hindi) (d6f898e)
+
+2026-03-06 Łukasz Pawłowski
+
+        * Translated using Weblate (Kashubian) (5cf35c2)
+
+2026-03-05 Łukasz Pawłowski
+
+        * Translated using Weblate (Polish) (0031f8f)
+
+2026-03-02 Andi Chandler
+
+        * Translated using Weblate (English (United Kingdom)) (3cd58b8)
+
+2026-03-02 Jarlaxle Baenre
+
+        * Translated using Weblate (Spanish) (8ac6db6)
+
+2026-02-26 Carlos Rocha
+
+        * Translated using Weblate (Portuguese) (45bf829)
+
+2026-02-25 Vladyslav Marchenko
+
+        * Translated using Weblate (Ukrainian) (7ca6487)
+
+2026-02-26 jEzEk
+
+        * Translated using Weblate (Slovak) (740a209)
+
+2026-02-26 Steve
+
+        * Translated using Weblate (French (Switzerland)) (3e5a4a9)
+
+2026-02-28 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (4eef697)
+
+2026-02-20 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (27b8b41)
+
+2026-02-20 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (18f1c00)
+
+2026-02-14 Satyaakam Goswami
+
+        * Translated using Weblate (Hindi) (cda1a6e)
+
+2026-02-13 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (46c7638)
+
+2026-02-03 Midrielen
+
+        * Translated using Weblate (Finnish) (a7f5dc4)
+
+2026-01-29 mahmucan nahmudo
+
+        * Translated using Weblate (Turkish) (791d1e1)
+
+2026-01-25 BoneNI
+
+        * Translated using Weblate (Lao) (df5ccaf)
+        * Translated using Weblate (Lao) (9819b3e)
+        * Translated using Weblate (Lao) (ac39513)
+        * Translated using Weblate (Lao) (2a5948c)
+        * Translated using Weblate (Lao) (0128f4d)
+        * Translated using Weblate (Lao) (1b4f1ba)
+
+2026-01-24 BoneNI
+
+        * Translated using Weblate (Lao) (7431664)
+
+2026-01-10 BoneNI
+
+        * Translated using Weblate (Lao) (6c71264)
+
+2025-12-31 Purushotham N
+
+        * Translated using Weblate (Tamil) (83c01b0)
+
+2025-12-27 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (95f3327)
+
+2025-12-19 Joana R
+
+        * Translated using Weblate (Basque) (45bf9ee)
+
+2025-12-21 Vini Moraes
+
+        * Translated using Weblate (Portuguese (Brazil)) (ad0cb6b)
+
+2025-12-19 Temuri Doghonadze
+
+        * Translated using Weblate (Georgian) (0142178)
+
+2025-12-04 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (c8baa63)
+
+2025-11-26 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (bfd15ff)
+
+2025-11-17 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (0ce65ce)
+
+2025-11-11 Wenwen Luo
+
+        * Translated using Weblate (Chinese (Simplified) (zh_LATN@pinyin))
+          (64d4910)
+
+2025-10-17 Joana R
+
+        * Translated using Weblate (Basque) (83b0613)
+
+2025-10-05 Joana R
+
+        * Translated using Weblate (Basque) (7d6a7af)
+
+2025-09-21 Libre Fox
+
+        * Translated using Weblate (Ukrainian) (5e958d0)
+
+2025-09-14 Milo Ivir
+
+        * Translated using Weblate (Croatian) (868841b)
+
+2025-09-04 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (eb35964)
+
+2025-08-31 Niko
+
+        * Translated using Weblate (Serbian) (5751aa9)
+
+2025-08-25 Ida Brenna
+
+        * Translated using Weblate (Esperanto) (565ee27)
+
+2025-08-16 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (fac35c7)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (b539076)
+
+2025-08-11 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (480379a)
+
+2025-08-11 Bảo Nam (Namm)
+
+        * Translated using Weblate (Vietnamese) (a2ac5b6)
+
+2025-08-07 Alagirisamy Rengaraj
+
+        * Translated using Weblate (Tamil) (fe3f0fd)
+
+2025-07-19 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (71bcec7)
+
+2025-07-25 ButterflyOfFire
+
+        * Translated using Weblate (Kabyle) (c60f7cb)
+
+2025-07-16 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (1dc25ad)
+        * Translated using Weblate (Vietnamese) (0f7a4a0)
+
+2025-06-29 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (8dbe181)
+
+2025-06-25 phmqXPD
+
+        * Translated using Weblate (Vietnamese) (d60940d)
+
+2025-06-23 தமிழ்நேரம்
+
+        * Translated using Weblate (Tamil) (6f3c93b)
+
+2025-06-19 Øjvind Fritjof Arnfred
+
+        * Translated using Weblate (Danish) (be94ab1)
+
+2025-05-27 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (d311233)
+
+2025-05-26 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (e0e6a7e)
+
+2025-05-20 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (bc60271)
+
+2025-05-19 Ida Brenna
+
+        * Translated using Weblate (Norwegian Bokmål) (e361f00)
+
+2025-05-05 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (7c0ddc0)
+
+2025-05-04 Priit Jõerüüt
+
+        * Translated using Weblate (Estonian) (c39dedb)
+
 2025-05-02 Mike Gabriel
 
-        * Release 1.2 (HEAD -> main, tag: 1.2)
+        * Release 1.2 (2d41940) (tag: 1.2)
 
 2025-04-03 Valery Levanchuk
 
