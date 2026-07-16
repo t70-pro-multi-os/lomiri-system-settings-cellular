@@ -1,5 +1,6 @@
-Bug-Database: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular/issues
-Bug-Submit: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular/issues/new
+---
+Bug-Database: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular/-/work_items
+Bug-Submit: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular/-/work_items/new
 Donation: https://ubports.com/donate
-Repository: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular
+Repository: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular.git
 Repository-Browse: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular

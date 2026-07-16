@@ -1,7 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: lomiri-system-settings-cellular
-Upstream-Contact: UBports developers <devs@ubports.com>
 Source: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular
+Upstream-Name: lomiri-system-settings-cellular
 
 Files: AUTHORS
  CMakeLists.txt
