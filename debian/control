@@ -1,39 +1,39 @@
 Source: lomiri-system-settings-cellular
-Priority: optional
+Standards-Version: 4.7.4
+Maintainer: UBports Developers <developers@ubports.com>
+Uploaders:
+ Mike Gabriel <sunweaver@debian.org>,
 Section: x11
-Maintainer: UBports Developers <devs@ubports.com>
 Build-Depends:
-    cmake,
-    cmake-extras,
-    debhelper-compat (= 13),
-    gettext,
-    libaccountsservice-dev,
-    libdeviceinfo-dev,
-    liblomirisystemsettings-dev,
-    liblomirisystemsettingsprivate-dev,
-    lomiri-system-settings <!nocheck>,
-    pkg-config,
-    python3:any,
-    qml-module-lomiri-components <!nocheck>,
-    qml-module-qtquick2 <!nocheck>,
-    qml-module-ofono (>=0.117~) <!nocheck>,
-    qtbase5-dev,
-    qtbase5-private-dev <!nocheck>,
-    qtdeclarative5-dev,
-    xvfb <!nocheck>,
-Standards-Version: 4.7.0
-Homepage: https://gitlab.com/ubports/core/lomiri-system-settings-cellular
-Vcs-Git: https://gitlab.com/ubports/core/lomiri-system-settings-cellular.git
-Vcs-Browser: https://gitlab.com/ubports/core/lomiri-system-settings-cellular
+ debhelper-compat (= 13),
+ cmake,
+ cmake-extras,
+ libaccountsservice-dev,
+ libdeviceinfo-dev,
+ liblomirisystemsettings-dev,
+ liblomirisystemsettingsprivate-dev,
+ lomiri-system-settings <!nocheck>,
+ pkgconf,
+ python3:any,
+ qml-module-lomiri-components <!nocheck>,
+ qml-module-ofono <!nocheck>,
+ qml-module-qtquick2 <!nocheck>,
+ qtbase5-dev,
+ qtbase5-private-dev <!nocheck>,
+ qtdeclarative5-dev,
+ xvfb <!nocheck>,
+Vcs-Browser: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular
+Vcs-Git: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular.git
+Homepage: https://gitlab.com/ubports/development/core/lomiri-system-settings-cellular
 
 Package: lomiri-system-settings-cellular
 Architecture: any
 Multi-Arch: same
 Depends:
-    lomiri-system-settings,
-    qml-module-lomiri-components,
-    ${shlibs:Depends},
-    ${misc:Depends},
+ lomiri-system-settings,
+ qml-module-lomiri-components,
+ ${misc:Depends},
+ ${shlibs:Depends},
 Description: Cellular settings plugin for Lomiri's system settings
  Lomiri-system-settings is the System Settings application used in Lomiri
  operating environment. it's designed for phones, tablets and convergent
