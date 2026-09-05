@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-08-14 12:52+0000\n"
+"PO-Revision-Date: 2026-09-06 12:16+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/ta/>\n"
@@ -17,31 +17,31 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.9.1.dev0\n"
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
 msgid "Cellular data"
-msgstr "நகர்ப்பேசித் தரவுன"
+msgstr "அலைபேசித் தரவு"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
 msgid "No SIM detected"
-msgstr "செறிவட்டை எதுவும் காணப்படவில்லை"
+msgstr "செறிவட்டை ஏதும் கண்டறியப்படவில்லை"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
 msgid "Insert a SIM, then restart the device."
-msgstr "ஒரு சிம் செருகவும், பின்னர் சாதனத்தை மறுதொடக்கம் செய்யவும்."
+msgstr "ஒரு செறிவட்டை செருகு, பின் சாதனத்தை மீண்டும் துவக்கு."
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
 msgid "Data roaming"
-msgstr "தரவு ரோமிங்"
+msgstr "தரவு சுற்றல்"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:34
 msgid "Ask me each time"
-msgstr "ஒவ்வொரு முறையும் என்னிடம் கேளுங்கள்"
+msgstr "ஒவ்வொரு முறையும் என்னைக் கேள்"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
@@ -52,8 +52,8 @@ msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
 msgstr ""
-"தனிப்பட்ட அழைப்புகளுக்காக அல்லது முகவரி புத்தகத்தில் உள்ள தொடர்புகளுக்கு நீங்கள் சிம் "
-"மாற்றலாம்."
+"நீங்கள், தனி அழைப்புகள் அல்லது முகவரி புத்தகத்தில் உள்ள தொடர்புகளுக்கு செறிவட்டையை "
+"மாற்றிக்கொள்ளலாம்."
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
@@ -68,11 +68,11 @@ msgstr "அடுத்து"
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
 msgid "Data usage statistics"
-msgstr "தரவு பயன்பாட்டு நிலவரம்"
+msgstr "தரவு பயன்பாட்டு புள்ளிவிபரம்"
 
 #: ../plugins/cellular/Components/MultiSim.qml:61
 msgid "Carriers"
-msgstr "கேரியர்கள்"
+msgstr "கடத்திகள்"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
@@ -81,23 +81,23 @@ msgstr "இணைப்பு வகை:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr "2 ஐயா மட்டும் (பேட்டரியைச் சேமிக்கிறது)"
+msgstr "2 த மு(தலைமுறை)மட்டும் (மின்கலம் சேமிக்கிறது)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr "2 சி/3 ஐயா"
+msgstr "2 த மு/3 த மு"
 
 #: ../plugins/cellular/Components/Sim.qml:50
 msgid "2G/3G/4G"
-msgstr "2 சி/3 சி/4 ஐயா"
+msgstr "2 த மு/3 த மு/4 த மு"
 
 #: ../plugins/cellular/Components/Sim.qml:51
 msgid "2G/3G/4G/5G"
-msgstr "2 சி/3 சி/4 சி/5 ஐயா"
+msgstr "2 த மு/3 த மு/4 த மு/5 த மு"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr "சிம் பெயரைத் திருத்தவும்"
+msgstr "செறிவட்டை பெயர் திருத்து"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -105,7 +105,7 @@ msgstr "சிம் பெயரைத் திருத்தவும்"
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "நீக்கு"
+msgstr "தவிர்க்க"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
@@ -113,29 +113,29 @@ msgstr "சரி"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
-msgstr "செல்லுலார் தரவு:"
+msgstr "அலைபேசி தரவு:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
 msgid "Carrier & APN"
-msgstr "கடத்தி & APN"
+msgstr "கடத்தி & அ மு பெ (அணுகல் முனை பெயர்)"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
-msgstr "திருத்துக"
+msgstr "திருத்து"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
-msgstr "புதிய APN"
+msgstr "புதிய அ மு பெ (அணுகல் முனை பெயர்)"
 
 #: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
-msgstr "இதற்காக பயன்படுத்தவும்:"
+msgstr "இதற்கு பயன்படுத்தபட்டது:"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:122
 msgid "Internet and MMS"
-msgstr "இணையம் மற்றும் MMS"
+msgstr "இணையம் மற்றும் ப.செ.சே (பல்லூடக செய்திச் சேவை)"
 
 #: ../plugins/cellular/PageApnEditor.qml:138
 #: ../plugins/cellular/PageChooseApn.qml:124
@@ -145,12 +145,12 @@ msgstr "இணையம்"
 #: ../plugins/cellular/PageApnEditor.qml:139
 #: ../plugins/cellular/PageChooseApn.qml:128
 msgid "MMS"
-msgstr "MMS"
+msgstr "ப.செ.சே"
 
 #: ../plugins/cellular/PageApnEditor.qml:140
 #: ../plugins/cellular/PageChooseApn.qml:126
 msgid "LTE"
-msgstr "LTE"
+msgstr "நீ.கா.ப(நீண்ட கால பரிணாமம்)"
 
 #: ../plugins/cellular/PageApnEditor.qml:158
 msgid "Name"
@@ -158,7 +158,7 @@ msgstr "பெயர்"
 
 #: ../plugins/cellular/PageApnEditor.qml:167
 msgid "Enter a name describing the APN"
-msgstr "APN-ஐ விவரிக்கும் பெயரை உள்ளிடவும்"
+msgstr "அ.மு.பெ-ஐ விவரிக்கும் பெயரை உள்ளிடவும்"
 
 #. TRANSLATORS: This string is a description of a text
 #. field and should thus be concise.
@@ -167,35 +167,35 @@ msgstr "APN-ஐ விவரிக்கும் பெயரை உள்ள�
 #: ../plugins/cellular/PageCarriersAndApns.qml:74
 #: ../plugins/cellular/PageChooseApn.qml:43
 msgid "APN"
-msgstr "APN"
+msgstr "அ.மு.பெ"
 
 #: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
-msgstr "அருகலை அணுகல் புள்ளியின் பெயரை உள்ளிடுக"
+msgstr "அணுகல் முணையின் பெயரை உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
-msgstr "MMSC"
+msgstr "ப.செ.சே.ம(பல்லூடக செய்திச் சேவை மய்யம்)"
 
 #: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
-msgstr "செய்தி மையத்தை உள்ளிடுக"
+msgstr "செய்தி மய்யத்தை உள்ளிடுக"
 
 #: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
-msgstr "பதிலி (Proxy)"
+msgstr "பதிலி"
 
 #: ../plugins/cellular/PageApnEditor.qml:245
 msgid "Enter message proxy"
-msgstr "செய்திப்பதிலியை உள்ளிடுக"
+msgstr "செய்திப்பதிலி உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
-msgstr "பதிலி முனைமுகம் (port)"
+msgstr "பதிலி நுழைமுனை"
 
 #: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
-msgstr "செய்திப் பதிலியின் முனைமுகத்தை உள்ளிடுக"
+msgstr "செய்திப் பதிலி நுழைமுனை உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:319
 msgid "User name"
@@ -203,7 +203,7 @@ msgstr "பயனர் பெயர்"
 
 #: ../plugins/cellular/PageApnEditor.qml:329
 msgid "Enter username"
-msgstr "பயனர்பெயரை உள்ளிடுக"
+msgstr "பயனர்பெயர் உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:342
 msgid "Password"
@@ -211,7 +211,7 @@ msgstr "கடவுச்சொல்"
 
 #: ../plugins/cellular/PageApnEditor.qml:354
 msgid "Enter password"
-msgstr "கடவுச்சொல்லை உள்ளிடுக"
+msgstr "கடவுச்சொல் உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:368
 msgid "Authentication"
@@ -221,19 +221,21 @@ msgstr "உறுதிப்பாடு"
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
 #: ../plugins/cellular/PageCarriersAndApns.qml:62
 msgid "None"
-msgstr "ஒன்றுமில்லை"
+msgstr "ஏதுமில்லை"
 
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
-msgstr "PAP அல்லது CHAP"
+msgstr ""
+"க.உ.நெ (கடவுச் சொல் உறுதிப்பாடு நெறிமுறை) அல்லது ச.கை.உ.நெ(சவால் கைகுலுக்கல் "
+"உறுதிப்பாடு நெறிமுறை)"
 
 #: ../plugins/cellular/PageApnEditor.qml:374
 msgid "PAP only"
-msgstr "PAP மட்டும்"
+msgstr "க.உ.நெ (கடவுச் சொல் உறுதிப்பாடு நெறிமுறை) மட்டும்"
 
 #: ../plugins/cellular/PageApnEditor.qml:375
 msgid "CHAP only"
-msgstr "CHAP மட்டும்"
+msgstr "ச.கை.உ.நெ(சவால் கைகுலுக்கல் உறுதிப்பாடு நெறிமுறை) மட்டும்"
 
 #: ../plugins/cellular/PageApnEditor.qml:386
 msgid "Protocol"
@@ -241,15 +243,15 @@ msgstr "நெறிமுறை"
 
 #: ../plugins/cellular/PageApnEditor.qml:390
 msgid "IPv4"
-msgstr "IPv4"
+msgstr "இ.நெ.ப 4(இணைய நெறிமுறை பதிப்பு- 4)"
 
 #: ../plugins/cellular/PageApnEditor.qml:391
 msgid "IPv6"
-msgstr "IPv6"
+msgstr "இ.நெ.ப 6(இணைய நெறிமுறை பதிப்பு- 6)"
 
 #: ../plugins/cellular/PageApnEditor.qml:392
 msgid "IPv4v6"
-msgstr "IPv4v6"
+msgstr "இ.நெ.ப 4.ப 6(இணைய நெறிமுறை பதிப்பு-4.பதிப்பு- 6)"
 
 #: ../plugins/cellular/PageCarrierAndApn.qml:48
 #: ../plugins/cellular/PageCarrierAndApn.qml:57
@@ -262,35 +264,35 @@ msgstr "கடத்தி"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr "4 ஐயா அழைப்பு (வோல்ட்)"
+msgstr "4 த.மு அழைப்பு குர.நீ.கா.ப(குரலுடன் நீண்ட கால பரிணாமம்)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
-msgstr "கடத்தி & APNs"
+msgstr "கடத்தி &அ,மு.பெகள்(அணுகல் முனை பெயர்கள்)"
 
 #: ../plugins/cellular/PageChooseApn.qml:100
 msgid "MMS APN"
-msgstr "MMS APN"
+msgstr "ப.செ.சே அ.மு.பெ"
 
 #: ../plugins/cellular/PageChooseApn.qml:106
 msgid "Internet APN"
-msgstr "இணைய APN"
+msgstr "இணைய அ.மு.பெ"
 
 #: ../plugins/cellular/PageChooseApn.qml:112
 msgid "LTE APN"
-msgstr "LTE APN"
+msgstr "நீ.கா.ப அ.மு.பெ(நீண்ட கால பரிணாமம்)(அணுகல் முனை பெயர்)"
 
 #: ../plugins/cellular/PageChooseApn.qml:171
 msgid "Reset All APN Settings…"
-msgstr "அனைத்து APN அமைப்புகளையும் மீட்டமை…"
+msgstr "அனைத்து அ.மு.பெ அமைப்புகளை மீட்டமை…"
 
 #: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
-msgstr "APN அமைப்புகளை மீட்டமை"
+msgstr "அ.மு.பெ அமைப்புகளை மீட்டமை"
 
 #: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
-msgstr "உறுதியாக APN அமைப்புகளை மீட்டமைக்கவா?"
+msgstr "உறுதியாக அ.மு.பெ அமைப்புகளை மீட்டமைக்கவா?"
 
 #: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
@@ -304,7 +306,7 @@ msgstr "மீட்டமை"
 #: ../plugins/cellular/PageChooseApn.qml:238
 #, qt-format
 msgid "Prefer %1"
-msgstr "%1-ஐ முன்மதி"
+msgstr "%1-விரும்பு"
 
 #. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
 #. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
@@ -312,7 +314,8 @@ msgstr "%1-ஐ முன்மதி"
 #: ../plugins/cellular/PageChooseApn.qml:211
 #, qt-format
 msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr "உங்கள் MMS APN-ன் விருப்பத்தேர்வாக %1-ஐ தேர்வுசெய்துள்ளீர்கள். "
+msgstr ""
+"நீங்கள், உங்கள் விருப்பமான ப.செ.சே அ.மு.பெ -ஆக %1-ஐ தேர்வுசெய்துள்ளீர்கள். "
 
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
@@ -325,7 +328,7 @@ msgstr "துண்டிக்கவும்"
 #: ../plugins/cellular/PageChooseApn.qml:242
 #, qt-format
 msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr "உங்கள் இணைய APN-ன் விருப்பத்தேர்வாக %1-ஐ தேர்வுசெய்துள்ளீர்கள். "
+msgstr "உங்கள் இணைய அ.மு.பெ-ன் விருப்பத்தேர்வாக %1-ஐ தேர்வுசெய்துள்ளீர்கள். "
 
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
@@ -354,7 +357,7 @@ msgstr "இது %1-ஐ முடக்கும்."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "நீக்கு"
+msgstr "அழி"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
@@ -363,12 +366,12 @@ msgstr "தன்னிச்சையாக"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr "செல்லுலார்"
+msgstr "அலைறை"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
 msgid "cellular"
-msgstr "செல்லுலார்"
+msgstr "அலைஅறை"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:6
@@ -378,64 +381,64 @@ msgstr "பிணையம்"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
 msgid "mobile"
-msgstr "அலைபேசி"
+msgstr "நடமாடும் பேசி"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr "சி.எச்.எம்"
+msgstr "அ.ந.த.த(அனைத்துலக நடமாடும் தகவல் தொடர்புக்கான தரநிர்ணயங்கள்)"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
 msgid "data"
-msgstr "தகவல்கள்"
+msgstr "தரவு"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:14
 msgid "carrier"
-msgstr "சுமைப்பியை"
+msgstr "கடத்தி"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr "5 ஐயா"
+msgstr "5 த.மு"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
 msgid "4g"
-msgstr "Hgum"
+msgstr "4 த.மு"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:20
 msgid "3g"
-msgstr "Zg"
+msgstr "3 த.மு"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:22
 msgid "2g"
-msgstr "2 ஐயா"
+msgstr "2 த.மு"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:24
 msgid "lte"
-msgstr "எல்.டி.இ."
+msgstr "நீ.கா.ப"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr "என்.ஆர்"
+msgstr "பு.வா(புதிய வானொலி)"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
 msgid "apn"
-msgstr "ஏபிஎன்"
+msgstr "அ.மு.பெ"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:30
 msgid "roam"
-msgstr "சுற்றும்"
+msgstr "சுற்று"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "sim"
-msgstr ""
+msgstr "செறிவட்டை"
