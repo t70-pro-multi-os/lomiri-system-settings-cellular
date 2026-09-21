@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-09-18 10:13+0000\n"
+"PO-Revision-Date: 2026-09-21 16:25+0000\n"
 "Last-Translator: Alagirisamy Rengaraj <radhaalagirisamy@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/ta/>\n"
@@ -105,7 +105,7 @@ msgstr "செறிவட்டை பெயர் திருத்து"
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "தவிர்"
+msgstr "தவிர்க்க"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
@@ -171,15 +171,15 @@ msgstr "அ.மு.பெ"
 
 #: ../plugins/cellular/PageApnEditor.qml:193
 msgid "Enter the name of the access point"
-msgstr "அணுகல் முணையின் பெயரை உள்ளிடு"
+msgstr "அணுகல் முனையின் பெயரை உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:207
 msgid "MMSC"
-msgstr "ப.செ.சே.ம(பல்லூடக செய்திச் சேவை மய்யம்)"
+msgstr "ப.செ.சே.ம(பல்லூடக செய்திச் சேவை மையம்)"
 
 #: ../plugins/cellular/PageApnEditor.qml:217
 msgid "Enter message center"
-msgstr "செய்தி மய்யத்தை உள்ளிடுக"
+msgstr "செய்தி மையத்தை உள்ளிடுக"
 
 #: ../plugins/cellular/PageApnEditor.qml:235
 msgid "Proxy"
@@ -191,11 +191,11 @@ msgstr "செய்திப்பதிலி உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:290
 msgid "Proxy port"
-msgstr "பதிலி நுழைமுனை"
+msgstr "பதிலி துறை"
 
 #: ../plugins/cellular/PageApnEditor.qml:301
 msgid "Enter message proxy port"
-msgstr "செய்திப் பதிலி நுழைமுனை உள்ளிடு"
+msgstr "செய்திப் பதிலி துறை உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:319
 msgid "User name"
@@ -215,7 +215,7 @@ msgstr "கடவுச்சொல் உள்ளிடு"
 
 #: ../plugins/cellular/PageApnEditor.qml:368
 msgid "Authentication"
-msgstr "உறுதிப்பாடு"
+msgstr "உறுதிப்படுத்தல்"
 
 #: ../plugins/cellular/PageApnEditor.qml:372
 #: ../plugins/cellular/PageCarrierAndApn.qml:50
@@ -226,16 +226,16 @@ msgstr "ஏதுமில்லை"
 #: ../plugins/cellular/PageApnEditor.qml:373
 msgid "PAP or CHAP"
 msgstr ""
-"க.உ.நெ (கடவுச் சொல் உறுதிப்பாடு நெறிமுறை) அல்லது ச.கை.உ.நெ(சவால் கைகுலுக்கல் "
-"உறுதிப்பாடு நெறிமுறை)"
+"க.உ.நெ (கடவுச் சொல் உறுதிப்படுத்தல் நெறிமுறை) அல்லது ச.கை.உ.நெ(சவால் கைகுலுக்கல் "
+"உறுதிப்படுத்தல் நெறிமுறை)"
 
 #: ../plugins/cellular/PageApnEditor.qml:374
 msgid "PAP only"
-msgstr "க.உ.நெ (கடவுச் சொல் உறுதிப்பாடு நெறிமுறை) மட்டும்"
+msgstr "க.உ.நெ (கடவுச் சொல் உறுதிப்படுத்தல் நெறிமுறை) மட்டும்"
 
 #: ../plugins/cellular/PageApnEditor.qml:375
 msgid "CHAP only"
-msgstr "ச.கை.உ.நெ(சவால் கைகுலுக்கல் உறுதிப்பாடு நெறிமுறை) மட்டும்"
+msgstr "ச.கை.உ.நெ(சவால் கைகுலுக்கல் உறுதிப்படுத்தல் நெறிமுறை) மட்டும்"
 
 #: ../plugins/cellular/PageApnEditor.qml:386
 msgid "Protocol"
@@ -357,7 +357,7 @@ msgstr "இது %1-ஐ முடக்குகிறது."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "நீக்கு"
+msgstr "நீக்கவும்"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
@@ -366,7 +366,7 @@ msgstr "தன்னிச்சையாக"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr "அலைறை"
+msgstr "அலைஅறை"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
