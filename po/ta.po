@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-10-12 20:08+0000\n"
+"PO-Revision-Date: 2026-10-19 21:25+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -106,7 +106,7 @@ msgstr "செறிவட்டை பெயர் திருத்து"
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "தவிர்க்க"
+msgstr "நீக்கு"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
@@ -358,7 +358,7 @@ msgstr "இது %1-ஐ முடக்குகிறது."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "நீக்கவும்"
+msgstr "நீக்குக"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
