@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-10-19 21:25+0000\n"
+"PO-Revision-Date: 2026-10-22 21:48+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -106,7 +106,7 @@ msgstr "செறிவட்டை பெயர் திருத்து"
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
 msgid "Cancel"
-msgstr "நீக்கு"
+msgstr "தவிர்க்கவும்"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
@@ -123,7 +123,7 @@ msgstr "கடத்தி & அ மு பெ (அணுகல் முனை 
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "Edit"
-msgstr "திருத்து"
+msgstr "திருத்தவும்"
 
 #: ../plugins/cellular/PageApnEditor.qml:72
 msgid "New APN"
