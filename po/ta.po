@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-10-22 21:48+0000\n"
+"PO-Revision-Date: 2026-11-02 15:48+0000\n"
 "Last-Translator: Alagirisamy Rengaraj "
 "<ahalyachinnasamy1967@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/lomiri-"
@@ -358,7 +358,7 @@ msgstr "இது %1-ஐ முடக்குகிறது."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
-msgstr "நீக்குக"
+msgstr "நீக்கவும்"
 
 #: ../plugins/cellular/PageChooseCarrier.qml:154
 msgid "Automatically"
