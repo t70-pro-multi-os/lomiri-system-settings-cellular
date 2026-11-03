@@ -8,9 +8,8 @@ msgstr ""
 "Project-Id-Version: lomiri-system-settings-cellular\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-08 20:06+0000\n"
-"PO-Revision-Date: 2026-11-02 15:48+0000\n"
-"Last-Translator: Khmelyauskas “JasonWalt Baba” Alexander "
-"<khmelyauskasalexander@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-06 02:32+0000\n"
+"Last-Translator: Daniel Frost <danfro@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Tajik <https://hosted.weblate.org/projects/lomiri/lomiri-"
 "system-settings-cellular/tg/>\n"
 "Language: tg\n"
@@ -18,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.11.2.dev0\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
 msgid "Cellular data"
@@ -61,7 +60,7 @@ msgstr ""
 #. this word must be less than 5 characters
 #: ../plugins/cellular/Components/LabelTextField.qml:52
 msgid "Next"
-msgstr "Баъдӣ"
+msgstr ""
 
 #: ../plugins/cellular/Components/MultiSim.qml:56
 #: ../plugins/cellular/Components/SingleSim.qml:106
@@ -102,12 +101,13 @@ msgstr ""
 #: ../plugins/cellular/PageChooseApn.qml:224
 #: ../plugins/cellular/PageChooseApn.qml:255
 #: ../plugins/cellular/PageChooseApn.qml:289
+#, fuzzy
 msgid "Cancel"
-msgstr "Бекор кардан"
+msgstr "Cancel"
 
 #: ../plugins/cellular/Components/SimEditor.qml:215
 msgid "OK"
-msgstr "ДУРУСТ"
+msgstr ""
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
