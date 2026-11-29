@@ -1,5 +1,9 @@
 lomiri-system-settings-cellular (1.3+t70pro1) unstable; urgency=medium
 
+  * Mobile data settings: the mobile data connection's status, metered
+    and DNS servers, on lomiri-system-settings' network page
+    (Lomiri.SystemSettings.Network); NetworkManager owns mobile data here
+    through its oFono support.
   * The Cellular page has the calls of each SIM (call waiting, call
     forwarding, the carrier's services) from the Phone settings plugin's
     CallsSection.qml, below the SIM's network settings.

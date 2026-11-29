@@ -449,3 +449,8 @@ msgstr "심"
 
 #~ msgid "2G/3G (faster)"
 #~ msgstr "2G/3G(빠름)"
+
+#: ../plugins/cellular/Components/MultiSim.qml
+#: ../plugins/cellular/Components/SingleSim.qml
+msgid "Mobile data settings"
+msgstr "모바일 데이터 설정"

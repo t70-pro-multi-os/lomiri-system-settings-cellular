@@ -22,6 +22,7 @@ import GSettings 1.0
 import SystemSettings 1.0
 import SystemSettings.ListItems 1.0 as SettingsListItems
 import Lomiri.Components 1.3
+import Lomiri.SystemSettings.Network 1.0
 import Lomiri.SystemSettings.Cellular 1.0
 import Lomiri.Components.ListItems 1.3 as ListItems
 import "../i18nd.js" as I18nd
@@ -67,6 +68,19 @@ Column {
             pageStack.addPageToNextColumn(root,
                 Qt.resolvedUrl("../PageCarriersAndApns.qml"), { sims: sims });
         }
+    }
+
+    // The mobile data connection's status, metered and DNS servers
+    // (lomiri-system-settings' Lomiri.SystemSettings.Network).
+    SettingsListItems.StandardProgression {
+        objectName: "mobileDataSettingsEntry"
+        text: I18nd.tr("Mobile data settings")
+        onClicked: pageStack.addPageToNextColumn(root, mobileDataPage)
+    }
+
+    Component {
+        id: mobileDataPage
+        MobileDataSettingsPage {}
     }
 
     SimEditor {
