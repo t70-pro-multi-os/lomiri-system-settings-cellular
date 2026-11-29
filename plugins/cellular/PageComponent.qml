@@ -140,6 +140,18 @@ ItemPage {
                 id: loader
                 anchors { left: parent.left; right: parent.right }
             }
+
+            // Calls of each SIM (call waiting, call forwarding, the
+            // carrier's services), from the Phone settings plugin, which is
+            // no longer in the list on its own.
+            Loader {
+                id: callsLoader
+                objectName: "callsLoader"
+                anchors { left: parent.left; right: parent.right }
+                active: root.state === "singleSim" || root.state === "multiSim"
+                source: Qt.resolvedUrl("../phone/CallsSection.qml")
+                onLoaded: item.page = root
+            }
         }
 
         Behavior on opacity {
