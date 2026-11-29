@@ -21,21 +21,18 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-07-16 05:41+0000\n"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:37
-#, fuzzy
 msgid "Cellular data"
-msgstr "이동 통신 데이터:"
+msgstr "모바일 데이터"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:74
 #: ../plugins/cellular/Components/NoSim.qml:37
-#, fuzzy
 msgid "No SIM detected"
-msgstr "검색되지 않음"
+msgstr "SIM이 감지되지 않음"
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:82
 #: ../plugins/cellular/Components/NoSim.qml:46
-#, fuzzy
 msgid "Insert a SIM, then restart the device."
-msgstr "심 카드를 추가한 후 장치 다시 시작"
+msgstr "SIM을 넣은 뒤 기기를 다시 시작하세요."
 
 #: ../plugins/cellular/Components/DataMultiSim.qml:148
 #: ../plugins/cellular/Components/SingleSim.qml:93
@@ -48,18 +45,17 @@ msgstr "매번 묻기"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:41
 msgid "For outgoing calls, use:"
-msgstr "전화를 걸 때 사용할 심 카드:"
+msgstr "전화를 걸 때 사용할 SIM:"
 
 #: ../plugins/cellular/Components/DefaultSim.qml:58
 msgid ""
 "You can change the SIM for individual calls, or for contacts in the address "
 "book."
-msgstr ""
-"통화를 할 때 마다 또는 주소록의 연락처에서 사용할 심 카드를 바꿀 수 있습니다."
+msgstr "통화마다 또는 주소록의 연락처마다 사용할 SIM을 바꿀 수 있습니다."
 
 #: ../plugins/cellular/Components/DefaultSim.qml:63
 msgid "For messages, use:"
-msgstr "메시지를 보낼 때 사용할 심 카드:"
+msgstr "메시지를 보낼 때 사용할 SIM:"
 
 #. TRANSLATORS: This is the text that will be used on the "return" key for the virtual keyboard,
 #. this word must be less than 5 characters
@@ -78,33 +74,28 @@ msgstr "통신사"
 
 #: ../plugins/cellular/Components/MultiSim.qml:84
 #: ../plugins/cellular/Components/RadioSingleSim.qml:32
-#, fuzzy
 msgid "Connection type:"
-msgstr "연결함"
+msgstr "네트워크 모드:"
 
 #: ../plugins/cellular/Components/Sim.qml:48
 msgid "2G only (saves battery)"
-msgstr "2G 기능만(배터리 절약)"
+msgstr "2G만(배터리 절약)"
 
 #: ../plugins/cellular/Components/Sim.qml:49
 msgid "2G/3G"
-msgstr ""
+msgstr "2G/3G"
 
 #: ../plugins/cellular/Components/Sim.qml:50
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G"
-msgstr "2G/3G/4G(빠름)"
+msgstr "2G/3G/4G"
 
 #: ../plugins/cellular/Components/Sim.qml:51
-#, fuzzy
-#| msgid "2G/3G/4G (faster)"
 msgid "2G/3G/4G/5G"
-msgstr "2G/3G/4G(빠름)"
+msgstr "2G/3G/4G/5G"
 
 #: ../plugins/cellular/Components/SimEditor.qml:89
 msgid "Edit SIM Name"
-msgstr "심 카드 이름 편집"
+msgstr "SIM 이름 편집"
 
 #: ../plugins/cellular/Components/SimEditor.qml:204
 #: ../plugins/cellular/PageChooseApn.qml:193
@@ -120,7 +111,7 @@ msgstr "확인"
 
 #: ../plugins/cellular/Components/SingleSim.qml:70
 msgid "Cellular data:"
-msgstr "이동 통신 데이터:"
+msgstr "모바일 데이터:"
 
 #: ../plugins/cellular/Components/SingleSim.qml:111
 #: ../plugins/cellular/PageCarrierAndApn.qml:30
@@ -137,12 +128,12 @@ msgstr "새 APN"
 
 #: ../plugins/cellular/PageApnEditor.qml:133
 msgid "Used for:"
-msgstr "사용 목적"
+msgstr "사용 목적:"
 
 #: ../plugins/cellular/PageApnEditor.qml:137
 #: ../plugins/cellular/PageChooseApn.qml:122
 msgid "Internet and MMS"
-msgstr "인터넷과 MMS"
+msgstr "인터넷 및 MMS"
 
 #: ../plugins/cellular/PageApnEditor.qml:138
 #: ../plugins/cellular/PageChooseApn.qml:124
@@ -269,7 +260,7 @@ msgstr "통신사"
 #: ../plugins/cellular/PageCarrierAndApn.qml:72
 #: ../plugins/cellular/PageCarriersAndApns.qml:83
 msgid "4G calling (VoLTE)"
-msgstr ""
+msgstr "4G 통화(VoLTE)"
 
 #: ../plugins/cellular/PageCarriersAndApns.qml:30
 msgid "Carriers & APNs"
@@ -289,7 +280,7 @@ msgstr "LTE APN"
 
 #: ../plugins/cellular/PageChooseApn.qml:171
 msgid "Reset All APN Settings…"
-msgstr "모든 APN 설정 초기화"
+msgstr "모든 APN 설정 초기화…"
 
 #: ../plugins/cellular/PageChooseApn.qml:180
 msgid "Reset APN Settings"
@@ -297,7 +288,7 @@ msgstr "APN 설정 초기화"
 
 #: ../plugins/cellular/PageChooseApn.qml:181
 msgid "Are you sure that you want to Reset APN Settings?"
-msgstr "정말 APN 설정을 초기화하시겠습니까?"
+msgstr "APN 설정을 초기화할까요?"
 
 #: ../plugins/cellular/PageChooseApn.qml:184
 msgid "Reset"
@@ -313,31 +304,15 @@ msgstr "초기화"
 msgid "Prefer %1"
 msgstr "%1 우선"
 
-#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be
-#. “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
-#. APN that will be “de-preferred” as a result of this action.
-#: ../plugins/cellular/PageChooseApn.qml:211
-#, qt-format
-msgid "You have chosen %1 as your preferred MMS APN. "
-msgstr "%1를 우선 MMS APN으로 설정했습니다. "
-
 #: ../plugins/cellular/PageChooseApn.qml:216
 #: ../plugins/cellular/PageChooseApn.qml:281
 msgid "Disconnect"
 msgstr "연결 해제"
 
-#. TRANSLATORS: %1 is the Internet APN that the user has chosen to
-#. be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
-#. APN that will be “de-preferred” as a result of this action.
-#: ../plugins/cellular/PageChooseApn.qml:242
-#, qt-format
-msgid "You have chosen %1 as your preferred Internet APN. "
-msgstr "%1를 우선 인터넷 APN으로 설정했습니다. "
-
 #: ../plugins/cellular/PageChooseApn.qml:247
 #: ../plugins/cellular/PageChooseApn.qml:280
 msgid "Disable"
-msgstr "비활성화"
+msgstr "사용 안 함"
 
 #: ../plugins/cellular/PageChooseApn.qml:269
 #, qt-format
@@ -347,17 +322,17 @@ msgstr "%1 연결 해제"
 #: ../plugins/cellular/PageChooseApn.qml:270
 #, qt-format
 msgid "Disable %1"
-msgstr "%1 비활성화"
+msgstr "%1 사용 안 함"
 
 #: ../plugins/cellular/PageChooseApn.qml:275
 #, qt-format
 msgid "This disconnects %1."
-msgstr "이것은 %1을(를) 연결 해제합니다."
+msgstr "%1의 연결이 끊어집니다."
 
 #: ../plugins/cellular/PageChooseApn.qml:276
 #, qt-format
 msgid "This disables %1."
-msgstr "이것은 %1을(를) 바활성화 합니다."
+msgstr "%1을(를) 사용하지 않게 됩니다."
 
 #: ../plugins/cellular/PageChooseApn.qml:318
 msgid "Delete"
@@ -370,7 +345,7 @@ msgstr "자동"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: ../plugins/cellular/PageComponent.qml:33 plugin-strings.generated.js:2
 msgid "Cellular"
-msgstr "셀룰러 네트워크"
+msgstr "모바일 네트워크"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:4
@@ -385,12 +360,12 @@ msgstr "네트워크"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:8
 msgid "mobile"
-msgstr "휴대 전화"
+msgstr "모바일"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:10
 msgid "gsm"
-msgstr "모바일 네트워크"
+msgstr "gsm"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:12
@@ -405,7 +380,7 @@ msgstr "통신사"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:16
 msgid "5g"
-msgstr ""
+msgstr "5g"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:18
@@ -430,7 +405,7 @@ msgstr "lte"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:26
 msgid "nr"
-msgstr ""
+msgstr "nr"
 
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:28
@@ -445,12 +420,21 @@ msgstr "로밍"
 #. TRANSLATORS: This is a keyword or name for the cellular plugin which is used while searching
 #: plugin-strings.generated.js:32
 msgid "sim"
-msgstr "심"
-
-#~ msgid "2G/3G (faster)"
-#~ msgstr "2G/3G(빠름)"
+msgstr "유심"
 
 #: ../plugins/cellular/Components/MultiSim.qml
 #: ../plugins/cellular/Components/SingleSim.qml
 msgid "Mobile data settings"
 msgstr "모바일 데이터 설정"
+
+#. TRANSLATORS: %1 is the MMS APN that the user has chosen to be “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet APN that will be “de-preferred” as a result of this action.
+#: plugins/cellular/PageChooseApn.qml:212
+#, qt-format
+msgid "You have chosen %1 as your preferred MMS APN. This disconnects an Internet connection provided by %2."
+msgstr "%1을(를) 우선 MMS APN으로 선택했습니다. %2에서 제공하는 인터넷 연결이 끊어집니다."
+
+#. TRANSLATORS: %1 is the Internet APN that the user has chosen to be “preferred”, i.e. used to connect to the Internet. %2 is the MMS APN that will be “de-preferred” as a result of this action.
+#: plugins/cellular/PageChooseApn.qml:243
+#, qt-format
+msgid "You have chosen %1 as your preferred Internet APN. This disables the MMS configuration provided by %2."
+msgstr "%1을(를) 우선 인터넷 APN으로 선택했습니다. %2에서 제공하는 MMS 설정을 사용하지 않게 됩니다."

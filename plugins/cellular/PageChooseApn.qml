@@ -208,9 +208,8 @@ ItemPage {
             /* TRANSLATORS: %1 is the MMS APN that the user has chosen to be
             “preferred”, i.e. used to retrieve MMS messages. %2 is the Internet
             APN that will be “de-preferred” as a result of this action. */
-            text: I18nd.tr("You have chosen %1 as your preferred MMS APN. " +
-                          "This disconnects an Internet connection provided " +
-                          "by %2.").arg(mms.name).arg(combined.name)
+            // One literal: xgettext does not join "a" + "b".
+            text: I18nd.tr("You have chosen %1 as your preferred MMS APN. This disconnects an Internet connection provided by %2.").arg(mms.name).arg(combined.name)
 
             Button {
                 text: I18nd.tr("Disconnect")
@@ -239,9 +238,8 @@ ItemPage {
             /* TRANSLATORS: %1 is the Internet APN that the user has chosen to
             be “preferred”, i.e. used to connect to the Internet. %2 is the MMS
             APN that will be “de-preferred” as a result of this action. */
-            text: I18nd.tr("You have chosen %1 as your preferred Internet APN. " +
-                          "This disables the MMS configuration provided " +
-                          "by %2.").arg(internet.name).arg(combined.name)
+            // One literal: xgettext does not join "a" + "b".
+            text: I18nd.tr("You have chosen %1 as your preferred Internet APN. This disables the MMS configuration provided by %2.").arg(internet.name).arg(combined.name)
 
             Button {
                 text: I18nd.tr("Disable")

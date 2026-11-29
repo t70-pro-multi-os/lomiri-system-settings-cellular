@@ -1,3 +1,11 @@
+lomiri-system-settings-cellular (1.3+t70pro2) unstable; urgency=medium
+
+  * Korean: fuzzy and untranslated entries translated, SIM and APN wording
+    as Android; the preferred-APN warnings made one literal each so that
+    their translations are found.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 23:55:00 +0900
+
 lomiri-system-settings-cellular (1.3+t70pro1) unstable; urgency=medium
 
   * Mobile data settings: the mobile data connection's status, metered
