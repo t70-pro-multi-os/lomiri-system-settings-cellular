@@ -30,7 +30,8 @@ Package: lomiri-system-settings-cellular
 Architecture: any
 Multi-Arch: same
 Depends:
- lomiri-system-settings,
+ lomiri-system-settings (>= 1.5.0+0~20261125122844.510+ubports26.04.1~1.gbpa544ab+t70pro2),
+ lomiri-system-settings-phone (>= 1.3+t70pro1),
  qml-module-lomiri-components,
  ${misc:Depends},
  ${shlibs:Depends},
