@@ -1,3 +1,12 @@
+lomiri-system-settings-cellular (1.3+t70pro3) unstable; urgency=medium
+
+  * Cellular, one SIM: the SIM with a card is the one shown and chosen for
+    mobile data. An empty slot still has a SIM object, so the old check
+    (no object) never matched on a dual-slot device and the page had no
+    SIM ("Cannot read property 'DataRoamingEnabled' of null").
+
+ -- lexia lim <limlexia@gmail.com>  Tue, 01 Dec 2026 10:19:21 +0900
+
 lomiri-system-settings-cellular (1.3+t70pro2) unstable; urgency=medium
 
   * Korean: fuzzy and untranslated entries translated, SIM and APN wording

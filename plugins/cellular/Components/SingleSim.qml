@@ -36,30 +36,35 @@ Column {
         @prevOnlineModem path to modem that was online before this event */
     signal umtsModemChanged (var sim, string prevOnlineModem);
 
-    property var currentSim
-    Component.onCompleted: {
-        if (sortedModems.count === 1)
-        {
-            currentSim = sortedModems.get(0).Sim
-            Connectivity.simForMobileData = currentSim
-        }
-        if (sortedModems.count === 2 &&
-                (sortedModems.get(0).Sim === null ||
-                 sortedModems.get(1).Sim === null))
-        {
-            // Dual-SIM phone with only one sim present
-            var sim = sortedModems.get(0).Sim
-            if (sim === null)
-            {
-                sim = sortedModems.get(1).Sim
-            }
-            if (sim !== null)
-            {
-                currentSim = sim
-                Connectivity.simForMobileData = sim
+    property var currentSim: null
+    // The one SIM with a card: every modem has a SIM object, card or no card
+    // (the T70 Pro has two slots), so an empty slot is a SIM that is not
+    // present, not a missing object. Falls back to the indicator's choice.
+    function pickSim() {
+        var found = null;
+        for (var i = 0; i < sortedModems.count; i++) {
+            var sim = sortedModems.get(i).Sim;
+            if (sim && sim.Present) {
+                found = sim;
+                break;
             }
         }
+        if (!found && Connectivity.simForMobileData)
+            found = Connectivity.simForMobileData;
+        currentSim = found;
+        if (found && Connectivity.simForMobileData !== found)
+            Connectivity.simForMobileData = found;
     }
+    Component.onCompleted: pickSim()
+    Connections {
+        target: sortedModems
+        function onCountChanged() { singlesim.pickSim() }
+    }
+    Connections {
+        target: Connectivity
+        function onSimForMobileDataChanged() { singlesim.pickSim() }
+    }
+
     SortFilterModel {
         id: sortedModems
         model: Connectivity.modems
@@ -96,9 +101,10 @@ Column {
             id: roaming
             objectName: "roaming"
             enabled: singlesim.currentSim !== null && dataSwitch.checked
-            checked: singlesim.currentSim.DataRoamingEnabled
+            checked: singlesim.currentSim ? singlesim.currentSim.DataRoamingEnabled : false
             function trigger() {
-                singlesim.currentSim.DataRoamingEnabled = !checked
+                if (singlesim.currentSim)
+                    singlesim.currentSim.DataRoamingEnabled = !checked
             }
         }
     }
